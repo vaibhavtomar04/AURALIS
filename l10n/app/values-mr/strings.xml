@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">लॉसलेस FLAC ला प्राधान्य द्या</string>
-    <string name="core_alternative_audio_subtitle">उच्च-गुणवत्तेचा बाह्य ऑडिओ प्रवाह वापरा जेव्हा Levyra हे तंतोतंत समान ट्रॅक असल्याचे सत्यापित करू शकते.</string>
+    <string name="core_alternative_audio_subtitle">उच्च-गुणवत्तेचा बाह्य ऑडिओ प्रवाह वापरा जेव्हा AURALIS हे तंतोतंत समान ट्रॅक असल्याचे सत्यापित करू शकते.</string>
     <string name="core_alternative_audio_title">उच्च-गुणवत्तेचा पर्यायी ऑडिओ</string>
     <string name="core_ambient_amoled_black">खरे काळे</string>
     <string name="core_ambient_amoled_black_subtitle">OLED पॅनल्ससाठी शुद्ध काळी पार्श्वभूमी</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">प्रभाव, संक्रमण आणि कार्ड प्रेस फीडबॅक</string>
     <string name="core_api_key_label">API की</string>
     <string name="core_app">APP</string>
-    <string name="core_app_up_to_date">LEVYRA अद्ययावत आहे</string>
-    <string name="core_app_update_available">LEVYRA {version} उपलब्ध आहे</string>
+    <string name="core_app_up_to_date">AURALIS अद्ययावत आहे</string>
+    <string name="core_app_update_available">AURALIS {version} उपलब्ध आहे</string>
     <string name="core_app_update_check_failed">अद्यतनांसाठी तपासू शकलो नाही</string>
     <string name="core_artist_label">कलाकार</string>
     <string name="core_artist_profile_unavailable">कलाकार प्रोफाइल अनुपलब्ध</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">प्लेबॅक</string>
     <string name="core_audio_section_quality">प्रवाह गुणवत्ता</string>
     <string name="core_audio_section_spatial">अवकाशीय आवाज</string>
-    <string name="core_auto_eq_adjusted_notice">नफा इंटरपोलेटेड आणि Levyra श्रेणीपर्यंत मर्यादित आहे</string>
+    <string name="core_auto_eq_adjusted_notice">नफा इंटरपोलेटेड आणि AURALIS श्रेणीपर्यंत मर्यादित आहे</string>
     <string name="core_auto_eq_apply">अर्ज करा</string>
     <string name="core_auto_eq_catalog">हेडफोन कॅटलॉग</string>
     <string name="core_auto_eq_catalog_attribution">AutoEq प्रकल्प (MIT) मधील मोजमाप</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">बास बूस्ट</string>
     <string name="core_battery_unrestricted">अप्रतिबंधित पार्श्वभूमी प्लेबॅक</string>
     <string name="core_battery_unrestricted_active">सक्रिय — सिस्टम प्लेबॅक थांबवणार नाही</string>
-    <string name="core_battery_unrestricted_subtitle">बॅटरी ऑप्टिमायझेशनमधून Levyra वगळा जेणेकरून स्क्रीन बंद असतानाही संगीत वाजत राहते</string>
+    <string name="core_battery_unrestricted_subtitle">बॅटरी ऑप्टिमायझेशनमधून AURALIS वगळा जेणेकरून स्क्रीन बंद असतानाही संगीत वाजत राहते</string>
     <string name="core_biography">चरित्र</string>
     <string name="core_brightness">चमक</string>
     <string name="core_cancel">रद्द करा</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">आज अपडेट केले</string>
     <string name="core_collection_workout">कसरत</string>
     <string name="core_collections_subtitle">तुम्हाला आवडत असलेल्या संगीताभोवती क्युरेट केलेल्या प्लेलिस्ट</string>
-    <string name="core_collections_title">Levyra संग्रह</string>
+    <string name="core_collections_title">AURALIS संग्रह</string>
     <string name="core_comments_disabled">टिप्पण्या अक्षम केल्या</string>
     <string name="core_comments_label">टिप्पण्या</string>
     <string name="core_comments_overline">गुंजन</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">वर डाउनलोड जतन करा</string>
     <string name="core_download_destination_private">खाजगी स्टोरेज</string>
     <string name="core_download_destination_public">संगीत फोल्डर</string>
-    <string name="core_download_destination_subtitle">खाजगी स्टोरेज त्यांना Levyra मध्ये ठेवते. संगीत फोल्डर इतर ॲप्स उघडू शकतील अशा नियमित ऑडिओ फाइल्स सेव्ह करते.</string>
+    <string name="core_download_destination_subtitle">खाजगी स्टोरेज त्यांना AURALIS मध्ये ठेवते. संगीत फोल्डर इतर ॲप्स उघडू शकतील अशा नियमित ऑडिओ फाइल्स सेव्ह करते.</string>
     <string name="core_download_embed_artwork">एम्बेडेड आर्टवर्क</string>
     <string name="core_download_embed_artwork_subtitle">ट्रॅकमध्ये अधिकृत कलाकृती एम्बेड करा</string>
     <string name="core_download_embed_metadata">एम्बेडेड मेटाडेटा</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">फायली डुप्लिकेट न करता कलाकार आणि अल्बमद्वारे जतन करा</string>
     <string name="core_download_in_progress">डाउनलोड प्रगतीपथावर आहे</string>
     <string name="core_download_location">स्थान डाउनलोड करा</string>
-    <string name="core_download_location_default">संगीत/Levyra (डीफॉल्ट)</string>
-    <string name="core_download_location_permission_failed">Levyra त्या फोल्डरमध्ये लेखन प्रवेश ठेवू शकला नाही</string>
+    <string name="core_download_location_default">संगीत/AURALIS (डीफॉल्ट)</string>
+    <string name="core_download_location_permission_failed">AURALIS त्या फोल्डरमध्ये लेखन प्रवेश ठेवू शकला नाही</string>
     <string name="core_download_location_reset">डीफॉल्ट फोल्डर वापरा</string>
-    <string name="core_download_location_reset_subtitle">संगीत/Levyra मध्ये भविष्यातील डाउनलोड जतन करा</string>
+    <string name="core_download_location_reset_subtitle">संगीत/AURALIS मध्ये भविष्यातील डाउनलोड जतन करा</string>
     <string name="core_download_location_subtitle">अंतर्गत स्टोरेज किंवा SD कार्ड फोल्डर निवडा</string>
-    <string name="core_download_location_unavailable">निवडलेले फोल्डर अनुपलब्ध — संगीत/Levyra वापरले जाईल</string>
+    <string name="core_download_location_unavailable">निवडलेले फोल्डर अनुपलब्ध — संगीत/AURALIS वापरले जाईल</string>
     <string name="core_download_playlist">प्लेलिस्ट डाउनलोड करा</string>
     <string name="core_download_preset_automatic">स्वयंचलित</string>
     <string name="core_download_preset_data_saver">डेटा बचतकर्ता</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">गती मर्यादा</string>
     <string name="core_download_speed_limit_subtitle">डाउनलोड करताना नेटवर्क वापर मर्यादित करा</string>
     <string name="core_download_speed_unlimited">अमर्यादित</string>
-    <string name="core_download_track_hint">Levyra मध्ये ऑफलाइन ऐकण्यासाठी गाणे डाउनलोड करा वर टॅप करा.</string>
+    <string name="core_download_track_hint">AURALIS मध्ये ऑफलाइन ऐकण्यासाठी गाणे डाउनलोड करा वर टॅप करा.</string>
     <string name="core_download_verify_file">फाइल सत्यापन</string>
     <string name="core_download_verify_file_subtitle">पूर्ण होण्यापूर्वी स्वाक्षरी, आकार आणि वाचनीयता सत्यापित करा</string>
     <string name="core_downloaded">डाउनलोड केले</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">तुम्ही नवीनतम आवृत्ती स्थापित केली आहे</string>
     <string name="core_latest_version_ready">डाउनलोड करण्यासाठी तयार</string>
     <string name="core_less_like_this">यासारखे कमी</string>
-    <string name="core_levyra_mix">Levyra मिक्स</string>
-    <string name="core_levyra_selection">Levyra निवड</string>
+    <string name="core_levyra_mix">AURALIS मिक्स</string>
+    <string name="core_levyra_selection">AURALIS निवड</string>
     <string name="core_library">लायब्ररी</string>
     <string name="core_library_sort_ascending">ए ते झेड</string>
     <string name="core_library_sort_by">यानुसार क्रमवारी लावा</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">प्रवेशाची परवानगी द्या</string>
     <string name="core_local_hide_folder">हे फोल्डर लपवा</string>
     <string name="core_local_on_device">डिव्हाइसवर</string>
-    <string name="core_local_on_device_subtitle">Levyra द्वारे अनुक्रमित, या फोनवर सेव्ह केलेले संगीत.</string>
-    <string name="core_local_permission_required">स्थानिक लायब्ररी तयार करण्यासाठी Levyra ला तुमच्या ऑडिओ फाइल्समध्ये प्रवेश आवश्यक आहे.</string>
-    <string name="core_local_rebuild_levyra">Levyra डाउनलोड पुन्हा तयार करा</string>
+    <string name="core_local_on_device_subtitle">AURALIS द्वारे अनुक्रमित, या फोनवर सेव्ह केलेले संगीत.</string>
+    <string name="core_local_permission_required">स्थानिक लायब्ररी तयार करण्यासाठी AURALIS ला तुमच्या ऑडिओ फाइल्समध्ये प्रवेश आवश्यक आहे.</string>
+    <string name="core_local_rebuild_levyra">AURALIS डाउनलोड पुन्हा तयार करा</string>
     <string name="core_local_scan_full">पूर्ण रीस्कॅन</string>
     <string name="core_local_scan_quick">जलद रीस्कॅन</string>
     <string name="core_local_scan_summary">%1$d नवीन · %2$d अद्यतनित · %3$d अनुपलब्ध</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">टॅग जतन केले</string>
     <string name="core_local_tag_saving">सेव्ह करत आहे...</string>
     <string name="core_local_tag_title">शीर्षक</string>
-    <string name="core_local_tag_too_large">Levyra चे टॅग सुरक्षितपणे संपादित करण्यासाठी ही फाइल खूप मोठी आहे.</string>
+    <string name="core_local_tag_too_large">AURALIS चे टॅग सुरक्षितपणे संपादित करण्यासाठी ही फाइल खूप मोठी आहे.</string>
     <string name="core_local_tag_track">गाणे</string>
     <string name="core_local_tag_unsupported">या फाइल फॉरमॅटसाठी सुरक्षित टॅग संपादन उपलब्ध नाही.</string>
     <string name="core_local_tag_write_failed">हे टॅग लिहू शकलो नाही.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">अस्पष्ट कलाकृती</string>
     <string name="core_lyrics_studio_bg_cinematic">सिनेमॅटिक वातावरण</string>
     <string name="core_lyrics_studio_bg_gradient">डायनॅमिक ग्रेडियंट</string>
-    <string name="core_lyrics_studio_bg_original">Levyra मूळ</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS मूळ</string>
     <string name="core_lyrics_studio_bg_solid">घन गडद</string>
     <string name="core_lyrics_studio_color_auto">कलाकृती</string>
     <string name="core_lyrics_studio_color_custom">सानुकूल</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">खोलीसह सक्रिय रेषा जोरदारपणे हायलाइट करते</string>
     <string name="core_lyrics_style_minimal">किमान</string>
     <string name="core_lyrics_style_minimal_desc">स्वच्छ, केंद्रीत आणि विचलित-मुक्त</string>
-    <string name="core_lyrics_style_original">Levyra मूळ</string>
+    <string name="core_lyrics_style_original">AURALIS मूळ</string>
     <string name="core_lyrics_style_original_desc">कमाल सुसंगततेसह क्लासिक देखावा</string>
     <string name="core_lyrics_synced_status">समक्रमित</string>
     <string name="core_lyrics_translation_download_required">भाषांतर भाषा डाउनलोड केलेली नाही · ती मिळविण्यासाठी टॅप करा</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">हे डाउनलोड जतन केले होते तेच फोल्डर निवडा.</string>
     <string name="core_offline_home_downloads">डाउनलोड</string>
     <string name="core_offline_home_favorites">आवडते</string>
-    <string name="core_offline_home_message">Levyra या डिव्हाइसवर सेव्ह केलेले संगीत दाखवत आहे.</string>
+    <string name="core_offline_home_message">AURALIS या डिव्हाइसवर सेव्ह केलेले संगीत दाखवत आहे.</string>
     <string name="core_offline_home_playlists">ऑफलाइन प्लेलिस्ट</string>
     <string name="core_offline_home_recent">नुकताच खेळला</string>
     <string name="core_offline_home_retry">पुन्हा प्रयत्न करा</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">आर्टवर्क ग्लो, वेव्हफॉर्म शोध आणि एक ठळक प्ले की.</string>
     <string name="core_player_deck_expressive">तजेला</string>
     <string name="core_player_deck_expressive_hint">साहित्य 3 अभिव्यक्त.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">एका वाहत्या पृष्ठभागावर कव्हर, प्रकाश आणि नियंत्रणे.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">आकाराची कलाकृती आणि ठळक टोनल नियंत्रणे.</string>
     <string name="core_player_deck_immersive_hint">चमकणारी कलाकृती, शांत नियंत्रणे.</string>
-    <string name="core_player_deck_landscape_note">व्हिडिओ, रेडिओ आणि लँडस्केप Levyra वापरतात.</string>
+    <string name="core_player_deck_landscape_note">व्हिडिओ, रेडिओ आणि लँडस्केप AURALIS वापरतात.</string>
     <string name="core_player_deck_pulse">लेट नाईट</string>
     <string name="core_player_deck_pulse_hint">थेट ऑडिओ पल्स.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">चालू</string>
     <string name="core_queue_space_delete">रांग हटवा</string>
     <string name="core_queue_space_delete_confirm">ही रांग हटवायची? तुमची गाणी लायब्ररीत राहतात.</string>
-    <string name="core_queue_space_delete_last">Levyra नेहमी एक रांग ठेवते. त्याऐवजी ते रिकामे करा.</string>
+    <string name="core_queue_space_delete_last">AURALIS नेहमी एक रांग ठेवते. त्याऐवजी ते रिकामे करा.</string>
     <string name="core_queue_space_duplicate">डुप्लिकेट रांग</string>
     <string name="core_queue_space_empty">अजून रिकामा</string>
     <string name="core_queue_space_name_hint">रांगेचे नाव</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">h</string>
     <string name="core_recap_unit_minutes">मी</string>
-    <string name="core_receipt_caption">Levyra वर माझी ऐकण्याची पावती</string>
+    <string name="core_receipt_caption">AURALIS वर माझी ऐकण्याची पावती</string>
     <string name="core_receipt_empty">तुमची पावती छापण्यासाठी या कालावधीतील काही गाणी ऐका.</string>
     <string name="core_receipt_entry_subtitle">हा कालावधी शेअर करण्यायोग्य कार्डमध्ये बदला</string>
     <string name="core_receipt_entry_title">तुमची ऐकण्याची पावती</string>
     <string name="core_receipt_minutes_listened">मिनिटे ऐकले</string>
     <string name="core_receipt_preview_description">ऐकत आहे पावती पूर्वावलोकन</string>
     <string name="core_receipt_save_failed">प्रतिमा जतन करू शकलो नाही. पुन्हा प्रयत्न करा.</string>
-    <string name="core_receipt_saved">Pictures/Levyra मध्ये सेव्ह केले</string>
+    <string name="core_receipt_saved">Pictures/AURALIS मध्ये सेव्ह केले</string>
     <string name="core_receipt_style_aurora">अरोरा</string>
     <string name="core_receipt_style_noir">नीर</string>
     <string name="core_receipt_style_paper">कागद</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">अलीकडे सापडले</string>
     <string name="core_recent_searches">अलीकडील शोध</string>
     <string name="core_recognition_cancel_action">रद्द करा</string>
-    <string name="core_recognition_catalog_match">Levyra मध्ये उपलब्ध</string>
-    <string name="core_recognition_catalog_missing">Levyra कॅटलॉगमध्ये आढळले नाही</string>
+    <string name="core_recognition_catalog_match">AURALIS मध्ये उपलब्ध</string>
+    <string name="core_recognition_catalog_missing">AURALIS कॅटलॉगमध्ये आढळले नाही</string>
     <string name="core_recognition_clear_history">इतिहास साफ करा</string>
     <string name="core_recognition_failed">ओळख अयशस्वी</string>
     <string name="core_recognition_history_empty">ओळखले जाणारे ट्रॅक येथे दिसतात</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">लायब्ररीत शोधा</string>
     <string name="core_relay_load_more">आणखी लोड करा</string>
     <string name="core_relay_nearby">जवळची डिव्हाइसेस</string>
-    <string name="core_relay_no_devices">डिव्हाइस सापडले नाही. त्याच नेटवर्कवरील दुसऱ्या फोन किंवा संगणकावर Levyra उघडा.</string>
+    <string name="core_relay_no_devices">डिव्हाइस सापडले नाही. त्याच नेटवर्कवरील दुसऱ्या फोन किंवा संगणकावर AURALIS उघडा.</string>
     <string name="core_relay_no_trusted">अद्याप जोडलेली डिव्हाइसेस नाहीत.</string>
     <string name="core_relay_nothing_playing">काहीही वाजत नाही</string>
     <string name="core_relay_notice_busy">{device} दुसऱ्या विनंतीला उत्तर देत आहे. थोड्या वेळाने पुन्हा प्रयत्न करा.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">रिप्ले लय</string>
     <string name="core_restart_now">आता रीस्टार्ट करा</string>
     <string name="core_restart_required_body">भाषा जतन केली आहे. प्रत्येक स्क्रीन स्वच्छपणे रीलोड करण्यासाठी आता ॲप रीस्टार्ट करा.</string>
-    <string name="core_restart_required_title">LEVYRA रीस्टार्ट करायचे?</string>
+    <string name="core_restart_required_title">AURALIS रीस्टार्ट करायचे?</string>
     <string name="core_restore_backup">बॅकअप पुनर्संचयित करा</string>
     <string name="core_restore_backup_subtitle">स्थानिक डेटा बदलण्यापूर्वी स्कीमा आणि चेकसम सत्यापित करा</string>
     <string name="core_resume_download">डाउनलोड पुन्हा सुरू करा</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">सेटिंग्ज</string>
     <string name="core_settings_search_empty">कोणत्याही सेटिंग्ज आढळल्या नाहीत</string>
     <string name="core_settings_search_placeholder">शोध सेटिंग्ज</string>
-    <string name="core_settings_subtitle">LEVYRA सानुकूलित करा</string>
+    <string name="core_settings_subtitle">AURALIS सानुकूलित करा</string>
     <string name="core_share">शेअर करा</string>
     <string name="core_share_diagnostics">निदान शेअर करा</string>
     <string name="core_share_lyrics">बोल शेअर करा</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">किमान</string>
     <string name="core_share_lyrics_text_original">मूळ</string>
     <string name="core_share_lyrics_text_translation">भाषांतर</string>
-    <string name="core_share_playlist">Levyra प्लेलिस्ट शेअर करा</string>
+    <string name="core_share_playlist">AURALIS प्लेलिस्ट शेअर करा</string>
     <string name="core_share_song">गाणे शेअर करा</string>
     <string name="core_share_verses">शेअर करा</string>
     <string name="core_share_via">द्वारे शेअर करा</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">पिवळा</string>
     <string name="core_theme_studio">थीम स्टुडिओ</string>
     <string name="core_theme_studio_preview">पूर्वावलोकन</string>
-    <string name="core_theme_studio_subtitle">Levyra वर एक प्रीसेट ड्राइव्ह रंग</string>
-    <string name="core_theme_subtitle">तुमचा LEVYRA लुक निवडा</string>
+    <string name="core_theme_studio_subtitle">AURALIS वर एक प्रीसेट ड्राइव्ह रंग</string>
+    <string name="core_theme_subtitle">तुमचा AURALIS लुक निवडा</string>
     <string name="core_themes">थीम</string>
     <string name="core_timer">टाइमर</string>
     <string name="core_top50_charts">शीर्ष 50 चार्ट</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">वारंवारता</string>
     <string name="core_vault_backup_location">बॅकअप स्थान</string>
     <string name="core_vault_backup_location_internal">अंतर्गत स्टोरेज वापरा</string>
-    <string name="core_vault_backup_location_internal_subtitle">Levyra च्या अंतर्गत फोल्डरवर परत जा</string>
+    <string name="core_vault_backup_location_internal_subtitle">AURALIS च्या अंतर्गत फोल्डरवर परत जा</string>
     <string name="core_vault_backup_location_saf_selected">सिस्टम पिकरसह फोल्डर निवडले</string>
     <string name="core_vault_backup_location_subtitle">स्वयंचलित बॅकअप कुठे सेव्ह केले जातात ते निवडा</string>
     <string name="core_vault_backup_monthly">मासिक</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">तयार केले</string>
     <string name="core_vault_restore_preview_incompatible">या आवृत्तीशी विसंगत बॅकअप</string>
     <string name="core_vault_restore_preview_size">आकार</string>
-    <string name="core_vault_restore_preview_title">Levyra पुनर्संचयित करा</string>
-    <string name="core_vault_restore_preview_version">Levyra आवृत्ती</string>
+    <string name="core_vault_restore_preview_title">AURALIS पुनर्संचयित करा</string>
+    <string name="core_vault_restore_preview_version">AURALIS आवृत्ती</string>
     <string name="core_vault_screen_title">बॅकअप आणि पुनर्संचयित करा</string>
     <string name="core_vault_subtitle">प्लेलिस्ट, आवडी, इतिहास आणि सेटिंग्ज संरक्षित करा</string>
     <string name="core_version_label">आवृत्ती</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">ऑटो</string>
     <string name="core_visual_performance_auto_subtitle">बॅटरी सेव्हर किंवा कमी मेमरीसह हलके प्रभाव</string>
     <string name="core_visual_performance_full">पूर्ण</string>
-    <string name="core_visual_performance_full_subtitle">प्रत्येक प्रभाव, मानक Levyra देखावा</string>
+    <string name="core_visual_performance_full_subtitle">प्रत्येक प्रभाव, मानक AURALIS देखावा</string>
     <string name="core_visual_performance_smooth">गुळगुळीत</string>
     <string name="core_visual_performance_smooth_subtitle">हलके प्रभाव, समान वैशिष्ट्ये</string>
     <string name="core_voice">आवाज</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">तुम्ही प्रत्यक्षात कसे ऐकता</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">ॲप फॉन्ट</string>
-    <string name="core_app_font_subtitle">Levyra वर वापरलेला टाइपफेस निवडा</string>
+    <string name="core_app_font_subtitle">AURALIS वर वापरलेला टाइपफेस निवडा</string>
     <string name="core_audio_efficiency_title">ऑडिओ कार्यक्षमता</string>
     <string name="core_audio_efficiency_subtitle">जेव्हा तुमचे डिव्हाइस आणि वर्तमान ऑडिओ सेटिंग्ज त्यास समर्थन देतात तेव्हा हार्डवेअर ऑडिओ ऑफलोड वापरा.</string>
     <string name="core_audio_efficiency_automatic">स्वयंचलित</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">सिनेमा</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">तजेला</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">सफरचंद</string>
     <string name="player_deck_short_pulse">लेट नाईट</string>

@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">आउटपुट डिवाइस</string>
-    <string name="desktop_audio_output_body">चुनें कि Levyra ऑडियो कहाँ भेजे</string>
+    <string name="desktop_audio_output_body">चुनें कि AURALIS ऑडियो कहाँ भेजे</string>
     <string name="desktop_audio_output_empty">अभी कोई डिवाइस नहीं मिला।</string>
     <string name="desktop_audio_output_refresh">डिवाइस खोजें</string>
     <string name="desktop_audio_output_system_default">सिस्टम डिफ़ॉल्ट</string>
-    <string name="desktop_audio_output_unavailable">चुना गया डिवाइस उपलब्ध नहीं है। वापस आने तक Levyra सिस्टम डिफ़ॉल्ट पर चलता रहेगा।</string>
+    <string name="desktop_audio_output_unavailable">चुना गया डिवाइस उपलब्ध नहीं है। वापस आने तक AURALIS सिस्टम डिफ़ॉल्ट पर चलता रहेगा।</string>
     <string name="desktop_crossfade">क्रॉसफ़ेड</string>
     <string name="desktop_crossfade_body">एक ट्रैक के अंत को अगले की शुरुआत के साथ मिलाता है</string>
-    <string name="desktop_custom_title_bar">Levyra टाइटल बार</string>
-    <string name="desktop_custom_title_bar_body">सिस्टम के बजाय Levyra की विंडो बार का उपयोग करें</string>
+    <string name="desktop_custom_title_bar">AURALIS टाइटल बार</string>
+    <string name="desktop_custom_title_bar_body">सिस्टम के बजाय AURALIS की विंडो बार का उपयोग करें</string>
     <string name="desktop_equalizer_preset">प्रीसेट</string>
     <string name="desktop_equalizer_preset_acoustic">ध्वनिक</string>
     <string name="desktop_equalizer_preset_bass_boost">बास बूस्ट</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">पॉप</string>
     <string name="desktop_equalizer_preset_rock">रॉक</string>
     <string name="desktop_equalizer_preset_vocal">वोकल</string>
-    <string name="desktop_icon_studio_note">विंडो, टास्कबार और सिस्टम ट्रे का आइकन, ऐप के शॉर्टकट और ऐप के अंदर Levyra का लोगो भी बदलता है।</string>
+    <string name="desktop_icon_studio_note">विंडो, टास्कबार और सिस्टम ट्रे का आइकन, ऐप के शॉर्टकट और ऐप के अंदर AURALIS का लोगो भी बदलता है।</string>
     <string name="desktop_local_music">लोकल फ़ाइलें</string>
     <string name="desktop_local_music_add_folder">फ़ोल्डर जोड़ें</string>
     <string name="desktop_local_music_deep_scan">गहरा स्कैन</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">स्कैन हो रहा है</string>
     <string name="desktop_local_music_subtitle">इस कंप्यूटर पर सहेजा गया संगीत</string>
     <string name="desktop_media_keys">मीडिया कुंजियाँ</string>
-    <string name="desktop_media_keys_body">Levyra के बैकग्राउंड में होने पर भी मीडिया कुंजियों से प्लेबैक नियंत्रित करें</string>
+    <string name="desktop_media_keys_body">AURALIS के बैकग्राउंड में होने पर भी मीडिया कुंजियों से प्लेबैक नियंत्रित करें</string>
     <string name="desktop_mini_player">मिनी प्लेयर</string>
     <string name="desktop_playback_speed">प्लेबैक गति</string>
     <string name="desktop_playlist_export">प्लेलिस्ट निर्यात करें</string>

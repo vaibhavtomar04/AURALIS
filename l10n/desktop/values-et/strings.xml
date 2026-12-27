@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Väljundseade</string>
-    <string name="desktop_audio_output_body">Vali, kuhu Levyra heli saadab</string>
+    <string name="desktop_audio_output_body">Vali, kuhu AURALIS heli saadab</string>
     <string name="desktop_audio_output_empty">Ühtegi seadet pole veel tuvastatud.</string>
     <string name="desktop_audio_output_refresh">Tuvasta seadmed</string>
     <string name="desktop_audio_output_system_default">Süsteemi vaikeväärtus</string>
-    <string name="desktop_audio_output_unavailable">Valitud seade pole saadaval. Levyra jätkab esitamist süsteemi vaikeseadmes, kuni see naaseb.</string>
+    <string name="desktop_audio_output_unavailable">Valitud seade pole saadaval. AURALIS jätkab esitamist süsteemi vaikeseadmes, kuni see naaseb.</string>
     <string name="desktop_crossfade">Ristüleminek</string>
     <string name="desktop_crossfade_body">Hajuta loo lõpp ja järgmise loo algus kohakuti</string>
-    <string name="desktop_custom_title_bar">Levyra tiitliriba</string>
-    <string name="desktop_custom_title_bar_body">Kasuta süsteemi akna riba asemel Levyra oma</string>
+    <string name="desktop_custom_title_bar">AURALIS tiitliriba</string>
+    <string name="desktop_custom_title_bar_body">Kasuta süsteemi akna riba asemel AURALIS oma</string>
     <string name="desktop_equalizer_preset">Eelseadistus</string>
     <string name="desktop_equalizer_preset_acoustic">Akustiline</string>
     <string name="desktop_equalizer_preset_bass_boost">Bassi võimendus</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Vokaal</string>
-    <string name="desktop_icon_studio_note">Muudab ka akna, tegumiriba ja teavitusala ikooni, rakenduse otseteid ja Levyra logo rakenduses.</string>
+    <string name="desktop_icon_studio_note">Muudab ka akna, tegumiriba ja teavitusala ikooni, rakenduse otseteid ja AURALIS logo rakenduses.</string>
     <string name="desktop_local_music">Kohalikud failid</string>
     <string name="desktop_local_music_add_folder">Lisa kaust</string>
     <string name="desktop_local_music_deep_scan">Põhjalik skannimine</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Skannimine</string>
     <string name="desktop_local_music_subtitle">Sellesse arvutisse salvestatud muusika</string>
     <string name="desktop_media_keys">Meediaklahvid</string>
-    <string name="desktop_media_keys_body">Juhi esitust meediaklahvidega ka siis, kui Levyra töötab taustal</string>
+    <string name="desktop_media_keys_body">Juhi esitust meediaklahvidega ka siis, kui AURALIS töötab taustal</string>
     <string name="desktop_mini_player">Minimängija</string>
     <string name="desktop_playback_speed">Esituskiirus</string>
     <string name="desktop_playlist_export">Ekspordi esitusloend</string>

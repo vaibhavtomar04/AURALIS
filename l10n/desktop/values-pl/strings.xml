@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Urządzenie wyjściowe</string>
-    <string name="desktop_audio_output_body">Wybierz, dokąd Levyra wysyła dźwięk</string>
+    <string name="desktop_audio_output_body">Wybierz, dokąd AURALIS wysyła dźwięk</string>
     <string name="desktop_audio_output_empty">Nie wykryto jeszcze żadnego urządzenia.</string>
     <string name="desktop_audio_output_refresh">Wykryj urządzenia</string>
     <string name="desktop_audio_output_system_default">Domyślne systemowe</string>
-    <string name="desktop_audio_output_unavailable">Wybrane urządzenie jest niedostępne. Levyra gra na domyślnym systemowym, dopóki nie wróci.</string>
+    <string name="desktop_audio_output_unavailable">Wybrane urządzenie jest niedostępne. AURALIS gra na domyślnym systemowym, dopóki nie wróci.</string>
     <string name="desktop_crossfade">Płynne przejście</string>
     <string name="desktop_crossfade_body">Nakłada koniec utworu na początek następnego</string>
-    <string name="desktop_custom_title_bar">Pasek tytułu Levyra</string>
-    <string name="desktop_custom_title_bar_body">Używaj paska okna Levyra zamiast systemowego</string>
+    <string name="desktop_custom_title_bar">Pasek tytułu AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Używaj paska okna AURALIS zamiast systemowego</string>
     <string name="desktop_equalizer_preset">Ustawienie</string>
     <string name="desktop_equalizer_preset_acoustic">Akustyczna</string>
     <string name="desktop_equalizer_preset_bass_boost">Wzmocnienie basu</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Wokal</string>
-    <string name="desktop_icon_studio_note">Zmienia też ikonę okna, paska zadań i zasobnika systemowego, skróty aplikacji oraz logo Levyra w aplikacji.</string>
+    <string name="desktop_icon_studio_note">Zmienia też ikonę okna, paska zadań i zasobnika systemowego, skróty aplikacji oraz logo AURALIS w aplikacji.</string>
     <string name="desktop_local_music">Pliki lokalne</string>
     <string name="desktop_local_music_add_folder">Dodaj folder</string>
     <string name="desktop_local_music_deep_scan">Pełne skanowanie</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Skanowanie</string>
     <string name="desktop_local_music_subtitle">Muzyka zapisana na tym komputerze</string>
     <string name="desktop_media_keys">Klawisze multimedialne</string>
-    <string name="desktop_media_keys_body">Steruj odtwarzaniem klawiszami multimedialnymi, gdy Levyra działa w tle</string>
+    <string name="desktop_media_keys_body">Steruj odtwarzaniem klawiszami multimedialnymi, gdy AURALIS działa w tle</string>
     <string name="desktop_mini_player">Mini odtwarzacz</string>
     <string name="desktop_playback_speed">Prędkość odtwarzania</string>
     <string name="desktop_playlist_export">Eksportuj playlistę</string>

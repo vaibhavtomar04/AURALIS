@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">Предпочитане на FLAC без загуби</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Ефекти, преходи и отклик при натискане на карти</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">ПРИЛОЖЕНИЕ</string>
-    <string name="core_app_up_to_date">LEVYRA е актуализирана</string>
-    <string name="core_app_update_available">Налична е LEVYRA {version}</string>
+    <string name="core_app_up_to_date">AURALIS е актуализирана</string>
+    <string name="core_app_update_available">Налична е AURALIS {version}</string>
     <string name="core_app_update_check_failed">Проверката за актуализации не бе успешна</string>
     <string name="core_artist_label">Изпълнител</string>
     <string name="core_artist_profile_unavailable">Профилът на изпълнителя не е наличен</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Усилване на баса</string>
     <string name="core_battery_unrestricted">Неограничено възпроизвеждане във фонов режим</string>
     <string name="core_battery_unrestricted_active">Активно — системата няма да спира възпроизвеждането</string>
-    <string name="core_battery_unrestricted_subtitle">Изключи Levyra от оптимизацията на батерията, за да свири музиката и при изключен екран</string>
+    <string name="core_battery_unrestricted_subtitle">Изключи AURALIS от оптимизацията на батерията, за да свири музиката и при изключен екран</string>
     <string name="core_biography">Биография</string>
     <string name="core_brightness">Яркост</string>
     <string name="core_cancel">Отказ</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Коментарите са изключени</string>
     <string name="core_comments_label">Коментари</string>
     <string name="core_comments_overline">Всички говорят</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Запазване на изтеглянията в</string>
     <string name="core_download_destination_private">Частно хранилище</string>
     <string name="core_download_destination_public">Папка Музика</string>
-    <string name="core_download_destination_subtitle">Частното хранилище ги пази в Levyra. Папка Музика запазва обикновени аудиофайлове, които други приложения могат да отварят.</string>
+    <string name="core_download_destination_subtitle">Частното хранилище ги пази в AURALIS. Папка Музика запазва обикновени аудиофайлове, които други приложения могат да отварят.</string>
     <string name="core_download_embed_artwork">Вградена обложка</string>
     <string name="core_download_embed_artwork_subtitle">Вгражда официалната обложка в песента</string>
     <string name="core_download_embed_metadata">Вградени метаданни</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Запазва по изпълнител и албум без дублиране на файлове</string>
     <string name="core_download_in_progress">Изтегляне в ход</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">Изтегли плейлиста</string>
     <string name="core_download_preset_automatic">Автоматично</string>
     <string name="core_download_preset_data_saver">Пестене на данни</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Ограничение на скоростта</string>
     <string name="core_download_speed_limit_subtitle">Ограничава използването на мрежата при изтегляне</string>
     <string name="core_download_speed_unlimited">Без ограничение</string>
-    <string name="core_download_track_hint">Докоснете „Изтегляне“ при песен, за да я слушате офлайн в Levyra.</string>
+    <string name="core_download_track_hint">Докоснете „Изтегляне“ при песен, за да я слушате офлайн в AURALIS.</string>
     <string name="core_download_verify_file">Проверка на файла</string>
     <string name="core_download_verify_file_subtitle">Проверява подпис, размер и четимост преди завършване</string>
     <string name="core_downloaded">Изтеглено</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Имаш инсталирана последната версия</string>
     <string name="core_latest_version_ready">готова за изтегляне</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">Библиотека</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Разреши достъпа</string>
     <string name="core_local_hide_folder">Скрий тази папка</string>
     <string name="core_local_on_device">На устройството</string>
-    <string name="core_local_on_device_subtitle">Музиката, запазена на този телефон, индексирана от Levyra.</string>
-    <string name="core_local_permission_required">Levyra има нужда от достъп до аудиофайловете ти, за да създаде локалната библиотека.</string>
-    <string name="core_local_rebuild_levyra">Възстановяване на изтеглянията на Levyra</string>
+    <string name="core_local_on_device_subtitle">Музиката, запазена на този телефон, индексирана от AURALIS.</string>
+    <string name="core_local_permission_required">AURALIS има нужда от достъп до аудиофайловете ти, за да създаде локалната библиотека.</string>
+    <string name="core_local_rebuild_levyra">Възстановяване на изтеглянията на AURALIS</string>
     <string name="core_local_scan_full">Пълно сканиране</string>
     <string name="core_local_scan_quick">Бързо сканиране</string>
     <string name="core_local_scan_summary">%1$d нови · %2$d обновени · %3$d недостъпни</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Таговете са запазени</string>
     <string name="core_local_tag_saving">Запазване…</string>
     <string name="core_local_tag_title">Заглавие</string>
-    <string name="core_local_tag_too_large">Файлът е твърде голям, за да може Levyra безопасно да редактира таговете му.</string>
+    <string name="core_local_tag_too_large">Файлът е твърде голям, за да може AURALIS безопасно да редактира таговете му.</string>
     <string name="core_local_tag_track">Песен</string>
     <string name="core_local_tag_unsupported">Безопасното редактиране на тагове не е налично за този файлов формат.</string>
     <string name="core_local_tag_write_failed">Тези тагове не можаха да бъдат записани.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Замъглена обложка</string>
     <string name="core_lyrics_studio_bg_cinematic">Кинематографична атмосфера</string>
     <string name="core_lyrics_studio_bg_gradient">Динамичен градиент</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Плътен тъмен</string>
     <string name="core_lyrics_studio_color_auto">Обложка</string>
     <string name="core_lyrics_studio_color_custom">Персонализиран</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Подчертава активния ред с дълбочина</string>
     <string name="core_lyrics_style_minimal">Минимален</string>
     <string name="core_lyrics_style_minimal_desc">Изчистен, центриран и без разсейване</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Класически изглед с максимална съвместимост</string>
     <string name="core_lyrics_synced_status">Синхронизиран</string>
     <string name="core_lyrics_translation_download_required">Езикът за превод не е изтеглен · Докоснете, за да го изтеглите</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Изберете същата папка, в която е запазено това изтегляне.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Сияние на обложката, вълнова лента за превъртане и голям бутон за пускане.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Обложка, светлина и контроли върху една плавна повърхност.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Оформена обложка и изразителни тонални бутони.</string>
     <string name="core_player_deck_immersive_hint">Сияйна обложка, дискретни бутони.</string>
-    <string name="core_player_deck_landscape_note">Видео, радио и хоризонтален режим използват Levyra.</string>
+    <string name="core_player_deck_landscape_note">Видео, радио и хоризонтален режим използват AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Аудио пулс на живо.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Текуща</string>
     <string name="core_queue_space_delete">Изтриване на опашката</string>
     <string name="core_queue_space_delete_confirm">Да се изтрие ли тази опашка? Песните остават в библиотеката.</string>
-    <string name="core_queue_space_delete_last">Levyra винаги пази една опашка. Изчисти я вместо това.</string>
+    <string name="core_queue_space_delete_last">AURALIS винаги пази една опашка. Изчисти я вместо това.</string>
     <string name="core_queue_space_duplicate">Дублиране на опашката</string>
     <string name="core_queue_space_empty">Все още е празна</string>
     <string name="core_queue_space_name_hint">Име на опашката</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">h</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">Моята бележка за слушане в Levyra</string>
+    <string name="core_receipt_caption">Моята бележка за слушане в AURALIS</string>
     <string name="core_receipt_empty">Слушай няколко песни в този период, за да отпечаташ бележката си.</string>
     <string name="core_receipt_entry_subtitle">Превърни този период в карта за споделяне</string>
     <string name="core_receipt_entry_title">Твоята бележка за слушане</string>
     <string name="core_receipt_minutes_listened">МИНУТИ СЛУШАНЕ</string>
     <string name="core_receipt_preview_description">Преглед на бележката за слушане</string>
     <string name="core_receipt_save_failed">Изображението не бе запазено. Опитай отново.</string>
-    <string name="core_receipt_saved">Запазено в Снимки/Levyra</string>
+    <string name="core_receipt_saved">Запазено в Снимки/AURALIS</string>
     <string name="core_receipt_style_aurora">Аврора</string>
     <string name="core_receipt_style_noir">Ноар</string>
     <string name="core_receipt_style_paper">Хартия</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Наскоро намерени</string>
     <string name="core_recent_searches">Скорошни търсения</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">Рестартирай сега</string>
     <string name="core_restart_required_body">Езикът е запазен. Рестартирай приложението сега, за да се презаредят чисто всички екрани.</string>
-    <string name="core_restart_required_title">Да рестартираме ли LEVYRA?</string>
+    <string name="core_restart_required_title">Да рестартираме ли AURALIS?</string>
     <string name="core_restore_backup">Възстанови резервно копие</string>
     <string name="core_restore_backup_subtitle">Проверява схемата и контролната сума, преди да замени локалните данни</string>
     <string name="core_resume_download">Продължи изтеглянето</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Настройки</string>
     <string name="core_settings_search_empty">Няма намерени настройки</string>
     <string name="core_settings_search_placeholder">Търсене в настройките</string>
-    <string name="core_settings_subtitle">Персонализирай LEVYRA</string>
+    <string name="core_settings_subtitle">Персонализирай AURALIS</string>
     <string name="core_share">Сподели</string>
     <string name="core_share_diagnostics">Сподели диагностиката</string>
     <string name="core_share_lyrics">Сподели текста</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Минималистичен</string>
     <string name="core_share_lyrics_text_original">Оригинал</string>
     <string name="core_share_lyrics_text_translation">Превод</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">Сподели песента</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">Сподели чрез</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">Избери визията на LEVYRA</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">Избери визията на AURALIS</string>
     <string name="core_themes">Теми</string>
     <string name="core_timer">Таймер</string>
     <string name="core_top50_charts">Класации Топ 50</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Честота</string>
     <string name="core_vault_backup_location">Местоположение на копията</string>
     <string name="core_vault_backup_location_internal">Използвай вътрешната памет</string>
-    <string name="core_vault_backup_location_internal_subtitle">Обратно към вътрешната папка на Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Обратно към вътрешната папка на AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Папка, избрана със системния избор</string>
     <string name="core_vault_backup_location_subtitle">Изберете къде да се записват автоматичните копия</string>
     <string name="core_vault_backup_monthly">Всеки месец</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Създадено</string>
     <string name="core_vault_restore_preview_incompatible">Копието не е съвместимо с тази версия</string>
     <string name="core_vault_restore_preview_size">Размер</string>
-    <string name="core_vault_restore_preview_title">Възстанови Levyra</string>
-    <string name="core_vault_restore_preview_version">Версия на Levyra</string>
+    <string name="core_vault_restore_preview_title">Възстанови AURALIS</string>
+    <string name="core_vault_restore_preview_version">Версия на AURALIS</string>
     <string name="core_vault_screen_title">Резервно копие и възстановяване</string>
     <string name="core_vault_subtitle">Пази плейлисти, любими, история и настройки</string>
     <string name="core_version_label">Версия</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Авто</string>
     <string name="core_visual_performance_auto_subtitle">По-леки ефекти при пестене на батерия или малко памет</string>
     <string name="core_visual_performance_full">Пълен</string>
-    <string name="core_visual_performance_full_subtitle">Всички ефекти, стандартният вид на Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Всички ефекти, стандартният вид на AURALIS</string>
     <string name="core_visual_performance_smooth">Плавен</string>
     <string name="core_visual_performance_smooth_subtitle">По-леки ефекти, същите функции</string>
     <string name="core_voice">Глас</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">Енергийна ефективност на звука</string>
     <string name="core_audio_efficiency_subtitle">Използва хардуерно обработване на звука, когато устройството и текущите аудио настройки го поддържат.</string>
     <string name="core_audio_efficiency_automatic">Автоматично</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">FLAC · Kayıpsız</string>
-    <string name="core_alternative_audio_subtitle">Levyra tam olarak aynı parça olduğunu doğrulayabildiğinde daha yüksek kaliteli harici bir ses akışı kullanır.</string>
+    <string name="core_alternative_audio_subtitle">AURALIS tam olarak aynı parça olduğunu doğrulayabildiğinde daha yüksek kaliteli harici bir ses akışı kullanır.</string>
     <string name="core_alternative_audio_title">Yüksek kaliteli alternatif ses</string>
     <string name="core_ambient_amoled_black">Gerçek siyah</string>
     <string name="core_ambient_amoled_black_subtitle">OLED paneller için saf siyah arka plan</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Efektler, geçişler ve kart dokunma geri bildirimi</string>
     <string name="core_api_key_label">API anahtarı</string>
     <string name="core_app">UYGULAMA</string>
-    <string name="core_app_up_to_date">LEVYRA güncel</string>
-    <string name="core_app_update_available">LEVYRA {version} kullanılabilir</string>
+    <string name="core_app_up_to_date">AURALIS güncel</string>
+    <string name="core_app_update_available">AURALIS {version} kullanılabilir</string>
     <string name="core_app_update_check_failed">Güncellemeler denetlenemedi</string>
     <string name="core_artist_label">Sanatçı</string>
     <string name="core_artist_profile_unavailable">Sanatçı profili kullanılamıyor</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Oynatma</string>
     <string name="core_audio_section_quality">Yayın kalitesi</string>
     <string name="core_audio_section_spatial">Uzamsal ses</string>
-    <string name="core_auto_eq_adjusted_notice">Kazançlar ara değerlendi ve Levyra aralığına sınırlandı</string>
+    <string name="core_auto_eq_adjusted_notice">Kazançlar ara değerlendi ve AURALIS aralığına sınırlandı</string>
     <string name="core_auto_eq_apply">Uygula</string>
     <string name="core_auto_eq_catalog">Kulaklık kataloğu</string>
     <string name="core_auto_eq_catalog_attribution">AutoEq projesinden ölçümler (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Bas güçlendirme</string>
     <string name="core_battery_unrestricted">Sınırsız arka plan oynatma</string>
     <string name="core_battery_unrestricted_active">Etkin — sistem oynatmayı durdurmayacak</string>
-    <string name="core_battery_unrestricted_subtitle">Ekran kapalıyken müziğin devam etmesi için Levyra\'yı pil optimizasyonundan hariç tutun</string>
+    <string name="core_battery_unrestricted_subtitle">Ekran kapalıyken müziğin devam etmesi için AURALIS\'yı pil optimizasyonundan hariç tutun</string>
     <string name="core_biography">Biyografi</string>
     <string name="core_brightness">Parlaklık</string>
     <string name="core_cancel">İptal</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Bugün güncellendi</string>
     <string name="core_collection_workout">Antrenman enerjisi</string>
     <string name="core_collections_subtitle">Sevdiğin müziğe göre hazırlanmış çalma listeleri</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Yorumlar kapalı</string>
     <string name="core_comments_label">Yorumlar</string>
     <string name="core_comments_overline">Gündemde</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">İndirmeleri şuraya kaydet</string>
     <string name="core_download_destination_private">Özel depolama</string>
     <string name="core_download_destination_public">Müzik klasörü</string>
-    <string name="core_download_destination_subtitle">Özel depolama onları Levyra içinde tutar. Müzik klasörü, diğer uygulamaların açabileceği normal ses dosyaları kaydeder.</string>
+    <string name="core_download_destination_subtitle">Özel depolama onları AURALIS içinde tutar. Müzik klasörü, diğer uygulamaların açabileceği normal ses dosyaları kaydeder.</string>
     <string name="core_download_embed_artwork">Gömülü kapak</string>
     <string name="core_download_embed_artwork_subtitle">Resmi kapağı parçaya gömer</string>
     <string name="core_download_embed_metadata">Gömülü meta veriler</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Dosyaları çoğaltmadan sanatçı ve albüme göre kaydeder</string>
     <string name="core_download_in_progress">İndirme sürüyor</string>
     <string name="core_download_location">İndirme konumu</string>
-    <string name="core_download_location_default">Music/Levyra (varsayılan)</string>
-    <string name="core_download_location_permission_failed">Levyra bu klasöre yazma erişimini koruyamadı</string>
+    <string name="core_download_location_default">Music/AURALIS (varsayılan)</string>
+    <string name="core_download_location_permission_failed">AURALIS bu klasöre yazma erişimini koruyamadı</string>
     <string name="core_download_location_reset">Varsayılan klasörü kullan</string>
-    <string name="core_download_location_reset_subtitle">Yeni indirmeleri Music/Levyra içine kaydet</string>
+    <string name="core_download_location_reset_subtitle">Yeni indirmeleri Music/AURALIS içine kaydet</string>
     <string name="core_download_location_subtitle">Dahili depolamayı veya SD karttaki bir klasörü seçin</string>
-    <string name="core_download_location_unavailable">Seçilen klasör kullanılamıyor — Music/Levyra kullanılacak</string>
+    <string name="core_download_location_unavailable">Seçilen klasör kullanılamıyor — Music/AURALIS kullanılacak</string>
     <string name="core_download_playlist">Playlisti indir</string>
     <string name="core_download_preset_automatic">Otomatik</string>
     <string name="core_download_preset_data_saver">Veri tasarrufu</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Hız sınırı</string>
     <string name="core_download_speed_limit_subtitle">İndirme sırasında ağ kullanımını sınırlar</string>
     <string name="core_download_speed_unlimited">Sınırsız</string>
-    <string name="core_download_track_hint">Bir şarkıyı Levyra\'da çevrimdışı dinlemek için İndir\'e dokun.</string>
+    <string name="core_download_track_hint">Bir şarkıyı AURALIS\'da çevrimdışı dinlemek için İndir\'e dokun.</string>
     <string name="core_download_verify_file">Dosya doğrulama</string>
     <string name="core_download_verify_file_subtitle">Tamamlamadan önce imza, boyut ve okunabilirliği doğrular</string>
     <string name="core_downloaded">İndirildi</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">En son sürüm yüklü</string>
     <string name="core_latest_version_ready">indirilmeye hazır</string>
     <string name="core_less_like_this">Buna benzer daha az</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Seçkisi</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Seçkisi</string>
     <string name="core_library">Kitaplık</string>
     <string name="core_library_sort_ascending">A\'dan Z\'ye</string>
     <string name="core_library_sort_by">Sıralama ölçütü</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Erişime izin ver</string>
     <string name="core_local_hide_folder">Bu klasörü gizle</string>
     <string name="core_local_on_device">Cihazda</string>
-    <string name="core_local_on_device_subtitle">Bu telefonda saklanan müzik, Levyra tarafından dizinlendi.</string>
-    <string name="core_local_permission_required">Levyra\'nın yerel kitaplığı oluşturmak için ses dosyalarına erişmesi gerekiyor.</string>
-    <string name="core_local_rebuild_levyra">Levyra indirmelerini yeniden oluştur</string>
+    <string name="core_local_on_device_subtitle">Bu telefonda saklanan müzik, AURALIS tarafından dizinlendi.</string>
+    <string name="core_local_permission_required">AURALIS\'nın yerel kitaplığı oluşturmak için ses dosyalarına erişmesi gerekiyor.</string>
+    <string name="core_local_rebuild_levyra">AURALIS indirmelerini yeniden oluştur</string>
     <string name="core_local_scan_full">Tam tarama</string>
     <string name="core_local_scan_quick">Hızlı tarama</string>
     <string name="core_local_scan_summary">%1$d yeni · %2$d güncellendi · %3$d kullanılamıyor</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Etiketler kaydedildi</string>
     <string name="core_local_tag_saving">Kaydediliyor…</string>
     <string name="core_local_tag_title">Başlık</string>
-    <string name="core_local_tag_too_large">Bu dosya, Levyra\'nın etiketlerini güvenle düzenleyebilmesi için fazla büyük.</string>
+    <string name="core_local_tag_too_large">Bu dosya, AURALIS\'nın etiketlerini güvenle düzenleyebilmesi için fazla büyük.</string>
     <string name="core_local_tag_track">Parça</string>
     <string name="core_local_tag_unsupported">Güvenli etiket düzenleme bu dosya biçimi için kullanılamıyor.</string>
     <string name="core_local_tag_write_failed">Bu etiketler yazılamadı.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Bulanık Kapak</string>
     <string name="core_lyrics_studio_bg_cinematic">Sinematik Atmosfer</string>
     <string name="core_lyrics_studio_bg_gradient">Dinamik Gradyan</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Orijinal</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Orijinal</string>
     <string name="core_lyrics_studio_bg_solid">Düz Koyu</string>
     <string name="core_lyrics_studio_color_auto">Kapak</string>
     <string name="core_lyrics_studio_color_custom">Özel</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Aktif satırı derinlikle belirginleştirir</string>
     <string name="core_lyrics_style_minimal">Minimal</string>
     <string name="core_lyrics_style_minimal_desc">Sade, ortalanmış ve dikkat dağıtmayan</string>
-    <string name="core_lyrics_style_original">Levyra Orijinal</string>
+    <string name="core_lyrics_style_original">AURALIS Orijinal</string>
     <string name="core_lyrics_style_original_desc">Maksimum uyumlulukla klasik görünüm</string>
     <string name="core_lyrics_synced_status">Senkronize</string>
     <string name="core_lyrics_translation_download_required">Çeviri dili indirilmedi · Almak için dokunun</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Bu indirmenin kaydedildiği klasörün aynısını seçin.</string>
     <string name="core_offline_home_downloads">İndirilenler</string>
     <string name="core_offline_home_favorites">Favoriler</string>
-    <string name="core_offline_home_message">Levyra bu cihazda kayıtlı müzikleri gösteriyor.</string>
+    <string name="core_offline_home_message">AURALIS bu cihazda kayıtlı müzikleri gösteriyor.</string>
     <string name="core_offline_home_playlists">Çevrimdışı çalma listeleri</string>
     <string name="core_offline_home_recent">Son çalınanlar</string>
     <string name="core_offline_home_retry">Yeniden dene</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Kapak ışıltısı, dalga formu arama ve büyük oynat tuşu.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Kapak, ışık ve kontroller tek akışkan yüzeyde.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Şekilli kapak ve belirgin tonlu kontroller.</string>
     <string name="core_player_deck_immersive_hint">Işıltılı kapak, sade kontroller.</string>
-    <string name="core_player_deck_landscape_note">Video, radyo ve yatay görünüm Levyra kullanır.</string>
+    <string name="core_player_deck_landscape_note">Video, radyo ve yatay görünüm AURALIS kullanır.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Canlı ses darbesi.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Geçerli</string>
     <string name="core_queue_space_delete">Kuyruğu sil</string>
     <string name="core_queue_space_delete_confirm">Bu kuyruk silinsin mi? Parçalar kitaplıkta kalır.</string>
-    <string name="core_queue_space_delete_last">Levyra her zaman bir kuyruk tutar. Bunun yerine boşalt.</string>
+    <string name="core_queue_space_delete_last">AURALIS her zaman bir kuyruk tutar. Bunun yerine boşalt.</string>
     <string name="core_queue_space_duplicate">Kuyruğu çoğalt</string>
     <string name="core_queue_space_empty">Hâlâ boş</string>
     <string name="core_queue_space_name_hint">Kuyruk adı</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">g</string>
     <string name="core_recap_unit_hours">sa</string>
     <string name="core_recap_unit_minutes">dk</string>
-    <string name="core_receipt_caption">Levyra\'daki dinleme fişim</string>
+    <string name="core_receipt_caption">AURALIS\'daki dinleme fişim</string>
     <string name="core_receipt_empty">Fişini yazdırmak için bu dönemde birkaç şarkı dinle.</string>
     <string name="core_receipt_entry_subtitle">Bu dönemi paylaşmaya değer bir karta dönüştür</string>
     <string name="core_receipt_entry_title">Dinleme fişin</string>
     <string name="core_receipt_minutes_listened">DİNLENEN DAKİKA</string>
     <string name="core_receipt_preview_description">Dinleme fişi önizlemesi</string>
     <string name="core_receipt_save_failed">Görsel kaydedilemedi. Tekrar dene.</string>
-    <string name="core_receipt_saved">Resimler/Levyra konumuna kaydedildi</string>
+    <string name="core_receipt_saved">Resimler/AURALIS konumuna kaydedildi</string>
     <string name="core_receipt_style_aurora">Aurora</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Kâğıt</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Son bulunanlar</string>
     <string name="core_recent_searches">Son aramalar</string>
     <string name="core_recognition_cancel_action">İptal</string>
-    <string name="core_recognition_catalog_match">Levyra içinde mevcut</string>
-    <string name="core_recognition_catalog_missing">Levyra kataloğunda bulunamadı</string>
+    <string name="core_recognition_catalog_match">AURALIS içinde mevcut</string>
+    <string name="core_recognition_catalog_missing">AURALIS kataloğunda bulunamadı</string>
     <string name="core_recognition_clear_history">Geçmişi temizle</string>
     <string name="core_recognition_failed">Tanıma başarısız oldu</string>
     <string name="core_recognition_history_empty">Tanınan parçalar burada görünür</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Tekrar ritmi</string>
     <string name="core_restart_now">Şimdi yeniden başlat</string>
     <string name="core_restart_required_body">Dil kaydedildi. Tüm ekranların doğru yüklenmesi için uygulamayı şimdi yeniden başlat.</string>
-    <string name="core_restart_required_title">LEVYRA yeniden başlatılsın mı?</string>
+    <string name="core_restart_required_title">AURALIS yeniden başlatılsın mı?</string>
     <string name="core_restore_backup">Yedeği geri yükle</string>
     <string name="core_restore_backup_subtitle">Yerel verileri değiştirmeden önce şemayı ve sağlama toplamını doğrular</string>
     <string name="core_resume_download">İndirmeyi sürdür</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Ayarlar</string>
     <string name="core_settings_search_empty">Ayar bulunamadı</string>
     <string name="core_settings_search_placeholder">Ayarlarda ara</string>
-    <string name="core_settings_subtitle">LEVYRA\'yı özelleştir</string>
+    <string name="core_settings_subtitle">AURALIS\'yı özelleştir</string>
     <string name="core_share">Paylaş</string>
     <string name="core_share_diagnostics">Tanılamayı paylaş</string>
     <string name="core_share_lyrics">Şarkı sözlerini paylaş</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimal</string>
     <string name="core_share_lyrics_text_original">Orijinal</string>
     <string name="core_share_lyrics_text_translation">Çeviri</string>
-    <string name="core_share_playlist">Levyra listesini paylaş</string>
+    <string name="core_share_playlist">AURALIS listesini paylaş</string>
     <string name="core_share_song">Şarkıyı paylaş</string>
     <string name="core_share_verses">Paylaş</string>
     <string name="core_share_via">Şununla paylaş</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Sarı</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Önizleme</string>
-    <string name="core_theme_studio_subtitle">Tek bir hazır ayar Levyra genelinde rengi belirler</string>
-    <string name="core_theme_subtitle">LEVYRA\'nın görünümünü seç</string>
+    <string name="core_theme_studio_subtitle">Tek bir hazır ayar AURALIS genelinde rengi belirler</string>
+    <string name="core_theme_subtitle">AURALIS\'nın görünümünü seç</string>
     <string name="core_themes">Temalar</string>
     <string name="core_timer">Zamanlayıcı</string>
     <string name="core_top50_charts">Top 50 listeleri</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Sıklık</string>
     <string name="core_vault_backup_location">Yedek konumu</string>
     <string name="core_vault_backup_location_internal">Dahili depolamayı kullan</string>
-    <string name="core_vault_backup_location_internal_subtitle">Levyra\'nın dahili klasörüne dön</string>
+    <string name="core_vault_backup_location_internal_subtitle">AURALIS\'nın dahili klasörüne dön</string>
     <string name="core_vault_backup_location_saf_selected">Sistem seçicisiyle seçilen klasör</string>
     <string name="core_vault_backup_location_subtitle">Otomatik yedeklerin nereye kaydedileceğini seçin</string>
     <string name="core_vault_backup_monthly">Her ay</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Oluşturulma</string>
     <string name="core_vault_restore_preview_incompatible">Yedek bu sürümle uyumlu değil</string>
     <string name="core_vault_restore_preview_size">Boyut</string>
-    <string name="core_vault_restore_preview_title">Levyra\'yı geri yükle</string>
-    <string name="core_vault_restore_preview_version">Levyra sürümü</string>
+    <string name="core_vault_restore_preview_title">AURALIS\'yı geri yükle</string>
+    <string name="core_vault_restore_preview_version">AURALIS sürümü</string>
     <string name="core_vault_screen_title">Yedekleme ve geri yükleme</string>
     <string name="core_vault_subtitle">Çalma listelerini, favorileri, geçmişi ve ayarları korur</string>
     <string name="core_version_label">Sürüm</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Otomatik</string>
     <string name="core_visual_performance_auto_subtitle">Pil tasarrufunda veya düşük bellekte daha hafif efektler</string>
     <string name="core_visual_performance_full">Tam</string>
-    <string name="core_visual_performance_full_subtitle">Tüm efektler, standart Levyra görünümü</string>
+    <string name="core_visual_performance_full_subtitle">Tüm efektler, standart AURALIS görünümü</string>
     <string name="core_visual_performance_smooth">Akıcı</string>
     <string name="core_visual_performance_smooth_subtitle">Daha hafif efektler, aynı özellikler</string>
     <string name="core_voice">Ses</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Gerçekte nasıl dinliyorsunuz</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">Uygulama yazı tipi</string>
-    <string name="core_app_font_subtitle">Levyra genelinde kullanılacak yazı tipini seç</string>
+    <string name="core_app_font_subtitle">AURALIS genelinde kullanılacak yazı tipini seç</string>
     <string name="core_audio_efficiency_title">Ses verimliliği</string>
     <string name="core_audio_efficiency_subtitle">Cihazın ve mevcut ses ayarlarının desteklediği durumlarda donanım ses aktarımını kullanır.</string>
     <string name="core_audio_efficiency_automatic">Otomatik</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

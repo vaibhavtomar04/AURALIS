@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">Prednost FLAC-u bez gubitaka</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Efekti, prijelazi i odziv pri pritisku kartica</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">APLIKACIJA</string>
-    <string name="core_app_up_to_date">LEVYRA je ažurirana</string>
-    <string name="core_app_update_available">Dostupna je LEVYRA {version}</string>
+    <string name="core_app_up_to_date">AURALIS je ažurirana</string>
+    <string name="core_app_update_available">Dostupna je AURALIS {version}</string>
     <string name="core_app_update_check_failed">Provjera ažuriranja nije uspjela</string>
     <string name="core_artist_label">Izvođač</string>
     <string name="core_artist_profile_unavailable">Profil izvođača nije dostupan</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Pojačanje basa</string>
     <string name="core_battery_unrestricted">Neograničena reprodukcija u pozadini</string>
     <string name="core_battery_unrestricted_active">Aktivno — sustav neće zaustaviti reprodukciju</string>
-    <string name="core_battery_unrestricted_subtitle">Izuzmi Levyra iz optimizacije baterije kako bi glazba svirala i s ugašenim zaslonom</string>
+    <string name="core_battery_unrestricted_subtitle">Izuzmi AURALIS iz optimizacije baterije kako bi glazba svirala i s ugašenim zaslonom</string>
     <string name="core_biography">Biografija</string>
     <string name="core_brightness">Svjetlina</string>
     <string name="core_cancel">Odustani</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Komentari su isključeni</string>
     <string name="core_comments_label">Komentari</string>
     <string name="core_comments_overline">Svi pričaju</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Sprema po izvođaču i albumu bez dupliciranja datoteka</string>
     <string name="core_download_in_progress">Preuzimanje u tijeku</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">Preuzmi popis</string>
     <string name="core_download_preset_automatic">Automatski</string>
     <string name="core_download_preset_data_saver">Ušteda podataka</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Imaš instaliranu najnoviju verziju</string>
     <string name="core_latest_version_ready">spremno za preuzimanje</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">Knjižnica</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -507,8 +507,8 @@
     <string name="core_local_hide_folder">Sakrij ovu mapu</string>
     <string name="core_local_on_device">Na uređaju</string>
     <string name="core_local_on_device_subtitle">Glazba spremljena na ovom telefonu, indeksirana Levyrom.</string>
-    <string name="core_local_permission_required">Levyra treba pristup tvojim zvučnim datotekama za lokalnu knjižnicu.</string>
-    <string name="core_local_rebuild_levyra">Obnovi Levyra preuzimanja</string>
+    <string name="core_local_permission_required">AURALIS treba pristup tvojim zvučnim datotekama za lokalnu knjižnicu.</string>
+    <string name="core_local_rebuild_levyra">Obnovi AURALIS preuzimanja</string>
     <string name="core_local_scan_full">Potpuno pretraživanje</string>
     <string name="core_local_scan_quick">Brzo pretraživanje</string>
     <string name="core_local_scan_summary">%1$d novih · %2$d ažuriranih · %3$d nedostupnih</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Oznake spremljene</string>
     <string name="core_local_tag_saving">Spremanje…</string>
     <string name="core_local_tag_title">Naslov</string>
-    <string name="core_local_tag_too_large">Ova je datoteka prevelika da bi Levyra mogla sigurno urediti njezine oznake.</string>
+    <string name="core_local_tag_too_large">Ova je datoteka prevelika da bi AURALIS mogla sigurno urediti njezine oznake.</string>
     <string name="core_local_tag_track">Pjesma</string>
     <string name="core_local_tag_unsupported">Sigurno uređivanje oznaka nije dostupno za ovaj format datoteke.</string>
     <string name="core_local_tag_write_failed">Nije moguće zapisati ove oznake.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Zamućena naslovnica</string>
     <string name="core_lyrics_studio_bg_cinematic">Filmska atmosfera</string>
     <string name="core_lyrics_studio_bg_gradient">Dinamički gradijent</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Jednobojna tamna</string>
     <string name="core_lyrics_studio_color_auto">Naslovnica</string>
     <string name="core_lyrics_studio_color_custom">Prilagođena</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Ističe aktivni redak dubinom</string>
     <string name="core_lyrics_style_minimal">Minimalistički</string>
     <string name="core_lyrics_style_minimal_desc">Čist, centriran i bez ometanja</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Klasičan izgled uz najveću kompatibilnost</string>
     <string name="core_lyrics_synced_status">Sinkronizirano</string>
     <string name="core_lyrics_translation_download_required">Jezik prijevoda nije preuzet · Dodirnite za preuzimanje</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Odaberite istu mapu u koju je ovo preuzimanje spremljeno.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,7 +877,7 @@
     <string name="core_player_deck_ember_hint">Sjaj omota, valni prikaz napretka i veliki gumb za reprodukciju.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Omot, svjetlo i kontrole na jednoj tekućoj površini.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Oblikovani omot i izražajne tonske kontrole.</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Trenutačni</string>
     <string name="core_queue_space_delete">Izbriši red</string>
     <string name="core_queue_space_delete_confirm">Izbrisati ovaj red? Pjesme ostaju u tvojoj knjižnici.</string>
-    <string name="core_queue_space_delete_last">Levyra uvijek zadrži jedan red. Radije ga isprazni.</string>
+    <string name="core_queue_space_delete_last">AURALIS uvijek zadrži jedan red. Radije ga isprazni.</string>
     <string name="core_queue_space_duplicate">Dupliciraj red</string>
     <string name="core_queue_space_empty">Još je prazan</string>
     <string name="core_queue_space_name_hint">Naziv reda</string>
@@ -1025,7 +1025,7 @@
     <string name="core_receipt_minutes_listened">MINUTA SLUŠANJA</string>
     <string name="core_receipt_preview_description">Pregled računa slušanja</string>
     <string name="core_receipt_save_failed">Slika se nije mogla spremiti. Pokušaj ponovno.</string>
-    <string name="core_receipt_saved">Spremljeno u Slike/Levyra</string>
+    <string name="core_receipt_saved">Spremljeno u Slike/AURALIS</string>
     <string name="core_receipt_style_aurora">Aurora</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Papir</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Nedavno pronađeno</string>
     <string name="core_recent_searches">Nedavna pretraživanja</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">Ponovno pokreni</string>
     <string name="core_restart_required_body">Jezik je spremljen. Ponovno pokreni aplikaciju sada kako bi se svi zasloni čisto učitali.</string>
-    <string name="core_restart_required_title">Ponovno pokrenuti LEVYRA?</string>
+    <string name="core_restart_required_title">Ponovno pokrenuti AURALIS?</string>
     <string name="core_restore_backup">Vrati sigurnosnu kopiju</string>
     <string name="core_restore_backup_subtitle">Provjerava shemu i kontrolni zbroj prije zamjene lokalnih podataka</string>
     <string name="core_resume_download">Nastavi preuzimanje</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Postavke</string>
     <string name="core_settings_search_empty">Nisu pronađene postavke</string>
     <string name="core_settings_search_placeholder">Pretraži postavke</string>
-    <string name="core_settings_subtitle">Prilagodi LEVYRA</string>
+    <string name="core_settings_subtitle">Prilagodi AURALIS</string>
     <string name="core_share">Podijeli</string>
     <string name="core_share_diagnostics">Podijeli dijagnostiku</string>
     <string name="core_share_lyrics">Podijeli stihove</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimalistički</string>
     <string name="core_share_lyrics_text_original">Izvornik</string>
     <string name="core_share_lyrics_text_translation">Prijevod</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">Podijeli pjesmu</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">Podijeli putem</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">Odaberi izgled LEVYRA</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">Odaberi izgled AURALIS</string>
     <string name="core_themes">Teme</string>
     <string name="core_timer">Mjerač vremena</string>
     <string name="core_top50_charts">Ljestvice Top 50</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">Učinkovitost zvuka</string>
     <string name="core_audio_efficiency_subtitle">Koristi hardversku obradu zvuka kada je uređaj i trenutačne postavke zvuka podržavaju.</string>
     <string name="core_audio_efficiency_automatic">Automatski</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

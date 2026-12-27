@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Perangkat keluaran</string>
-    <string name="desktop_audio_output_body">Pilih ke mana Levyra mengirim audio</string>
+    <string name="desktop_audio_output_body">Pilih ke mana AURALIS mengirim audio</string>
     <string name="desktop_audio_output_empty">Belum ada perangkat terdeteksi.</string>
     <string name="desktop_audio_output_refresh">Deteksi perangkat</string>
     <string name="desktop_audio_output_system_default">Bawaan sistem</string>
-    <string name="desktop_audio_output_unavailable">Perangkat pilihan tidak tersedia. Levyra tetap memutar lewat bawaan sistem sampai perangkat kembali.</string>
+    <string name="desktop_audio_output_unavailable">Perangkat pilihan tidak tersedia. AURALIS tetap memutar lewat bawaan sistem sampai perangkat kembali.</string>
     <string name="desktop_crossfade">Crossfade</string>
     <string name="desktop_crossfade_body">Menumpuk akhir lagu dengan awal lagu berikutnya</string>
-    <string name="desktop_custom_title_bar">Bilah judul Levyra</string>
-    <string name="desktop_custom_title_bar_body">Gunakan bilah jendela Levyra alih-alih milik sistem</string>
+    <string name="desktop_custom_title_bar">Bilah judul AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Gunakan bilah jendela AURALIS alih-alih milik sistem</string>
     <string name="desktop_equalizer_preset">Prasetel</string>
     <string name="desktop_equalizer_preset_acoustic">Akustik</string>
     <string name="desktop_equalizer_preset_bass_boost">Penguat bas</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Vokal</string>
-    <string name="desktop_icon_studio_note">Juga mengubah ikon jendela, bilah tugas, dan baki sistem, pintasan aplikasi, serta logo Levyra di dalam aplikasi.</string>
+    <string name="desktop_icon_studio_note">Juga mengubah ikon jendela, bilah tugas, dan baki sistem, pintasan aplikasi, serta logo AURALIS di dalam aplikasi.</string>
     <string name="desktop_local_music">Berkas lokal</string>
     <string name="desktop_local_music_add_folder">Tambah folder</string>
     <string name="desktop_local_music_deep_scan">Pindai menyeluruh</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Memindai</string>
     <string name="desktop_local_music_subtitle">Musik yang tersimpan di komputer ini</string>
     <string name="desktop_media_keys">Tombol media</string>
-    <string name="desktop_media_keys_body">Kendalikan pemutaran dengan tombol media meski Levyra berjalan di latar belakang</string>
+    <string name="desktop_media_keys_body">Kendalikan pemutaran dengan tombol media meski AURALIS berjalan di latar belakang</string>
     <string name="desktop_mini_player">Mini player</string>
     <string name="desktop_playback_speed">Kecepatan pemutaran</string>
     <string name="desktop_playlist_export">Ekspor daftar putar</string>

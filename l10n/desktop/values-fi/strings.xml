@@ -2,11 +2,11 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Ulostulolaite</string>
-    <string name="desktop_audio_output_body">Valitse, mihin Levyra lähettää äänen</string>
+    <string name="desktop_audio_output_body">Valitse, mihin AURALIS lähettää äänen</string>
     <string name="desktop_audio_output_empty">Laitteita ei havaittu vielä.</string>
     <string name="desktop_audio_output_refresh">Etsi laitteita</string>
     <string name="desktop_audio_output_system_default">Järjestelmän oletus</string>
-    <string name="desktop_audio_output_unavailable">Valittu laite ei ole käytettävissä. Levyra toistaa ääntä järjestelmän oletuslaitteella, kunnes se palaa.</string>
+    <string name="desktop_audio_output_unavailable">Valittu laite ei ole käytettävissä. AURALIS toistaa ääntä järjestelmän oletuslaitteella, kunnes se palaa.</string>
     <string name="desktop_crossfade">Ristihäivytys</string>
     <string name="desktop_crossfade_body">Häivyttää kappaleen lopun ja seuraavan alun päällekkäin</string>
     <string name="desktop_custom_title_bar">Levyran otsikkopalkki</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Laulu</string>
-    <string name="desktop_icon_studio_note">Vaihtaa myös ikkunan, tehtäväpalkin ja ilmoitusalueen kuvakkeen, sovelluksen pikakuvakkeet ja sovelluksen sisäisen Levyra-logon.</string>
+    <string name="desktop_icon_studio_note">Vaihtaa myös ikkunan, tehtäväpalkin ja ilmoitusalueen kuvakkeen, sovelluksen pikakuvakkeet ja sovelluksen sisäisen AURALIS-logon.</string>
     <string name="desktop_local_music">Paikalliset tiedostot</string>
     <string name="desktop_local_music_add_folder">Lisää kansio</string>
     <string name="desktop_local_music_deep_scan">Syväskannaus</string>

@@ -57,7 +57,7 @@
     <string name="core_api_key_label">API 키</string>
     <string name="core_app">앱</string>
     <string name="core_app_up_to_date">LEVYRA가 최신 상태입니다</string>
-    <string name="core_app_update_available">LEVYRA {version} 버전을 사용할 수 있습니다</string>
+    <string name="core_app_update_available">AURALIS {version} 버전을 사용할 수 있습니다</string>
     <string name="core_app_update_check_failed">업데이트를 확인하지 못했습니다</string>
     <string name="core_artist_label">아티스트</string>
     <string name="core_artist_profile_unavailable">아티스트 프로필을 사용할 수 없음</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">재생</string>
     <string name="core_audio_section_quality">스트리밍 음질</string>
     <string name="core_audio_section_spatial">공간 음향</string>
-    <string name="core_auto_eq_adjusted_notice">게인을 보간하고 Levyra 범위로 제한했습니다</string>
+    <string name="core_auto_eq_adjusted_notice">게인을 보간하고 AURALIS 범위로 제한했습니다</string>
     <string name="core_auto_eq_apply">적용</string>
     <string name="core_auto_eq_catalog">헤드폰 카탈로그</string>
     <string name="core_auto_eq_catalog_attribution">AutoEq 프로젝트 측정 데이터(MIT)</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">오늘 업데이트</string>
     <string name="core_collection_workout">운동 에너지</string>
     <string name="core_collections_subtitle">좋아하는 음악을 중심으로 구성한 플레이리스트</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">댓글이 사용 중지됨</string>
     <string name="core_comments_label">댓글</string>
     <string name="core_comments_overline">화제의 댓글</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">다운로드 저장 위치</string>
     <string name="core_download_destination_private">비공개 저장공간</string>
     <string name="core_download_destination_public">음악 폴더</string>
-    <string name="core_download_destination_subtitle">비공개 저장공간은 Levyra 안에만 보관합니다. 음악 폴더에는 다른 앱에서도 열 수 있는 일반 오디오 파일로 저장합니다.</string>
+    <string name="core_download_destination_subtitle">비공개 저장공간은 AURALIS 안에만 보관합니다. 음악 폴더에는 다른 앱에서도 열 수 있는 일반 오디오 파일로 저장합니다.</string>
     <string name="core_download_embed_artwork">내장 커버</string>
     <string name="core_download_embed_artwork_subtitle">공식 커버를 트랙에 삽입</string>
     <string name="core_download_embed_metadata">내장 메타데이터</string>
@@ -245,7 +245,7 @@
     <string name="core_download_folder_organization_subtitle">파일을 중복하지 않고 아티스트와 앨범별로 저장</string>
     <string name="core_download_in_progress">다운로드 진행 중</string>
     <string name="core_download_location">다운로드 위치</string>
-    <string name="core_download_location_default">Music/Levyra (기본값)</string>
+    <string name="core_download_location_default">Music/AURALIS (기본값)</string>
     <string name="core_download_location_permission_failed">Levyra가 이 폴더의 쓰기 권한을 유지할 수 없습니다</string>
     <string name="core_download_location_reset">기본 폴더 사용</string>
     <string name="core_download_location_reset_subtitle">앞으로의 다운로드를 Music/Levyra에 저장</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">최신 버전이 설치되어 있습니다</string>
     <string name="core_latest_version_ready">다운로드 준비됨</string>
     <string name="core_less_like_this">이런 곡 그만 보기</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra 셀렉션</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS 셀렉션</string>
     <string name="core_library">라이브러리</string>
     <string name="core_library_sort_ascending">오름차순</string>
     <string name="core_library_sort_by">정렬 기준</string>
@@ -508,7 +508,7 @@
     <string name="core_local_on_device">이 기기</string>
     <string name="core_local_on_device_subtitle">이 휴대전화에 저장된 음악을 Levyra가 색인합니다.</string>
     <string name="core_local_permission_required">로컬 라이브러리를 만들려면 오디오 파일 접근 권한이 필요합니다.</string>
-    <string name="core_local_rebuild_levyra">Levyra 다운로드 다시 만들기</string>
+    <string name="core_local_rebuild_levyra">AURALIS 다운로드 다시 만들기</string>
     <string name="core_local_scan_full">전체 다시 검색</string>
     <string name="core_local_scan_quick">빠른 다시 검색</string>
     <string name="core_local_scan_summary">새로 %1$d · 업데이트 %2$d · 사용 불가 %3$d</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">블러 아트워크</string>
     <string name="core_lyrics_studio_bg_cinematic">시네마틱 분위기</string>
     <string name="core_lyrics_studio_bg_gradient">다이내믹 그라데이션</string>
-    <string name="core_lyrics_studio_bg_original">Levyra 오리지널</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS 오리지널</string>
     <string name="core_lyrics_studio_bg_solid">단색 다크</string>
     <string name="core_lyrics_studio_color_auto">아트워크</string>
     <string name="core_lyrics_studio_color_custom">사용자 지정</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">시각적 깊이감으로 현재 소절을 돋보이게 강조</string>
     <string name="core_lyrics_style_minimal">미니멀</string>
     <string name="core_lyrics_style_minimal_desc">방해요소 없는 깔끔한 중앙 정렬 스타일</string>
-    <string name="core_lyrics_style_original">Levyra 오리지널</string>
+    <string name="core_lyrics_style_original">AURALIS 오리지널</string>
     <string name="core_lyrics_style_original_desc">최고의 호환성을 제공하는 클래식 룩</string>
     <string name="core_lyrics_synced_status">동기화됨</string>
     <string name="core_lyrics_translation_download_required">번역 언어가 다운로드되지 않았습니다 · 탭하여 받기</string>
@@ -877,7 +877,7 @@
     <string name="core_player_deck_ember_hint">앨범 아트 글로우, 파형 탐색, 큼직한 재생 버튼.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">커버, 빛, 컨트롤이 하나로 흐르는 화면.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">모양을 입힌 커버와 또렷한 톤 버튼.</string>
@@ -1035,7 +1035,7 @@
     <string name="core_recent_searches">최근 검색</string>
     <string name="core_recognition_cancel_action">취소</string>
     <string name="core_recognition_catalog_match">Levyra에서 사용 가능</string>
-    <string name="core_recognition_catalog_missing">Levyra 카탈로그에 없음</string>
+    <string name="core_recognition_catalog_missing">AURALIS 카탈로그에 없음</string>
     <string name="core_recognition_clear_history">기록 지우기</string>
     <string name="core_recognition_failed">인식에 실패했습니다</string>
     <string name="core_recognition_history_empty">인식한 곡이 여기에 표시됩니다</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">설정</string>
     <string name="core_settings_search_empty">설정을 찾을 수 없음</string>
     <string name="core_settings_search_placeholder">설정 검색</string>
-    <string name="core_settings_subtitle">LEVYRA 맞춤 설정</string>
+    <string name="core_settings_subtitle">AURALIS 맞춤 설정</string>
     <string name="core_share">공유</string>
     <string name="core_share_diagnostics">진단 정보 공유</string>
     <string name="core_share_lyrics">가사 공유</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">미니멀</string>
     <string name="core_share_lyrics_text_original">원문</string>
     <string name="core_share_lyrics_text_translation">번역</string>
-    <string name="core_share_playlist">Levyra 재생목록 공유</string>
+    <string name="core_share_playlist">AURALIS 재생목록 공유</string>
     <string name="core_share_song">노래 공유</string>
     <string name="core_share_verses">공유</string>
     <string name="core_share_via">공유 방식</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">노랑</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">미리보기</string>
-    <string name="core_theme_studio_subtitle">프리셋 하나가 Levyra 전체 색을 결정합니다</string>
-    <string name="core_theme_subtitle">LEVYRA 스타일 선택</string>
+    <string name="core_theme_studio_subtitle">프리셋 하나가 AURALIS 전체 색을 결정합니다</string>
+    <string name="core_theme_subtitle">AURALIS 스타일 선택</string>
     <string name="core_themes">테마</string>
     <string name="core_timer">타이머</string>
     <string name="core_top50_charts">Top 50 차트</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">빈도</string>
     <string name="core_vault_backup_location">백업 위치</string>
     <string name="core_vault_backup_location_internal">내부 저장소 사용</string>
-    <string name="core_vault_backup_location_internal_subtitle">Levyra 내부 폴더로 돌아가기</string>
+    <string name="core_vault_backup_location_internal_subtitle">AURALIS 내부 폴더로 돌아가기</string>
     <string name="core_vault_backup_location_saf_selected">시스템 선택기로 선택한 폴더</string>
     <string name="core_vault_backup_location_subtitle">자동 백업을 저장할 위치를 선택하세요</string>
     <string name="core_vault_backup_monthly">매월</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">생성일</string>
     <string name="core_vault_restore_preview_incompatible">이 버전과 호환되지 않는 백업입니다</string>
     <string name="core_vault_restore_preview_size">크기</string>
-    <string name="core_vault_restore_preview_title">Levyra 복원</string>
-    <string name="core_vault_restore_preview_version">Levyra 버전</string>
+    <string name="core_vault_restore_preview_title">AURALIS 복원</string>
+    <string name="core_vault_restore_preview_version">AURALIS 버전</string>
     <string name="core_vault_screen_title">백업 및 복원</string>
     <string name="core_vault_subtitle">재생목록, 즐겨찾기, 기록, 설정을 보호합니다</string>
     <string name="core_version_label">버전</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">자동</string>
     <string name="core_visual_performance_auto_subtitle">절전 모드나 메모리가 부족할 때 가벼운 효과</string>
     <string name="core_visual_performance_full">전체</string>
-    <string name="core_visual_performance_full_subtitle">모든 효과, Levyra 기본 모습</string>
+    <string name="core_visual_performance_full_subtitle">모든 효과, AURALIS 기본 모습</string>
     <string name="core_visual_performance_smooth">부드럽게</string>
     <string name="core_visual_performance_smooth_subtitle">가벼운 효과, 기능은 동일</string>
     <string name="core_voice">음성</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">실제로 듣는 방식</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">앱 글꼴</string>
-    <string name="core_app_font_subtitle">Levyra 전체에서 사용할 글꼴을 선택하세요</string>
+    <string name="core_app_font_subtitle">AURALIS 전체에서 사용할 글꼴을 선택하세요</string>
     <string name="core_audio_efficiency_title">오디오 효율</string>
     <string name="core_audio_efficiency_subtitle">기기와 현재 오디오 설정이 지원하면 하드웨어 오디오 오프로드를 사용합니다.</string>
     <string name="core_audio_efficiency_automatic">자동</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

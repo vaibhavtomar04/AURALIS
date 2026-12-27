@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">Veszteségmentes FLAC előnyben</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Effektek, átmenetek és visszajelzés kártyák megnyomásakor</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">ALKALMAZÁS</string>
-    <string name="core_app_up_to_date">A LEVYRA naprakész</string>
-    <string name="core_app_update_available">Elérhető a LEVYRA {version}</string>
+    <string name="core_app_up_to_date">A AURALIS naprakész</string>
+    <string name="core_app_update_available">Elérhető a AURALIS {version}</string>
     <string name="core_app_update_check_failed">Nem sikerült frissítéseket keresni</string>
     <string name="core_artist_label">Előadó</string>
     <string name="core_artist_profile_unavailable">Az előadói profil nem érhető el</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Mélyhang-kiemelés</string>
     <string name="core_battery_unrestricted">Korlátlan háttérlejátszás</string>
     <string name="core_battery_unrestricted_active">Aktív — a rendszer nem állítja le a lejátszást</string>
-    <string name="core_battery_unrestricted_subtitle">Zárd ki a Levyra-t az akkuoptimalizálásból, hogy a zene kikapcsolt képernyővel is szóljon</string>
+    <string name="core_battery_unrestricted_subtitle">Zárd ki a AURALIS-t az akkuoptimalizálásból, hogy a zene kikapcsolt képernyővel is szóljon</string>
     <string name="core_biography">Életrajz</string>
     <string name="core_brightness">Fényerő</string>
     <string name="core_cancel">Mégse</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">A hozzászólások ki vannak kapcsolva</string>
     <string name="core_comments_label">Hozzászólások</string>
     <string name="core_comments_overline">Szóbeszéd</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Mentés előadó és album szerint, fájlduplikálás nélkül</string>
     <string name="core_download_in_progress">Letöltés folyamatban</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">Lejátszási lista letöltése</string>
     <string name="core_download_preset_automatic">Automatikus</string>
     <string name="core_download_preset_data_saver">Adattakarékos</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">A legújabb verzió van telepítve</string>
     <string name="core_latest_version_ready">letölthető</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">Könyvtár</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Hozzáférés engedélyezése</string>
     <string name="core_local_hide_folder">Mappa elrejtése</string>
     <string name="core_local_on_device">Az eszközön</string>
-    <string name="core_local_on_device_subtitle">A telefonon tárolt zene, a Levyra indexével.</string>
+    <string name="core_local_on_device_subtitle">A telefonon tárolt zene, a AURALIS indexével.</string>
     <string name="core_local_permission_required">A Levyrának hozzáférés kell a hangfájlokhoz a helyi könyvtár felépítéséhez.</string>
-    <string name="core_local_rebuild_levyra">Levyra-letöltések újraépítése</string>
+    <string name="core_local_rebuild_levyra">AURALIS-letöltések újraépítése</string>
     <string name="core_local_scan_full">Teljes újraolvasás</string>
     <string name="core_local_scan_quick">Gyors újraolvasás</string>
     <string name="core_local_scan_summary">%1$d új · %2$d frissített · %3$d nem elérhető</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Címkék mentve</string>
     <string name="core_local_tag_saving">Mentés…</string>
     <string name="core_local_tag_title">Cím</string>
-    <string name="core_local_tag_too_large">Ez a fájl túl nagy ahhoz, hogy a Levyra biztonságosan szerkessze a címkéit.</string>
+    <string name="core_local_tag_too_large">Ez a fájl túl nagy ahhoz, hogy a AURALIS biztonságosan szerkessze a címkéit.</string>
     <string name="core_local_tag_track">Sáv</string>
     <string name="core_local_tag_unsupported">Ehhez a fájlformátumhoz nem érhető el biztonságos címkeszerkesztés.</string>
     <string name="core_local_tag_write_failed">Ezeket a címkéket nem sikerült beírni.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Elmosott borító</string>
     <string name="core_lyrics_studio_bg_cinematic">Filmszerű hangulat</string>
     <string name="core_lyrics_studio_bg_gradient">Dinamikus színátmenet</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Egyszínű sötét</string>
     <string name="core_lyrics_studio_color_auto">Borító</string>
     <string name="core_lyrics_studio_color_custom">Egyéni</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Az aktív sort mélységgel emeli ki</string>
     <string name="core_lyrics_style_minimal">Minimál</string>
     <string name="core_lyrics_style_minimal_desc">Letisztult, középre igazított és zavaró elemek nélkül</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Klasszikus megjelenés maximális kompatibilitással</string>
     <string name="core_lyrics_synced_status">Szinkronizált</string>
     <string name="core_lyrics_translation_download_required">A fordítási nyelv nincs letöltve · Koppints a letöltéshez</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Válaszd ki ugyanazt a mappát, ahová ez a letöltés mentve lett.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,7 +877,7 @@
     <string name="core_player_deck_ember_hint">Borítófény, hullámforma-csúszka és nagy lejátszás gomb.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Borító, fény és vezérlők egyetlen áramló felületen.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Formázott borító és hangsúlyos tónusos vezérlők.</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Jelenlegi</string>
     <string name="core_queue_space_delete">Várólista törlése</string>
     <string name="core_queue_space_delete_confirm">Törlöd ezt a várólistát? A számok a könyvtárban maradnak.</string>
-    <string name="core_queue_space_delete_last">A Levyra mindig megtart egy várólistát. Inkább ürítsd ki.</string>
+    <string name="core_queue_space_delete_last">A AURALIS mindig megtart egy várólistát. Inkább ürítsd ki.</string>
     <string name="core_queue_space_duplicate">Várólista duplikálása</string>
     <string name="core_queue_space_empty">Még üres</string>
     <string name="core_queue_space_name_hint">Várólista neve</string>
@@ -1025,7 +1025,7 @@
     <string name="core_receipt_minutes_listened">HALLGATOTT PERCEK</string>
     <string name="core_receipt_preview_description">A zenehallgatási blokk előnézete</string>
     <string name="core_receipt_save_failed">Nem sikerült menteni a képet. Próbáld újra.</string>
-    <string name="core_receipt_saved">Mentve: Képek/Levyra</string>
+    <string name="core_receipt_saved">Mentve: Képek/AURALIS</string>
     <string name="core_receipt_style_aurora">Sarki fény</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Papír</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Nemrég talált</string>
     <string name="core_recent_searches">Legutóbbi keresések</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">Újraindítás most</string>
     <string name="core_restart_required_body">A nyelv elmentve. Indítsd újra most az alkalmazást, hogy minden képernyő tisztán újratöltődjön.</string>
-    <string name="core_restart_required_title">Újraindítod a LEVYRA-t?</string>
+    <string name="core_restart_required_title">Újraindítod a AURALIS-t?</string>
     <string name="core_restore_backup">Mentés visszaállítása</string>
     <string name="core_restore_backup_subtitle">A séma és az ellenőrzőösszeg ellenőrzése a helyi adatok cseréje előtt</string>
     <string name="core_resume_download">Letöltés folytatása</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Beállítások</string>
     <string name="core_settings_search_empty">Nem található beállítás</string>
     <string name="core_settings_search_placeholder">Keresés a beállításokban</string>
-    <string name="core_settings_subtitle">A LEVYRA testreszabása</string>
+    <string name="core_settings_subtitle">A AURALIS testreszabása</string>
     <string name="core_share">Megosztás</string>
     <string name="core_share_diagnostics">Diagnosztika megosztása</string>
     <string name="core_share_lyrics">Dalszöveg megosztása</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimalista</string>
     <string name="core_share_lyrics_text_original">Eredeti</string>
     <string name="core_share_lyrics_text_translation">Fordítás</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">Dal megosztása</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">Megosztás ezzel</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">Válaszd ki a LEVYRA megjelenését</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">Válaszd ki a AURALIS megjelenését</string>
     <string name="core_themes">Témák</string>
     <string name="core_timer">Időzítő</string>
     <string name="core_top50_charts">Top 50 toplisták</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Gyakoriság</string>
     <string name="core_vault_backup_location">Mentések helye</string>
     <string name="core_vault_backup_location_internal">Belső tárhely használata</string>
-    <string name="core_vault_backup_location_internal_subtitle">Vissza a Levyra belső mappájába</string>
+    <string name="core_vault_backup_location_internal_subtitle">Vissza a AURALIS belső mappájába</string>
     <string name="core_vault_backup_location_saf_selected">A rendszerválasztóval kiválasztott mappa</string>
     <string name="core_vault_backup_location_subtitle">Válaszd ki, hová kerüljenek az automatikus mentések</string>
     <string name="core_vault_backup_monthly">Havonta</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Létrehozva</string>
     <string name="core_vault_restore_preview_incompatible">A mentés nem kompatibilis ezzel a verzióval</string>
     <string name="core_vault_restore_preview_size">Méret</string>
-    <string name="core_vault_restore_preview_title">Levyra visszaállítása</string>
-    <string name="core_vault_restore_preview_version">Levyra-verzió</string>
+    <string name="core_vault_restore_preview_title">AURALIS visszaállítása</string>
+    <string name="core_vault_restore_preview_version">AURALIS-verzió</string>
     <string name="core_vault_screen_title">Biztonsági mentés és visszaállítás</string>
     <string name="core_vault_subtitle">Védi a lejátszási listákat, kedvenceket, előzményeket és beállításokat</string>
     <string name="core_version_label">Verzió</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Auto</string>
     <string name="core_visual_performance_auto_subtitle">Könnyebb effektek energiatakarékos módban vagy kevés memóriánál</string>
     <string name="core_visual_performance_full">Teljes</string>
-    <string name="core_visual_performance_full_subtitle">Minden effekt, a Levyra alapmegjelenése</string>
+    <string name="core_visual_performance_full_subtitle">Minden effekt, a AURALIS alapmegjelenése</string>
     <string name="core_visual_performance_smooth">Gördülékeny</string>
     <string name="core_visual_performance_smooth_subtitle">Könnyebb effektek, ugyanazok a funkciók</string>
     <string name="core_voice">Hang</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">Hang energiatakarékosság</string>
     <string name="core_audio_efficiency_subtitle">Hardveres hangfeldolgozást használ, ha az eszköz és a jelenlegi hangbeállítások támogatják.</string>
     <string name="core_audio_efficiency_automatic">Automatikus</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

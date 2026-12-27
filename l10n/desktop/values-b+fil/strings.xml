@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Output device</string>
-    <string name="desktop_audio_output_body">Piliin kung saan ipapadala ng Levyra ang audio</string>
+    <string name="desktop_audio_output_body">Piliin kung saan ipapadala ng AURALIS ang audio</string>
     <string name="desktop_audio_output_empty">Wala pang natuklasang device.</string>
     <string name="desktop_audio_output_refresh">Tuklasin ang mga device</string>
     <string name="desktop_audio_output_system_default">System default</string>
-    <string name="desktop_audio_output_unavailable">Hindi available ang napiling device. Magpapatuloy ang Levyra sa system default hanggang bumalik ito.</string>
+    <string name="desktop_audio_output_unavailable">Hindi available ang napiling device. Magpapatuloy ang AURALIS sa system default hanggang bumalik ito.</string>
     <string name="desktop_crossfade">Crossfade</string>
     <string name="desktop_crossfade_body">Pinagsasapawan ang dulo ng kanta at ang simula ng susunod</string>
-    <string name="desktop_custom_title_bar">Title bar ng Levyra</string>
-    <string name="desktop_custom_title_bar_body">Gamitin ang window bar ng Levyra sa halip na sa system</string>
+    <string name="desktop_custom_title_bar">Title bar ng AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Gamitin ang window bar ng AURALIS sa halip na sa system</string>
     <string name="desktop_equalizer_preset">Preset</string>
     <string name="desktop_equalizer_preset_acoustic">Akustiko</string>
     <string name="desktop_equalizer_preset_bass_boost">Bass boost</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Vocal</string>
-    <string name="desktop_icon_studio_note">Pinapalitan din ang icon ng window, taskbar at system tray, ang mga shortcut ng app, at ang logo ng Levyra sa loob ng app.</string>
+    <string name="desktop_icon_studio_note">Pinapalitan din ang icon ng window, taskbar at system tray, ang mga shortcut ng app, at ang logo ng AURALIS sa loob ng app.</string>
     <string name="desktop_local_music">Lokal na file</string>
     <string name="desktop_local_music_add_folder">Magdagdag ng folder</string>
     <string name="desktop_local_music_deep_scan">Malalim na rescan</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Nagsa-scan</string>
     <string name="desktop_local_music_subtitle">Ang musikang naka-imbak sa computer na ito</string>
     <string name="desktop_media_keys">Media keys</string>
-    <string name="desktop_media_keys_body">Kontrolin ang pag-play gamit ang media keys kahit nasa background ang Levyra</string>
+    <string name="desktop_media_keys_body">Kontrolin ang pag-play gamit ang media keys kahit nasa background ang AURALIS</string>
     <string name="desktop_mini_player">Mini player</string>
     <string name="desktop_playback_speed">Bilis ng pag-play</string>
     <string name="desktop_playlist_export">Mag-export ng playlist</string>

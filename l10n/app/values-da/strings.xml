@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">FLAC · Tabsfri</string>
-    <string name="core_alternative_audio_subtitle">Brug en ekstern lydstream i højere kvalitet, når Levyra kan bekræfte, at det er præcis det samme nummer.</string>
+    <string name="core_alternative_audio_subtitle">Brug en ekstern lydstream i højere kvalitet, når AURALIS kan bekræfte, at det er præcis det samme nummer.</string>
     <string name="core_alternative_audio_title">Alternativ lyd i høj kvalitet</string>
     <string name="core_ambient_amoled_black">Ægte sort</string>
     <string name="core_ambient_amoled_black_subtitle">Helt sort baggrund til OLED-skærme</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Effekter, overgange og kortfeedback</string>
     <string name="core_api_key_label">API-nøgle</string>
     <string name="core_app">APP</string>
-    <string name="core_app_up_to_date">LEVYRA er opdateret</string>
-    <string name="core_app_update_available">LEVYRA {version} er tilgængelig</string>
+    <string name="core_app_up_to_date">AURALIS er opdateret</string>
+    <string name="core_app_update_available">AURALIS {version} er tilgængelig</string>
     <string name="core_app_update_check_failed">Kunne ikke søge efter opdateringer</string>
     <string name="core_artist_label">Kunstner</string>
     <string name="core_artist_profile_unavailable">Kunstnerprofilen er ikke tilgængelig</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Basforstærkning</string>
     <string name="core_battery_unrestricted">Ubegrænset baggrundsafspilning</string>
     <string name="core_battery_unrestricted_active">Aktiv — systemet stopper ikke afspilningen</string>
-    <string name="core_battery_unrestricted_subtitle">Undtag Levyra fra batterioptimering, så musikken fortsætter med slukket skærm</string>
+    <string name="core_battery_unrestricted_subtitle">Undtag AURALIS fra batterioptimering, så musikken fortsætter med slukket skærm</string>
     <string name="core_biography">Biografi</string>
     <string name="core_brightness">Lysstyrke</string>
     <string name="core_cancel">Annuller</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Opdateret i dag</string>
     <string name="core_collection_workout">Træningsenergi</string>
     <string name="core_collections_subtitle">Playlister tilpasset den musik du elsker</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Kommentarer deaktiveret</string>
     <string name="core_comments_label">Kommentarer</string>
     <string name="core_comments_overline">Alle taler om</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Gem downloads i</string>
     <string name="core_download_destination_private">Privat lager</string>
     <string name="core_download_destination_public">Mappen Musik</string>
-    <string name="core_download_destination_subtitle">Privat lager holder dem inde i Levyra. Mappen Musik gemmer almindelige lydfiler, som andre apps kan åbne.</string>
+    <string name="core_download_destination_subtitle">Privat lager holder dem inde i AURALIS. Mappen Musik gemmer almindelige lydfiler, som andre apps kan åbne.</string>
     <string name="core_download_embed_artwork">Indlejret omslag</string>
     <string name="core_download_embed_artwork_subtitle">Indlejrer det officielle omslag i nummeret</string>
     <string name="core_download_embed_metadata">Indlejrede metadata</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Gemmer efter kunstner og album uden at duplikere filer</string>
     <string name="core_download_in_progress">Download i gang</string>
     <string name="core_download_location">Downloadplacering</string>
-    <string name="core_download_location_default">Music/Levyra (standard)</string>
-    <string name="core_download_location_permission_failed">Levyra kunne ikke bevare skriveadgang til den mappe</string>
+    <string name="core_download_location_default">Music/AURALIS (standard)</string>
+    <string name="core_download_location_permission_failed">AURALIS kunne ikke bevare skriveadgang til den mappe</string>
     <string name="core_download_location_reset">Brug standardmappen</string>
-    <string name="core_download_location_reset_subtitle">Gem fremtidige downloads i Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Gem fremtidige downloads i Music/AURALIS</string>
     <string name="core_download_location_subtitle">Vælg intern lagerplads eller en mappe på SD-kortet</string>
-    <string name="core_download_location_unavailable">Den valgte mappe er ikke tilgængelig — Music/Levyra bruges</string>
+    <string name="core_download_location_unavailable">Den valgte mappe er ikke tilgængelig — Music/AURALIS bruges</string>
     <string name="core_download_playlist">Download playlist</string>
     <string name="core_download_preset_automatic">Automatisk</string>
     <string name="core_download_preset_data_saver">Databesparelse</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Hastighedsgrænse</string>
     <string name="core_download_speed_limit_subtitle">Begrænser netværksforbrug under download</string>
     <string name="core_download_speed_unlimited">Ubegrænset</string>
-    <string name="core_download_track_hint">Tryk på Download ved en sang for at lytte offline i Levyra.</string>
+    <string name="core_download_track_hint">Tryk på Download ved en sang for at lytte offline i AURALIS.</string>
     <string name="core_download_verify_file">Filverificering</string>
     <string name="core_download_verify_file_subtitle">Validerer signatur, størrelse og læsbarhed før afslutning</string>
     <string name="core_downloaded">Downloadet</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Du har den nyeste version installeret</string>
     <string name="core_latest_version_ready">klar til download</string>
     <string name="core_less_like_this">Mindre som dette</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra-udvalg</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS-udvalg</string>
     <string name="core_library">Bibliotek</string>
     <string name="core_library_sort_ascending">A til Å</string>
     <string name="core_library_sort_by">Sortér efter</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Tillad adgang</string>
     <string name="core_local_hide_folder">Skjul denne mappe</string>
     <string name="core_local_on_device">På enheden</string>
-    <string name="core_local_on_device_subtitle">Musikken på denne telefon, indekseret af Levyra.</string>
-    <string name="core_local_permission_required">Levyra skal have adgang til dine lydfiler for at bygge det lokale bibliotek.</string>
-    <string name="core_local_rebuild_levyra">Genopbyg Levyra-downloads</string>
+    <string name="core_local_on_device_subtitle">Musikken på denne telefon, indekseret af AURALIS.</string>
+    <string name="core_local_permission_required">AURALIS skal have adgang til dine lydfiler for at bygge det lokale bibliotek.</string>
+    <string name="core_local_rebuild_levyra">Genopbyg AURALIS-downloads</string>
     <string name="core_local_scan_full">Fuld scanning</string>
     <string name="core_local_scan_quick">Hurtig scanning</string>
     <string name="core_local_scan_summary">%1$d nye · %2$d opdaterede · %3$d utilgængelige</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Tags gemt</string>
     <string name="core_local_tag_saving">Gemmer…</string>
     <string name="core_local_tag_title">Titel</string>
-    <string name="core_local_tag_too_large">Filen er for stor til, at Levyra kan redigere dens tags sikkert.</string>
+    <string name="core_local_tag_too_large">Filen er for stor til, at AURALIS kan redigere dens tags sikkert.</string>
     <string name="core_local_tag_track">Spor</string>
     <string name="core_local_tag_unsupported">Sikker tagredigering er ikke tilgængelig for dette filformat.</string>
     <string name="core_local_tag_write_failed">Disse tags kunne ikke skrives.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Sløret cover</string>
     <string name="core_lyrics_studio_bg_cinematic">Filmisk stemning</string>
     <string name="core_lyrics_studio_bg_gradient">Dynamisk gradient</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Ensfarvet mørk</string>
     <string name="core_lyrics_studio_color_auto">Cover</string>
     <string name="core_lyrics_studio_color_custom">Brugerdefineret</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Fremhæver den aktive linje med dybde</string>
     <string name="core_lyrics_style_minimal">Minimal</string>
     <string name="core_lyrics_style_minimal_desc">Rent, centreret og uden distraktioner</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Klassisk udseende med maksimal kompatibilitet</string>
     <string name="core_lyrics_synced_status">Synkroniseret</string>
     <string name="core_lyrics_translation_download_required">Oversættelsessproget er ikke downloadet · Tryk for at hente det</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Vælg den samme mappe, som denne download blev gemt i.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favoritter</string>
-    <string name="core_offline_home_message">Levyra viser musikken, der er gemt på denne enhed.</string>
+    <string name="core_offline_home_message">AURALIS viser musikken, der er gemt på denne enhed.</string>
     <string name="core_offline_home_playlists">Offlineplaylister</string>
     <string name="core_offline_home_recent">Senest afspillet</string>
     <string name="core_offline_home_retry">Prøv igen</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Coverglød, bølgeformssøgning og en stor afspilningsknap.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Cover, lys og knapper på én flydende flade.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Formet cover og kraftige tonede knapper.</string>
     <string name="core_player_deck_immersive_hint">Lysende cover, diskrete betjeningsknapper.</string>
-    <string name="core_player_deck_landscape_note">Video, radio og liggende bruger Levyra.</string>
+    <string name="core_player_deck_landscape_note">Video, radio og liggende bruger AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Live lydpuls.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Aktuel</string>
     <string name="core_queue_space_delete">Slet kø</string>
     <string name="core_queue_space_delete_confirm">Slet denne kø? Dine numre forbliver i biblioteket.</string>
-    <string name="core_queue_space_delete_last">Levyra beholder altid én kø. Tøm den i stedet.</string>
+    <string name="core_queue_space_delete_last">AURALIS beholder altid én kø. Tøm den i stedet.</string>
     <string name="core_queue_space_duplicate">Dupliker kø</string>
     <string name="core_queue_space_empty">Stadig tom</string>
     <string name="core_queue_space_name_hint">Navn på kø</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">t</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">Min lyttekvittering på Levyra</string>
+    <string name="core_receipt_caption">Min lyttekvittering på AURALIS</string>
     <string name="core_receipt_empty">Lyt til nogle sange i perioden for at printe din kvittering.</string>
     <string name="core_receipt_entry_subtitle">Gør denne periode til et kort, du kan dele</string>
     <string name="core_receipt_entry_title">Din lyttekvittering</string>
     <string name="core_receipt_minutes_listened">LYTTEDE MINUTTER</string>
     <string name="core_receipt_preview_description">Forhåndsvisning af lyttekvittering</string>
     <string name="core_receipt_save_failed">Billedet kunne ikke gemmes. Prøv igen.</string>
-    <string name="core_receipt_saved">Gemt i Billeder/Levyra</string>
+    <string name="core_receipt_saved">Gemt i Billeder/AURALIS</string>
     <string name="core_receipt_style_aurora">Nordlys</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Papir</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Fundet for nylig</string>
     <string name="core_recent_searches">Seneste søgninger</string>
     <string name="core_recognition_cancel_action">Annuller</string>
-    <string name="core_recognition_catalog_match">Findes i Levyra</string>
-    <string name="core_recognition_catalog_missing">Ikke fundet i Levyra-kataloget</string>
+    <string name="core_recognition_catalog_match">Findes i AURALIS</string>
+    <string name="core_recognition_catalog_missing">Ikke fundet i AURALIS-kataloget</string>
     <string name="core_recognition_clear_history">Ryd historik</string>
     <string name="core_recognition_failed">Genkendelsen mislykkedes</string>
     <string name="core_recognition_history_empty">Genkendte numre vises her</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Genafspilningsrytme</string>
     <string name="core_restart_now">Genstart nu</string>
     <string name="core_restart_required_body">Sproget er gemt. Genstart appen nu, så alle skærme indlæses korrekt.</string>
-    <string name="core_restart_required_title">Genstart LEVYRA?</string>
+    <string name="core_restart_required_title">Genstart AURALIS?</string>
     <string name="core_restore_backup">Gendan sikkerhedskopi</string>
     <string name="core_restore_backup_subtitle">Kontrollerer skema og kontrolsum, før lokale data erstattes</string>
     <string name="core_resume_download">Genoptag download</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Indstillinger</string>
     <string name="core_settings_search_empty">Ingen indstillinger fundet</string>
     <string name="core_settings_search_placeholder">Søg i indstillinger</string>
-    <string name="core_settings_subtitle">Tilpas LEVYRA</string>
+    <string name="core_settings_subtitle">Tilpas AURALIS</string>
     <string name="core_share">Del</string>
     <string name="core_share_diagnostics">Del diagnostik</string>
     <string name="core_share_lyrics">Del sangtekst</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimal</string>
     <string name="core_share_lyrics_text_original">Original</string>
     <string name="core_share_lyrics_text_translation">Oversættelse</string>
-    <string name="core_share_playlist">Del Levyra-playliste</string>
+    <string name="core_share_playlist">Del AURALIS-playliste</string>
     <string name="core_share_song">Del sang</string>
     <string name="core_share_verses">Del</string>
     <string name="core_share_via">Del via</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Gul</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Forhåndsvisning</string>
-    <string name="core_theme_studio_subtitle">Én forudindstilling styrer farven i hele Levyra</string>
-    <string name="core_theme_subtitle">Vælg, hvordan LEVYRA skal se ud</string>
+    <string name="core_theme_studio_subtitle">Én forudindstilling styrer farven i hele AURALIS</string>
+    <string name="core_theme_subtitle">Vælg, hvordan AURALIS skal se ud</string>
     <string name="core_themes">Temaer</string>
     <string name="core_timer">Timer</string>
     <string name="core_top50_charts">Top 50-hitlister</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Oprettet</string>
     <string name="core_vault_restore_preview_incompatible">Sikkerhedskopien er ikke kompatibel med denne version</string>
     <string name="core_vault_restore_preview_size">Størrelse</string>
-    <string name="core_vault_restore_preview_title">Gendan Levyra</string>
-    <string name="core_vault_restore_preview_version">Levyra-version</string>
+    <string name="core_vault_restore_preview_title">Gendan AURALIS</string>
+    <string name="core_vault_restore_preview_version">AURALIS-version</string>
     <string name="core_vault_screen_title">Sikkerhedskopi og gendannelse</string>
     <string name="core_vault_subtitle">Beskytter playlister, favoritter, historik og indstillinger</string>
     <string name="core_version_label">Version</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Sådan lytter du faktisk</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">Appens skrifttype</string>
-    <string name="core_app_font_subtitle">Vælg skrifttypen til hele Levyra</string>
+    <string name="core_app_font_subtitle">Vælg skrifttypen til hele AURALIS</string>
     <string name="core_audio_efficiency_title">Lydeffektivitet</string>
     <string name="core_audio_efficiency_subtitle">Bruger hardware-lydaflastning, når enheden og de aktuelle lydindstillinger understøtter det.</string>
     <string name="core_audio_efficiency_automatic">Automatisk</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

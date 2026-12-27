@@ -32,6 +32,8 @@ data class DiscoveryInteractions(
 object DiscoveryRanker {
     const val MAX_PER_ARTIST = 2
     private const val ARTIST_SPACING = 3
+    private const val ALBUM_SPACING = 3
+    private const val FRESH_ADJACENT_DISCOVERY_BOOST = 6
     private const val MAX_UNANCHORED_FRESH_SHARE = 4
     private const val MIN_DURATION_MS = 45_000L
     private const val MAX_DURATION_MS = 12L * 60L * 1000L
@@ -114,6 +116,9 @@ object DiscoveryRanker {
         score += affinity / 2
         if (followed) score += 18
         if (candidate.fresh) score += if (affinity > 0 || followed) 18 else 6
+        if (candidate.fresh && (candidate.reason.kind == DiscoveryReasonKind.SimilarArtist || candidate.reason.kind == DiscoveryReasonKind.SecondHop || candidate.reason.kind == DiscoveryReasonKind.Scene)) {
+            score += FRESH_ADJACENT_DISCOVERY_BOOST
+        }
         if (candidate.reason.kind == DiscoveryReasonKind.NewRelease && affinity == 0 && !followed && !profile.isColdStart) score -= 14
         score += metadataQuality(track)
         score += candidate.confidence.coerceIn(0, 12)
@@ -170,8 +175,20 @@ object DiscoveryRanker {
                 (request.level != BubbleLevel.Near || !isUnanchoredFresh(candidate, profile) || unanchoredFresh < maxUnanchoredFresh)
         while (result.size < limit && pending.isNotEmpty()) {
             val recentArtists = result.takeLast(ARTIST_SPACING).mapTo(HashSet()) { discoveryPrimaryArtistKey(it.track.artist) }
-            val spaced = pending.indexOfFirst { allowed(it) && discoveryPrimaryArtistKey(it.track.artist) !in recentArtists }
-            val pickIndex = if (spaced >= 0) spaced else pending.indexOfFirst(::allowed)
+            val recentAlbums = result.takeLast(ALBUM_SPACING)
+                .map { it.track.album.trim().lowercase(Locale.ROOT) }
+                .filterTo(HashSet()) { it.isNotEmpty() }
+            val freshSpaced = pending.indexOfFirst {
+                allowed(it) &&
+                    discoveryPrimaryArtistKey(it.track.artist) !in recentArtists &&
+                    (it.track.album.isBlank() || it.track.album.trim().lowercase(Locale.ROOT) !in recentAlbums)
+            }
+            val artistSpaced = pending.indexOfFirst { allowed(it) && discoveryPrimaryArtistKey(it.track.artist) !in recentArtists }
+            val pickIndex = when {
+                freshSpaced >= 0 -> freshSpaced
+                artistSpaced >= 0 -> artistSpaced
+                else -> pending.indexOfFirst(::allowed)
+            }
             if (pickIndex < 0) break
             val picked = pending.removeAt(pickIndex)
             val artist = discoveryPrimaryArtistKey(picked.track.artist)

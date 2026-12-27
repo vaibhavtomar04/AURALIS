@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Dispozitiv de ieșire</string>
-    <string name="desktop_audio_output_body">Alege unde trimite Levyra sunetul</string>
+    <string name="desktop_audio_output_body">Alege unde trimite AURALIS sunetul</string>
     <string name="desktop_audio_output_empty">Niciun dispozitiv detectat încă.</string>
     <string name="desktop_audio_output_refresh">Detectează dispozitivele</string>
     <string name="desktop_audio_output_system_default">Implicit de sistem</string>
-    <string name="desktop_audio_output_unavailable">Dispozitivul ales nu este disponibil. Levyra continuă pe cel implicit de sistem până revine.</string>
+    <string name="desktop_audio_output_unavailable">Dispozitivul ales nu este disponibil. AURALIS continuă pe cel implicit de sistem până revine.</string>
     <string name="desktop_crossfade">Tranziție lină</string>
     <string name="desktop_crossfade_body">Suprapune finalul unei piese peste începutul următoarei</string>
-    <string name="desktop_custom_title_bar">Bara de titlu Levyra</string>
-    <string name="desktop_custom_title_bar_body">Folosește bara de fereastră Levyra în locul celei de sistem</string>
+    <string name="desktop_custom_title_bar">Bara de titlu AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Folosește bara de fereastră AURALIS în locul celei de sistem</string>
     <string name="desktop_equalizer_preset">Presetare</string>
     <string name="desktop_equalizer_preset_acoustic">Acustică</string>
     <string name="desktop_equalizer_preset_bass_boost">Bas amplificat</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Voce</string>
-    <string name="desktop_icon_studio_note">Schimbă și pictograma ferestrei, a barei de activități și a zonei de notificare, comenzile rapide ale aplicației și sigla Levyra din aplicație.</string>
+    <string name="desktop_icon_studio_note">Schimbă și pictograma ferestrei, a barei de activități și a zonei de notificare, comenzile rapide ale aplicației și sigla AURALIS din aplicație.</string>
     <string name="desktop_local_music">Fișiere locale</string>
     <string name="desktop_local_music_add_folder">Adaugă folder</string>
     <string name="desktop_local_music_deep_scan">Rescanare completă</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Se scanează</string>
     <string name="desktop_local_music_subtitle">Muzica salvată pe acest computer</string>
     <string name="desktop_media_keys">Taste media</string>
-    <string name="desktop_media_keys_body">Controlează redarea cu tastele media chiar și când Levyra este în fundal</string>
+    <string name="desktop_media_keys_body">Controlează redarea cu tastele media chiar și când AURALIS este în fundal</string>
     <string name="desktop_mini_player">Mini player</string>
     <string name="desktop_playback_speed">Viteza de redare</string>
     <string name="desktop_playlist_export">Exportă playlistul</string>

@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">出力デバイス</string>
-    <string name="desktop_audio_output_body">Levyra の音声出力先を選択します</string>
+    <string name="desktop_audio_output_body">AURALIS の音声出力先を選択します</string>
     <string name="desktop_audio_output_empty">デバイスはまだ検出されていません。</string>
     <string name="desktop_audio_output_refresh">デバイスを検出</string>
     <string name="desktop_audio_output_system_default">システム既定</string>
-    <string name="desktop_audio_output_unavailable">選択したデバイスを利用できません。復帰するまで Levyra はシステム既定で再生します。</string>
+    <string name="desktop_audio_output_unavailable">選択したデバイスを利用できません。復帰するまで AURALIS はシステム既定で再生します。</string>
     <string name="desktop_crossfade">クロスフェード</string>
     <string name="desktop_crossfade_body">曲の終わりと次の曲の始まりを重ねます</string>
-    <string name="desktop_custom_title_bar">Levyra タイトルバー</string>
-    <string name="desktop_custom_title_bar_body">システムの代わりに Levyra のウィンドウバーを使用</string>
+    <string name="desktop_custom_title_bar">AURALIS タイトルバー</string>
+    <string name="desktop_custom_title_bar_body">システムの代わりに AURALIS のウィンドウバーを使用</string>
     <string name="desktop_equalizer_preset">プリセット</string>
     <string name="desktop_equalizer_preset_acoustic">アコースティック</string>
     <string name="desktop_equalizer_preset_bass_boost">低音ブースト</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">ポップ</string>
     <string name="desktop_equalizer_preset_rock">ロック</string>
     <string name="desktop_equalizer_preset_vocal">ボーカル</string>
-    <string name="desktop_icon_studio_note">ウィンドウ、タスクバー、システムトレイのアイコン、アプリのショートカット、アプリ内の Levyra ロゴも変更します。</string>
+    <string name="desktop_icon_studio_note">ウィンドウ、タスクバー、システムトレイのアイコン、アプリのショートカット、アプリ内の AURALIS ロゴも変更します。</string>
     <string name="desktop_local_music">ローカルファイル</string>
     <string name="desktop_local_music_add_folder">フォルダーを追加</string>
     <string name="desktop_local_music_deep_scan">完全再スキャン</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">スキャン中</string>
     <string name="desktop_local_music_subtitle">このコンピューターに保存された音楽</string>
     <string name="desktop_media_keys">メディアキー</string>
-    <string name="desktop_media_keys_body">Levyra がバックグラウンドでもメディアキーで再生を操作できます</string>
+    <string name="desktop_media_keys_body">AURALIS がバックグラウンドでもメディアキーで再生を操作できます</string>
     <string name="desktop_mini_player">ミニプレーヤー</string>
     <string name="desktop_playback_speed">再生速度</string>
     <string name="desktop_playlist_export">プレイリストをエクスポート</string>

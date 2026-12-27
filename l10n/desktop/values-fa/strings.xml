@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">دستگاه خروجی</string>
-    <string name="desktop_audio_output_body">انتخاب کنید Levyra صدا را به کدام دستگاه بفرستد</string>
+    <string name="desktop_audio_output_body">انتخاب کنید AURALIS صدا را به کدام دستگاه بفرستد</string>
     <string name="desktop_audio_output_empty">هنوز دستگاهی شناسایی نشده است.</string>
     <string name="desktop_audio_output_refresh">شناسایی دستگاه‌ها</string>
     <string name="desktop_audio_output_system_default">پیش‌فرض سیستم</string>
-    <string name="desktop_audio_output_unavailable">دستگاه انتخاب‌شده در دسترس نیست. Levyra تا بازگشت آن از دستگاه پیش‌فرض سیستم استفاده می‌کند.</string>
+    <string name="desktop_audio_output_unavailable">دستگاه انتخاب‌شده در دسترس نیست. AURALIS تا بازگشت آن از دستگاه پیش‌فرض سیستم استفاده می‌کند.</string>
     <string name="desktop_crossfade">محو متقاطع</string>
     <string name="desktop_crossfade_body">پایان یک آهنگ را با آغاز آهنگ بعدی هم‌پوشانی می‌دهد</string>
-    <string name="desktop_custom_title_bar">نوار عنوان Levyra</string>
-    <string name="desktop_custom_title_bar_body">استفاده از نوار پنجره Levyra به‌جای نوار سیستم</string>
+    <string name="desktop_custom_title_bar">نوار عنوان AURALIS</string>
+    <string name="desktop_custom_title_bar_body">استفاده از نوار پنجره AURALIS به‌جای نوار سیستم</string>
     <string name="desktop_equalizer_preset">پیش‌تنظیم</string>
     <string name="desktop_equalizer_preset_acoustic">آکوستیک</string>
     <string name="desktop_equalizer_preset_bass_boost">تقویت بیس</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">پاپ</string>
     <string name="desktop_equalizer_preset_rock">راک</string>
     <string name="desktop_equalizer_preset_vocal">آواز</string>
-    <string name="desktop_icon_studio_note">نماد پنجره، نوار وظیفه و سینی سیستم، میان‌برهای برنامه و نشان Levyra درون برنامه را هم تغییر می‌دهد.</string>
+    <string name="desktop_icon_studio_note">نماد پنجره، نوار وظیفه و سینی سیستم، میان‌برهای برنامه و نشان AURALIS درون برنامه را هم تغییر می‌دهد.</string>
     <string name="desktop_local_music">فایل‌های محلی</string>
     <string name="desktop_local_music_add_folder">افزودن پوشه</string>
     <string name="desktop_local_music_deep_scan">اسکن عمیق</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">در حال اسکن</string>
     <string name="desktop_local_music_subtitle">موسیقی ذخیره‌شده در این رایانه</string>
     <string name="desktop_media_keys">کلیدهای رسانه</string>
-    <string name="desktop_media_keys_body">هنگام اجرای Levyra در پس‌زمینه، پخش را با کلیدهای رسانه کنترل کنید</string>
+    <string name="desktop_media_keys_body">هنگام اجرای AURALIS در پس‌زمینه، پخش را با کلیدهای رسانه کنترل کنید</string>
     <string name="desktop_mini_player">پخش‌کنندهٔ کوچک</string>
     <string name="desktop_playback_speed">سرعت پخش</string>
     <string name="desktop_playlist_export">خروجی گرفتن از فهرست پخش</string>

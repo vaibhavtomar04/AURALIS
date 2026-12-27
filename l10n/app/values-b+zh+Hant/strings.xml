@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">優先使用 FLAC 無損音訊</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">特效、轉場與卡片按壓回饋</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">應用程式</string>
-    <string name="core_app_up_to_date">LEVYRA 已是最新版本</string>
-    <string name="core_app_update_available">LEVYRA {version} 現已推出</string>
+    <string name="core_app_up_to_date">AURALIS 已是最新版本</string>
+    <string name="core_app_update_available">AURALIS {version} 現已推出</string>
     <string name="core_app_update_check_failed">無法檢查更新</string>
     <string name="core_artist_label">藝人</string>
     <string name="core_artist_profile_unavailable">無法取得藝人資料</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">低音強化</string>
     <string name="core_battery_unrestricted">不受限制的背景播放</string>
     <string name="core_battery_unrestricted_active">已啟用 — 系統不會停止播放</string>
-    <string name="core_battery_unrestricted_subtitle">將 Levyra 排除在電池最佳化之外，螢幕關閉時音樂也能繼續播放</string>
+    <string name="core_battery_unrestricted_subtitle">將 AURALIS 排除在電池最佳化之外，螢幕關閉時音樂也能繼續播放</string>
     <string name="core_biography">簡介</string>
     <string name="core_brightness">亮度</string>
     <string name="core_cancel">取消</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">留言已停用</string>
     <string name="core_comments_label">留言</string>
     <string name="core_comments_overline">熱議中</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">下載儲存位置</string>
     <string name="core_download_destination_private">私人儲存空間</string>
     <string name="core_download_destination_public">音樂資料夾</string>
-    <string name="core_download_destination_subtitle">私人儲存空間會將檔案保留在 Levyra 內。音樂資料夾會儲存其他應用程式也能開啟的一般音訊檔案。</string>
+    <string name="core_download_destination_subtitle">私人儲存空間會將檔案保留在 AURALIS 內。音樂資料夾會儲存其他應用程式也能開啟的一般音訊檔案。</string>
     <string name="core_download_embed_artwork">內嵌封面</string>
     <string name="core_download_embed_artwork_subtitle">將官方封面內嵌到曲目中</string>
     <string name="core_download_embed_metadata">內嵌中繼資料</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">依藝人與專輯儲存，不會重複檔案</string>
     <string name="core_download_in_progress">下載進行中</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">下載播放清單</string>
     <string name="core_download_preset_automatic">自動</string>
     <string name="core_download_preset_data_saver">節省數據</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">速度限制</string>
     <string name="core_download_speed_limit_subtitle">下載時限制網路用量</string>
     <string name="core_download_speed_unlimited">不限制</string>
-    <string name="core_download_track_hint">輕觸歌曲上的下載，即可在 Levyra 中離線收聽。</string>
+    <string name="core_download_track_hint">輕觸歌曲上的下載，即可在 AURALIS 中離線收聽。</string>
     <string name="core_download_verify_file">檔案驗證</string>
     <string name="core_download_verify_file_subtitle">完成前驗證簽章、大小與可讀性</string>
     <string name="core_downloaded">已下載</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">你已安裝最新版本</string>
     <string name="core_latest_version_ready">可供下載</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">音樂庫</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">允許存取</string>
     <string name="core_local_hide_folder">隱藏這個資料夾</string>
     <string name="core_local_on_device">本機音樂</string>
-    <string name="core_local_on_device_subtitle">儲存在這支手機上的音樂，由 Levyra 建立索引。</string>
-    <string name="core_local_permission_required">Levyra 需要存取你的音訊檔案才能建立本機音樂庫。</string>
-    <string name="core_local_rebuild_levyra">重建 Levyra 下載</string>
+    <string name="core_local_on_device_subtitle">儲存在這支手機上的音樂，由 AURALIS 建立索引。</string>
+    <string name="core_local_permission_required">AURALIS 需要存取你的音訊檔案才能建立本機音樂庫。</string>
+    <string name="core_local_rebuild_levyra">重建 AURALIS 下載</string>
     <string name="core_local_scan_full">完整掃描</string>
     <string name="core_local_scan_quick">快速掃描</string>
     <string name="core_local_scan_summary">新增 %1$d · 更新 %2$d · 無法使用 %3$d</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">標籤已儲存</string>
     <string name="core_local_tag_saving">儲存中…</string>
     <string name="core_local_tag_title">標題</string>
-    <string name="core_local_tag_too_large">此檔案過大，Levyra 無法安全編輯其標籤。</string>
+    <string name="core_local_tag_too_large">此檔案過大，AURALIS 無法安全編輯其標籤。</string>
     <string name="core_local_tag_track">曲目</string>
     <string name="core_local_tag_unsupported">此檔案格式不支援安全的標籤編輯。</string>
     <string name="core_local_tag_write_failed">無法寫入這些標籤。</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">封面高斯模糊</string>
     <string name="core_lyrics_studio_bg_cinematic">電影光環</string>
     <string name="core_lyrics_studio_bg_gradient">動態漸變</string>
-    <string name="core_lyrics_studio_bg_original">Levyra 原版</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS 原版</string>
     <string name="core_lyrics_studio_bg_solid">深色純色</string>
     <string name="core_lyrics_studio_color_auto">封面取色</string>
     <string name="core_lyrics_studio_color_custom">自訂</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">突出當前歌詞並伴隨柔和景深</string>
     <string name="core_lyrics_style_minimal">極簡風格</string>
     <string name="core_lyrics_style_minimal_desc">純淨置中，專注音樂本真</string>
-    <string name="core_lyrics_style_original">Levyra 原版</string>
+    <string name="core_lyrics_style_original">AURALIS 原版</string>
     <string name="core_lyrics_style_original_desc">經典介面與最高相容性</string>
     <string name="core_lyrics_synced_status">已同步</string>
     <string name="core_lyrics_translation_download_required">尚未下載翻譯語言 · 輕觸以取得</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">請選擇儲存此下載內容的同一個資料夾。</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">封面光暈、波形進度條與醒目的播放鍵。</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">封面、光影與控制項融為一體的流動介面。</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">異形封面與醒目的色調按鈕。</string>
     <string name="core_player_deck_immersive_hint">發光封面，簡潔控制項。</string>
-    <string name="core_player_deck_landscape_note">影片、電台和橫向模式使用 Levyra。</string>
+    <string name="core_player_deck_landscape_note">影片、電台和橫向模式使用 AURALIS。</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">即時音訊脈動。</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">目前</string>
     <string name="core_queue_space_delete">刪除佇列</string>
     <string name="core_queue_space_delete_confirm">要刪除這個佇列嗎？歌曲仍會留在音樂庫中。</string>
-    <string name="core_queue_space_delete_last">Levyra 一定會保留一個佇列，可以先清空它。</string>
+    <string name="core_queue_space_delete_last">AURALIS 一定會保留一個佇列，可以先清空它。</string>
     <string name="core_queue_space_duplicate">複製佇列</string>
     <string name="core_queue_space_empty">仍然是空的</string>
     <string name="core_queue_space_name_hint">佇列名稱</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">h</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">我在 Levyra 的聆聽收據</string>
+    <string name="core_receipt_caption">我在 AURALIS 的聆聽收據</string>
     <string name="core_receipt_empty">在這段時間聽幾首歌，就能列印你的收據。</string>
     <string name="core_receipt_entry_subtitle">把這段時間變成一張值得分享的卡片</string>
     <string name="core_receipt_entry_title">你的聆聽收據</string>
     <string name="core_receipt_minutes_listened">收聽分鐘</string>
     <string name="core_receipt_preview_description">聆聽收據預覽</string>
     <string name="core_receipt_save_failed">無法儲存圖片，請重試。</string>
-    <string name="core_receipt_saved">已儲存到 圖片/Levyra</string>
+    <string name="core_receipt_saved">已儲存到 圖片/AURALIS</string>
     <string name="core_receipt_style_aurora">極光</string>
     <string name="core_receipt_style_noir">暗夜</string>
     <string name="core_receipt_style_paper">紙張</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">最近找到</string>
     <string name="core_recent_searches">最近的搜尋</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">立即重新啟動</string>
     <string name="core_restart_required_body">語言已儲存。立即重新啟動應用程式，讓每個畫面重新載入。</string>
-    <string name="core_restart_required_title">重新啟動 LEVYRA？</string>
+    <string name="core_restart_required_title">重新啟動 AURALIS？</string>
     <string name="core_restore_backup">還原備份</string>
     <string name="core_restore_backup_subtitle">取代本機資料前先驗證結構與校驗碼</string>
     <string name="core_resume_download">繼續下載</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">設定</string>
     <string name="core_settings_search_empty">找不到設定</string>
     <string name="core_settings_search_placeholder">搜尋設定</string>
-    <string name="core_settings_subtitle">自訂 LEVYRA</string>
+    <string name="core_settings_subtitle">自訂 AURALIS</string>
     <string name="core_share">分享</string>
     <string name="core_share_diagnostics">分享診斷資料</string>
     <string name="core_share_lyrics">分享歌詞</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">極簡</string>
     <string name="core_share_lyrics_text_original">原文</string>
     <string name="core_share_lyrics_text_translation">翻譯</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">分享歌曲</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">分享方式</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">選擇你的 LEVYRA 外觀</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">選擇你的 AURALIS 外觀</string>
     <string name="core_themes">主題</string>
     <string name="core_timer">計時器</string>
     <string name="core_top50_charts">前 50 名排行榜</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">頻率</string>
     <string name="core_vault_backup_location">備份位置</string>
     <string name="core_vault_backup_location_internal">使用內部儲存空間</string>
-    <string name="core_vault_backup_location_internal_subtitle">返回 Levyra 內部資料夾</string>
+    <string name="core_vault_backup_location_internal_subtitle">返回 AURALIS 內部資料夾</string>
     <string name="core_vault_backup_location_saf_selected">已透過系統選擇器選取資料夾</string>
     <string name="core_vault_backup_location_subtitle">選擇自動備份的儲存位置</string>
     <string name="core_vault_backup_monthly">每月</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">建立時間</string>
     <string name="core_vault_restore_preview_incompatible">備份與此版本不相容</string>
     <string name="core_vault_restore_preview_size">大小</string>
-    <string name="core_vault_restore_preview_title">還原 Levyra</string>
-    <string name="core_vault_restore_preview_version">Levyra 版本</string>
+    <string name="core_vault_restore_preview_title">還原 AURALIS</string>
+    <string name="core_vault_restore_preview_version">AURALIS 版本</string>
     <string name="core_vault_screen_title">備份與還原</string>
     <string name="core_vault_subtitle">保護播放清單、收藏、播放記錄和設定</string>
     <string name="core_version_label">版本</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">自動</string>
     <string name="core_visual_performance_auto_subtitle">省電模式或記憶體不足時使用較輕的效果</string>
     <string name="core_visual_performance_full">完整</string>
-    <string name="core_visual_performance_full_subtitle">全部效果，Levyra 標準外觀</string>
+    <string name="core_visual_performance_full_subtitle">全部效果，AURALIS 標準外觀</string>
     <string name="core_visual_performance_smooth">流暢</string>
     <string name="core_visual_performance_smooth_subtitle">較輕的效果，功能不變</string>
     <string name="core_voice">語音</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">音訊節能</string>
     <string name="core_audio_efficiency_subtitle">在裝置與目前音訊設定支援時，使用硬體音訊卸載以節省電量。</string>
     <string name="core_audio_efficiency_automatic">自動</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

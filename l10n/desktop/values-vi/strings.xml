@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Thiết bị đầu ra</string>
-    <string name="desktop_audio_output_body">Chọn nơi Levyra gửi âm thanh</string>
+    <string name="desktop_audio_output_body">Chọn nơi AURALIS gửi âm thanh</string>
     <string name="desktop_audio_output_empty">Chưa phát hiện thiết bị nào.</string>
     <string name="desktop_audio_output_refresh">Dò thiết bị</string>
     <string name="desktop_audio_output_system_default">Mặc định hệ thống</string>
-    <string name="desktop_audio_output_unavailable">Thiết bị đã chọn không khả dụng. Levyra tiếp tục phát qua thiết bị mặc định của hệ thống cho đến khi nó quay lại.</string>
+    <string name="desktop_audio_output_unavailable">Thiết bị đã chọn không khả dụng. AURALIS tiếp tục phát qua thiết bị mặc định của hệ thống cho đến khi nó quay lại.</string>
     <string name="desktop_crossfade">Chuyển tiếp mượt</string>
     <string name="desktop_crossfade_body">Chồng phần cuối bài này lên phần đầu bài kế tiếp</string>
-    <string name="desktop_custom_title_bar">Thanh tiêu đề Levyra</string>
-    <string name="desktop_custom_title_bar_body">Dùng thanh cửa sổ của Levyra thay cho thanh hệ thống</string>
+    <string name="desktop_custom_title_bar">Thanh tiêu đề AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Dùng thanh cửa sổ của AURALIS thay cho thanh hệ thống</string>
     <string name="desktop_equalizer_preset">Cài sẵn</string>
     <string name="desktop_equalizer_preset_acoustic">Mộc</string>
     <string name="desktop_equalizer_preset_bass_boost">Tăng âm trầm</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Giọng hát</string>
-    <string name="desktop_icon_studio_note">Cũng đổi biểu tượng của cửa sổ, thanh tác vụ và khay hệ thống, lối tắt của ứng dụng và logo Levyra trong ứng dụng.</string>
+    <string name="desktop_icon_studio_note">Cũng đổi biểu tượng của cửa sổ, thanh tác vụ và khay hệ thống, lối tắt của ứng dụng và logo AURALIS trong ứng dụng.</string>
     <string name="desktop_local_music">Tệp cục bộ</string>
     <string name="desktop_local_music_add_folder">Thêm thư mục</string>
     <string name="desktop_local_music_deep_scan">Quét toàn bộ</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Đang quét</string>
     <string name="desktop_local_music_subtitle">Nhạc được lưu trên máy tính này</string>
     <string name="desktop_media_keys">Phím đa phương tiện</string>
-    <string name="desktop_media_keys_body">Điều khiển phát bằng phím đa phương tiện ngay cả khi Levyra chạy nền</string>
+    <string name="desktop_media_keys_body">Điều khiển phát bằng phím đa phương tiện ngay cả khi AURALIS chạy nền</string>
     <string name="desktop_mini_player">Trình phát thu nhỏ</string>
     <string name="desktop_playback_speed">Tốc độ phát</string>
     <string name="desktop_playlist_export">Xuất danh sách phát</string>

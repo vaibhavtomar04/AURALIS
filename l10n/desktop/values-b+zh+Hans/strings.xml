@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">输出设备</string>
-    <string name="desktop_audio_output_body">选择 Levyra 的音频输出位置</string>
+    <string name="desktop_audio_output_body">选择 AURALIS 的音频输出位置</string>
     <string name="desktop_audio_output_empty">尚未检测到设备。</string>
     <string name="desktop_audio_output_refresh">检测设备</string>
     <string name="desktop_audio_output_system_default">系统默认</string>
-    <string name="desktop_audio_output_unavailable">所选设备不可用。Levyra 将使用系统默认设备继续播放，直到它恢复。</string>
+    <string name="desktop_audio_output_unavailable">所选设备不可用。AURALIS 将使用系统默认设备继续播放，直到它恢复。</string>
     <string name="desktop_crossfade">淡入淡出</string>
     <string name="desktop_crossfade_body">让上一首的结尾与下一首的开头重叠</string>
-    <string name="desktop_custom_title_bar">Levyra 标题栏</string>
-    <string name="desktop_custom_title_bar_body">使用 Levyra 自己的窗口栏代替系统标题栏</string>
+    <string name="desktop_custom_title_bar">AURALIS 标题栏</string>
+    <string name="desktop_custom_title_bar_body">使用 AURALIS 自己的窗口栏代替系统标题栏</string>
     <string name="desktop_equalizer_preset">预设</string>
     <string name="desktop_equalizer_preset_acoustic">原声</string>
     <string name="desktop_equalizer_preset_bass_boost">低音增强</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">流行</string>
     <string name="desktop_equalizer_preset_rock">摇滚</string>
     <string name="desktop_equalizer_preset_vocal">人声</string>
-    <string name="desktop_icon_studio_note">同时更改窗口、任务栏和系统托盘图标、应用快捷方式以及应用内的 Levyra 标志。</string>
+    <string name="desktop_icon_studio_note">同时更改窗口、任务栏和系统托盘图标、应用快捷方式以及应用内的 AURALIS 标志。</string>
     <string name="desktop_local_music">本地文件</string>
     <string name="desktop_local_music_add_folder">添加文件夹</string>
     <string name="desktop_local_music_deep_scan">深度扫描</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">正在扫描</string>
     <string name="desktop_local_music_subtitle">保存在这台电脑上的音乐</string>
     <string name="desktop_media_keys">媒体按键</string>
-    <string name="desktop_media_keys_body">即使 Levyra 在后台，也能用媒体按键控制播放</string>
+    <string name="desktop_media_keys_body">即使 AURALIS 在后台，也能用媒体按键控制播放</string>
     <string name="desktop_mini_player">迷你播放器</string>
     <string name="desktop_playback_speed">播放速度</string>
     <string name="desktop_playlist_export">导出播放列表</string>

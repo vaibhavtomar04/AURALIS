@@ -166,15 +166,15 @@ import androidx.compose.animation.ContentTransform
 import androidx.compose.animation.core.AnimationSpec
 import androidx.compose.runtime.State
 
-private val SetupBase: Color get() = if (LevyraIsLight) Color(0xFFF5F7FB) else Color(0xFF07070B)
-private val SetupInk: Color get() = if (LevyraIsLight) Color(0xFF10141C) else Color(0xFFF4F4F8)
-private val SetupMuted: Color get() = if (LevyraIsLight) Color(0xFF59606E) else Color(0xFFA6A8B5)
-private val SetupSurface: Color get() = if (LevyraIsLight) Color(0xFFFFFFFF) else Color(0xFF15151D)
-private val SetupSurfaceHigh: Color get() = if (LevyraIsLight) Color(0xFFE6EBF3) else Color(0xFF1F1F2A)
-private val SetupOnAccent: Color get() = if (LevyraIsLight) Color(0xFFFFFFFF) else Color(0xFF0A0A10)
+private val SetupBase: Color get() = if (LevyraIsLight) Color(0xFFF5F7FB) else com.luc4n3x.levyra.ui.theme.AuralisColors.BackgroundPrimary
+private val SetupInk: Color get() = if (LevyraIsLight) Color(0xFF10141C) else com.luc4n3x.levyra.ui.theme.AuralisColors.TextPrimary
+private val SetupMuted: Color get() = if (LevyraIsLight) Color(0xFF59606E) else com.luc4n3x.levyra.ui.theme.AuralisColors.TextSecondary
+private val SetupSurface: Color get() = if (LevyraIsLight) Color(0xFFFFFFFF) else com.luc4n3x.levyra.ui.theme.AuralisColors.Surface
+private val SetupSurfaceHigh: Color get() = if (LevyraIsLight) Color(0xFFE6EBF3) else com.luc4n3x.levyra.ui.theme.AuralisColors.SurfaceElevated
+private val SetupOnAccent: Color get() = if (LevyraIsLight) Color(0xFFFFFFFF) else com.luc4n3x.levyra.ui.theme.AuralisColors.BackgroundPrimary
 private val SetupVeil: Color get() = if (LevyraIsLight) Color.Black else Color.White
-private val SetupLilac: Color get() = if (LevyraIsLight) Color(0xFF6346D0) else Color(0xFFB7A2FF)
-private val SetupMint: Color get() = if (LevyraIsLight) Color(0xFF2F7A47) else Color(0xFFA6E3B5)
+private val SetupLilac: Color get() = if (LevyraIsLight) Color(0xFF6346D0) else com.luc4n3x.levyra.ui.theme.AuralisColors.Copper
+private val SetupMint: Color get() = if (LevyraIsLight) Color(0xFF2F7A47) else com.luc4n3x.levyra.ui.theme.AuralisColors.Emerald
 private val SetupCoral: Color get() = if (LevyraIsLight) Color(0xFFB8442B) else Color(0xFFFF9B85)
 private val SetupSun: Color get() = if (LevyraIsLight) Color(0xFF8A6100) else Color(0xFFFFD36E)
 private val SetupSky: Color get() = if (LevyraIsLight) Color(0xFF1767A8) else Color(0xFF8FD3FF)
@@ -893,7 +893,7 @@ private fun SetupIntroStage(strings: LevyraStrings) {
                         .graphicsLayer { rotationZ = 24f }
                         .background(colors.secondaryContainer, MaterialShapes.Cookie4Sided.toShape()))
                     AsyncImage(
-                        model = com.luc4n3x.levyra.R.drawable.onboarding_levyra_brand, contentDescription = "Levyra Deepsound",
+                        model = com.luc4n3x.levyra.R.drawable.levyra_logo, contentDescription = "AURALIS",
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.fillMaxSize().padding(horizontal = 20.dp, vertical = 12.dp).levyraLogoTint()
                     )

@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Výstupní zařízení</string>
-    <string name="desktop_audio_output_body">Vyberte, kam Levyra posílá zvuk</string>
+    <string name="desktop_audio_output_body">Vyberte, kam AURALIS posílá zvuk</string>
     <string name="desktop_audio_output_empty">Zatím nebylo zjištěno žádné zařízení.</string>
     <string name="desktop_audio_output_refresh">Zjistit zařízení</string>
     <string name="desktop_audio_output_system_default">Výchozí systémové</string>
-    <string name="desktop_audio_output_unavailable">Vybrané zařízení není dostupné. Levyra hraje na výchozím systémovém, dokud se nevrátí.</string>
+    <string name="desktop_audio_output_unavailable">Vybrané zařízení není dostupné. AURALIS hraje na výchozím systémovém, dokud se nevrátí.</string>
     <string name="desktop_crossfade">Prolínání</string>
     <string name="desktop_crossfade_body">Překrývá konec skladby se začátkem další</string>
-    <string name="desktop_custom_title_bar">Titulkový pruh Levyra</string>
-    <string name="desktop_custom_title_bar_body">Používat pruh okna Levyra místo systémového</string>
+    <string name="desktop_custom_title_bar">Titulkový pruh AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Používat pruh okna AURALIS místo systémového</string>
     <string name="desktop_equalizer_preset">Předvolba</string>
     <string name="desktop_equalizer_preset_acoustic">Akustická</string>
     <string name="desktop_equalizer_preset_bass_boost">Zesílení basů</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Vokál</string>
-    <string name="desktop_icon_studio_note">Mění také ikonu okna, hlavního panelu a oznamovací oblasti, zástupce aplikace a logo Levyra v aplikaci.</string>
+    <string name="desktop_icon_studio_note">Mění také ikonu okna, hlavního panelu a oznamovací oblasti, zástupce aplikace a logo AURALIS v aplikaci.</string>
     <string name="desktop_local_music">Místní soubory</string>
     <string name="desktop_local_music_add_folder">Přidat složku</string>
     <string name="desktop_local_music_deep_scan">Úplné prohledání</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Prohledávání</string>
     <string name="desktop_local_music_subtitle">Hudba uložená v tomto počítači</string>
     <string name="desktop_media_keys">Multimediální klávesy</string>
-    <string name="desktop_media_keys_body">Ovládejte přehrávání multimediálními klávesami, i když je Levyra na pozadí</string>
+    <string name="desktop_media_keys_body">Ovládejte přehrávání multimediálními klávesami, i když je AURALIS na pozadí</string>
     <string name="desktop_mini_player">Mini přehrávač</string>
     <string name="desktop_playback_speed">Rychlost přehrávání</string>
     <string name="desktop_playlist_export">Exportovat playlist</string>

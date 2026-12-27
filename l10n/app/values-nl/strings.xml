@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">FLAC · Lossless</string>
-    <string name="core_alternative_audio_subtitle">Gebruik een externe audiostream van hogere kwaliteit wanneer Levyra kan verifiëren dat het exact hetzelfde nummer is.</string>
+    <string name="core_alternative_audio_subtitle">Gebruik een externe audiostream van hogere kwaliteit wanneer AURALIS kan verifiëren dat het exact hetzelfde nummer is.</string>
     <string name="core_alternative_audio_title">Alternatieve audio van hoge kwaliteit</string>
     <string name="core_ambient_amoled_black">Echt zwart</string>
     <string name="core_ambient_amoled_black_subtitle">Puur zwarte achtergrond voor OLED-schermen</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Effecten, overgangen en kaartfeedback</string>
     <string name="core_api_key_label">API-sleutel</string>
     <string name="core_app">APP</string>
-    <string name="core_app_up_to_date">LEVYRA is up-to-date</string>
-    <string name="core_app_update_available">LEVYRA {version} is beschikbaar</string>
+    <string name="core_app_up_to_date">AURALIS is up-to-date</string>
+    <string name="core_app_update_available">AURALIS {version} is beschikbaar</string>
     <string name="core_app_update_check_failed">Kan niet controleren op updates</string>
     <string name="core_artist_label">Artiest</string>
     <string name="core_artist_profile_unavailable">Artiestenprofiel niet beschikbaar</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Afspelen</string>
     <string name="core_audio_section_quality">Streamingkwaliteit</string>
     <string name="core_audio_section_spatial">Ruimtelijk geluid</string>
-    <string name="core_auto_eq_adjusted_notice">Versterkingen geïnterpoleerd en beperkt tot het Levyra-bereik</string>
+    <string name="core_auto_eq_adjusted_notice">Versterkingen geïnterpoleerd en beperkt tot het AURALIS-bereik</string>
     <string name="core_auto_eq_apply">Toepassen</string>
     <string name="core_auto_eq_catalog">Koptelefooncatalogus</string>
     <string name="core_auto_eq_catalog_attribution">Metingen van het AutoEq-project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Bass boost</string>
     <string name="core_battery_unrestricted">Onbeperkt afspelen op de achtergrond</string>
     <string name="core_battery_unrestricted_active">Actief — het systeem stopt het afspelen niet</string>
-    <string name="core_battery_unrestricted_subtitle">Sluit Levyra uit van batterijoptimalisatie zodat muziek blijft spelen met het scherm uit</string>
+    <string name="core_battery_unrestricted_subtitle">Sluit AURALIS uit van batterijoptimalisatie zodat muziek blijft spelen met het scherm uit</string>
     <string name="core_biography">Biografie</string>
     <string name="core_brightness">Helderheid</string>
     <string name="core_cancel">Annuleren</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Vandaag bijgewerkt</string>
     <string name="core_collection_workout">Workoutenergie</string>
     <string name="core_collections_subtitle">Playlists rond de muziek waar je van houdt</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Reacties uitgeschakeld</string>
     <string name="core_comments_label">Reacties</string>
     <string name="core_comments_overline">Veel besproken</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Downloads opslaan in</string>
     <string name="core_download_destination_private">Privéopslag</string>
     <string name="core_download_destination_public">Map Muziek</string>
-    <string name="core_download_destination_subtitle">Privéopslag houdt ze binnen Levyra. De map Muziek bewaart gewone audiobestanden die andere apps kunnen openen.</string>
+    <string name="core_download_destination_subtitle">Privéopslag houdt ze binnen AURALIS. De map Muziek bewaart gewone audiobestanden die andere apps kunnen openen.</string>
     <string name="core_download_embed_artwork">Ingesloten hoes</string>
     <string name="core_download_embed_artwork_subtitle">Sluit de officiële hoes in bij het nummer</string>
     <string name="core_download_embed_metadata">Ingesloten metadata</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Opslaan per artiest en album zonder bestanden te dupliceren</string>
     <string name="core_download_in_progress">Download bezig</string>
     <string name="core_download_location">Downloadlocatie</string>
-    <string name="core_download_location_default">Music/Levyra (standaard)</string>
-    <string name="core_download_location_permission_failed">Levyra kon schrijftoegang tot deze map niet behouden</string>
+    <string name="core_download_location_default">Music/AURALIS (standaard)</string>
+    <string name="core_download_location_permission_failed">AURALIS kon schrijftoegang tot deze map niet behouden</string>
     <string name="core_download_location_reset">Standaardmap gebruiken</string>
-    <string name="core_download_location_reset_subtitle">Sla toekomstige downloads op in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Sla toekomstige downloads op in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Kies interne opslag of een map op de SD-kaart</string>
-    <string name="core_download_location_unavailable">Geselecteerde map niet beschikbaar — Music/Levyra wordt gebruikt</string>
+    <string name="core_download_location_unavailable">Geselecteerde map niet beschikbaar — Music/AURALIS wordt gebruikt</string>
     <string name="core_download_playlist">Playlist downloaden</string>
     <string name="core_download_preset_automatic">Automatisch</string>
     <string name="core_download_preset_data_saver">Databesparing</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Snelheidslimiet</string>
     <string name="core_download_speed_limit_subtitle">Beperkt netwerkgebruik tijdens downloaden</string>
     <string name="core_download_speed_unlimited">Onbeperkt</string>
-    <string name="core_download_track_hint">Tik bij een nummer op Downloaden om het offline te luisteren in Levyra.</string>
+    <string name="core_download_track_hint">Tik bij een nummer op Downloaden om het offline te luisteren in AURALIS.</string>
     <string name="core_download_verify_file">Bestandsverificatie</string>
     <string name="core_download_verify_file_subtitle">Valideert handtekening, grootte en leesbaarheid vóór voltooiing</string>
     <string name="core_downloaded">Gedownload</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Je hebt de nieuwste versie geïnstalleerd</string>
     <string name="core_latest_version_ready">klaar om te downloaden</string>
     <string name="core_less_like_this">Minder zoals dit</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra-selectie</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS-selectie</string>
     <string name="core_library">Bibliotheek</string>
     <string name="core_library_sort_ascending">A tot Z</string>
     <string name="core_library_sort_by">Sorteren op</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Toegang toestaan</string>
     <string name="core_local_hide_folder">Deze map verbergen</string>
     <string name="core_local_on_device">Op dit apparaat</string>
-    <string name="core_local_on_device_subtitle">De muziek op deze telefoon, geïndexeerd door Levyra.</string>
-    <string name="core_local_permission_required">Levyra heeft toegang tot je audiobestanden nodig voor de lokale bibliotheek.</string>
-    <string name="core_local_rebuild_levyra">Levyra-downloads opnieuw opbouwen</string>
+    <string name="core_local_on_device_subtitle">De muziek op deze telefoon, geïndexeerd door AURALIS.</string>
+    <string name="core_local_permission_required">AURALIS heeft toegang tot je audiobestanden nodig voor de lokale bibliotheek.</string>
+    <string name="core_local_rebuild_levyra">AURALIS-downloads opnieuw opbouwen</string>
     <string name="core_local_scan_full">Volledig opnieuw scannen</string>
     <string name="core_local_scan_quick">Snel opnieuw scannen</string>
     <string name="core_local_scan_summary">%1$d nieuw · %2$d bijgewerkt · %3$d niet beschikbaar</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Tags opgeslagen</string>
     <string name="core_local_tag_saving">Opslaan…</string>
     <string name="core_local_tag_title">Titel</string>
-    <string name="core_local_tag_too_large">Dit bestand is te groot om de tags veilig met Levyra te bewerken.</string>
+    <string name="core_local_tag_too_large">Dit bestand is te groot om de tags veilig met AURALIS te bewerken.</string>
     <string name="core_local_tag_track">Nummer</string>
     <string name="core_local_tag_unsupported">Veilige tagbewerking is niet beschikbaar voor dit bestandsformaat.</string>
     <string name="core_local_tag_write_failed">Deze tags konden niet worden geschreven.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Vervaagde hoes</string>
     <string name="core_lyrics_studio_bg_cinematic">Cinematische sfeer</string>
     <string name="core_lyrics_studio_bg_gradient">Dynamisch verloop</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Origineel</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Origineel</string>
     <string name="core_lyrics_studio_bg_solid">Effen donker</string>
     <string name="core_lyrics_studio_color_auto">Hoes</string>
     <string name="core_lyrics_studio_color_custom">Aangepast</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Accentueert de actieve regel met visuele diepte</string>
     <string name="core_lyrics_style_minimal">Minimaal</string>
     <string name="core_lyrics_style_minimal_desc">Helder, gecentreerd en zonder afleiding</string>
-    <string name="core_lyrics_style_original">Levyra Origineel</string>
+    <string name="core_lyrics_style_original">AURALIS Origineel</string>
     <string name="core_lyrics_style_original_desc">Klassieke uitstraling met maximale compatibiliteit</string>
     <string name="core_lyrics_synced_status">Gesynchroniseerd</string>
     <string name="core_lyrics_translation_download_required">Vertaaltaal niet gedownload · Tik om te downloaden</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Kies dezelfde map waarin deze download is opgeslagen.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorieten</string>
-    <string name="core_offline_home_message">Levyra toont de muziek die op dit apparaat is opgeslagen.</string>
+    <string name="core_offline_home_message">AURALIS toont de muziek die op dit apparaat is opgeslagen.</string>
     <string name="core_offline_home_playlists">Offline afspeellijsten</string>
     <string name="core_offline_home_recent">Onlangs afgespeeld</string>
     <string name="core_offline_home_retry">Opnieuw proberen</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Gloed van de hoes, golfvorm-zoekbalk en grote afspeelknop.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Hoes, licht en bediening op één vloeiend vlak.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Gevormde hoes en krachtige tonale bediening.</string>
     <string name="core_player_deck_immersive_hint">Lichtgevende albumhoes, subtiele bediening.</string>
-    <string name="core_player_deck_landscape_note">Video, radio en liggend gebruiken Levyra.</string>
+    <string name="core_player_deck_landscape_note">Video, radio en liggend gebruiken AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Live audiopuls.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Huidige</string>
     <string name="core_queue_space_delete">Wachtrij verwijderen</string>
     <string name="core_queue_space_delete_confirm">Deze wachtrij verwijderen? Je nummers blijven in de bibliotheek.</string>
-    <string name="core_queue_space_delete_last">Levyra houdt altijd één wachtrij. Maak deze leeg.</string>
+    <string name="core_queue_space_delete_last">AURALIS houdt altijd één wachtrij. Maak deze leeg.</string>
     <string name="core_queue_space_duplicate">Wachtrij dupliceren</string>
     <string name="core_queue_space_empty">Nog leeg</string>
     <string name="core_queue_space_name_hint">Naam van de wachtrij</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">u</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">Mijn luisterbon op Levyra</string>
+    <string name="core_receipt_caption">Mijn luisterbon op AURALIS</string>
     <string name="core_receipt_empty">Luister in deze periode een paar nummers om je bon te printen.</string>
     <string name="core_receipt_entry_subtitle">Maak van deze periode een kaart om te delen</string>
     <string name="core_receipt_entry_title">Jouw luisterbon</string>
     <string name="core_receipt_minutes_listened">MINUTEN GELUISTERD</string>
     <string name="core_receipt_preview_description">Voorbeeld van de luisterbon</string>
     <string name="core_receipt_save_failed">Kan de afbeelding niet opslaan. Probeer het opnieuw.</string>
-    <string name="core_receipt_saved">Opgeslagen in Afbeeldingen/Levyra</string>
+    <string name="core_receipt_saved">Opgeslagen in Afbeeldingen/AURALIS</string>
     <string name="core_receipt_style_aurora">Aurora</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Papier</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Recent gevonden</string>
     <string name="core_recent_searches">Recente zoekopdrachten</string>
     <string name="core_recognition_cancel_action">Annuleren</string>
-    <string name="core_recognition_catalog_match">Beschikbaar in Levyra</string>
-    <string name="core_recognition_catalog_missing">Niet gevonden in de Levyra-catalogus</string>
+    <string name="core_recognition_catalog_match">Beschikbaar in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Niet gevonden in de AURALIS-catalogus</string>
     <string name="core_recognition_clear_history">Geschiedenis wissen</string>
     <string name="core_recognition_failed">Herkenning mislukt</string>
     <string name="core_recognition_history_empty">Herkende nummers verschijnen hier</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Herhalingsritme</string>
     <string name="core_restart_now">Nu opnieuw starten</string>
     <string name="core_restart_required_body">De taal is opgeslagen. Start de app nu opnieuw om elk scherm correct te laden.</string>
-    <string name="core_restart_required_title">LEVYRA opnieuw starten?</string>
+    <string name="core_restart_required_title">AURALIS opnieuw starten?</string>
     <string name="core_restore_backup">Back-up herstellen</string>
     <string name="core_restore_backup_subtitle">Controleer het schema en de controlesom voordat lokale gegevens worden vervangen</string>
     <string name="core_resume_download">Download hervatten</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Instellingen</string>
     <string name="core_settings_search_empty">Geen instellingen gevonden</string>
     <string name="core_settings_search_placeholder">Instellingen zoeken</string>
-    <string name="core_settings_subtitle">Pas LEVYRA aan</string>
+    <string name="core_settings_subtitle">Pas AURALIS aan</string>
     <string name="core_share">Delen</string>
     <string name="core_share_diagnostics">Diagnostiek delen</string>
     <string name="core_share_lyrics">Songtekst delen</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimaal</string>
     <string name="core_share_lyrics_text_original">Origineel</string>
     <string name="core_share_lyrics_text_translation">Vertaling</string>
-    <string name="core_share_playlist">Levyra-afspeellijst delen</string>
+    <string name="core_share_playlist">AURALIS-afspeellijst delen</string>
     <string name="core_share_song">Nummer delen</string>
     <string name="core_share_verses">Delen</string>
     <string name="core_share_via">Delen via</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Geel</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Voorbeeld</string>
-    <string name="core_theme_studio_subtitle">Eén preset bepaalt de kleur in heel Levyra</string>
-    <string name="core_theme_subtitle">Kies de uitstraling van LEVYRA</string>
+    <string name="core_theme_studio_subtitle">Eén preset bepaalt de kleur in heel AURALIS</string>
+    <string name="core_theme_subtitle">Kies de uitstraling van AURALIS</string>
     <string name="core_themes">Thema\'s</string>
     <string name="core_timer">Timer</string>
     <string name="core_top50_charts">Top 50-hitlijsten</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Frequentie</string>
     <string name="core_vault_backup_location">Back-uplocatie</string>
     <string name="core_vault_backup_location_internal">Interne opslag gebruiken</string>
-    <string name="core_vault_backup_location_internal_subtitle">Terug naar de interne map van Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Terug naar de interne map van AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Map gekozen met de systeemkiezer</string>
     <string name="core_vault_backup_location_subtitle">Kies waar automatische back-ups worden opgeslagen</string>
     <string name="core_vault_backup_monthly">Maandelijks</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Gemaakt</string>
     <string name="core_vault_restore_preview_incompatible">Back-up niet compatibel met deze versie</string>
     <string name="core_vault_restore_preview_size">Grootte</string>
-    <string name="core_vault_restore_preview_title">Levyra herstellen</string>
-    <string name="core_vault_restore_preview_version">Levyra-versie</string>
+    <string name="core_vault_restore_preview_title">AURALIS herstellen</string>
+    <string name="core_vault_restore_preview_version">AURALIS-versie</string>
     <string name="core_vault_screen_title">Back-up en herstel</string>
     <string name="core_vault_subtitle">Beschermt playlists, favorieten, geschiedenis en instellingen</string>
     <string name="core_version_label">Versie</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Auto</string>
     <string name="core_visual_performance_auto_subtitle">Lichtere effecten bij batterijbesparing of weinig geheugen</string>
     <string name="core_visual_performance_full">Volledig</string>
-    <string name="core_visual_performance_full_subtitle">Alle effecten, de standaardlook van Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Alle effecten, de standaardlook van AURALIS</string>
     <string name="core_visual_performance_smooth">Soepel</string>
     <string name="core_visual_performance_smooth_subtitle">Lichtere effecten, dezelfde functies</string>
     <string name="core_voice">Stem</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Hoe je echt luistert</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App-lettertype</string>
-    <string name="core_app_font_subtitle">Kies het lettertype voor heel Levyra</string>
+    <string name="core_app_font_subtitle">Kies het lettertype voor heel AURALIS</string>
     <string name="core_audio_efficiency_title">Audio-efficiëntie</string>
     <string name="core_audio_efficiency_subtitle">Gebruikt hardware-audio-offload wanneer je apparaat en de huidige audio-instellingen dit ondersteunen.</string>
     <string name="core_audio_efficiency_automatic">Automatisch</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

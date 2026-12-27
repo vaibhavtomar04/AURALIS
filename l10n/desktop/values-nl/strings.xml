@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Uitvoerapparaat</string>
-    <string name="desktop_audio_output_body">Kies waar Levyra het geluid naartoe stuurt</string>
+    <string name="desktop_audio_output_body">Kies waar AURALIS het geluid naartoe stuurt</string>
     <string name="desktop_audio_output_empty">Nog geen apparaat gevonden.</string>
     <string name="desktop_audio_output_refresh">Apparaten detecteren</string>
     <string name="desktop_audio_output_system_default">Systeemstandaard</string>
-    <string name="desktop_audio_output_unavailable">Het gekozen apparaat is niet beschikbaar. Levyra speelt verder via de systeemstandaard tot het terugkeert.</string>
+    <string name="desktop_audio_output_unavailable">Het gekozen apparaat is niet beschikbaar. AURALIS speelt verder via de systeemstandaard tot het terugkeert.</string>
     <string name="desktop_crossfade">Crossfade</string>
     <string name="desktop_crossfade_body">Laat het einde van een nummer overlopen in het begin van het volgende</string>
-    <string name="desktop_custom_title_bar">Levyra-titelbalk</string>
-    <string name="desktop_custom_title_bar_body">Gebruik de vensterbalk van Levyra in plaats van die van het systeem</string>
+    <string name="desktop_custom_title_bar">AURALIS-titelbalk</string>
+    <string name="desktop_custom_title_bar_body">Gebruik de vensterbalk van AURALIS in plaats van die van het systeem</string>
     <string name="desktop_equalizer_preset">Voorinstelling</string>
     <string name="desktop_equalizer_preset_acoustic">Akoestisch</string>
     <string name="desktop_equalizer_preset_bass_boost">Basversterking</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Stem</string>
-    <string name="desktop_icon_studio_note">Wijzigt ook het pictogram van het venster, de taakbalk en het systeemvak, de snelkoppelingen van de app en het Levyra-logo in de app.</string>
+    <string name="desktop_icon_studio_note">Wijzigt ook het pictogram van het venster, de taakbalk en het systeemvak, de snelkoppelingen van de app en het AURALIS-logo in de app.</string>
     <string name="desktop_local_music">Lokale bestanden</string>
     <string name="desktop_local_music_add_folder">Map toevoegen</string>
     <string name="desktop_local_music_deep_scan">Volledige scan</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Bezig met scannen</string>
     <string name="desktop_local_music_subtitle">De muziek op deze computer</string>
     <string name="desktop_media_keys">Mediatoetsen</string>
-    <string name="desktop_media_keys_body">Bedien het afspelen met de mediatoetsen terwijl Levyra op de achtergrond draait</string>
+    <string name="desktop_media_keys_body">Bedien het afspelen met de mediatoetsen terwijl AURALIS op de achtergrond draait</string>
     <string name="desktop_mini_player">Mini-speler</string>
     <string name="desktop_playback_speed">Afspeelsnelheid</string>
     <string name="desktop_playlist_export">Afspeellijst exporteren</string>

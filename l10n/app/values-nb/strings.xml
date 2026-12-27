@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">Foretrekk tapsfri FLAC</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Effekter, overganger og respons når du trykker på kort</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">APP</string>
-    <string name="core_app_up_to_date">LEVYRA er oppdatert</string>
-    <string name="core_app_update_available">LEVYRA {version} er tilgjengelig</string>
+    <string name="core_app_up_to_date">AURALIS er oppdatert</string>
+    <string name="core_app_update_available">AURALIS {version} er tilgjengelig</string>
     <string name="core_app_update_check_failed">Kunne ikke se etter oppdateringer</string>
     <string name="core_artist_label">Artist</string>
     <string name="core_artist_profile_unavailable">Artistprofilen er ikke tilgjengelig</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Bassforsterkning</string>
     <string name="core_battery_unrestricted">Ubegrenset bakgrunnsavspilling</string>
     <string name="core_battery_unrestricted_active">Aktiv — systemet stopper ikke avspillingen</string>
-    <string name="core_battery_unrestricted_subtitle">Unnta Levyra fra batterioptimalisering så musikken fortsetter med skjermen av</string>
+    <string name="core_battery_unrestricted_subtitle">Unnta AURALIS fra batterioptimalisering så musikken fortsetter med skjermen av</string>
     <string name="core_biography">Biografi</string>
     <string name="core_brightness">Lysstyrke</string>
     <string name="core_cancel">Avbryt</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Kommentarer er slått av</string>
     <string name="core_comments_label">Kommentarer</string>
     <string name="core_comments_overline">Alle snakker om</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Lagre nedlastinger i</string>
     <string name="core_download_destination_private">Privat lagring</string>
     <string name="core_download_destination_public">Musikk-mappen</string>
-    <string name="core_download_destination_subtitle">Privat lagring holder dem inne i Levyra. Musikk-mappen lagrer vanlige lydfiler som andre apper kan åpne.</string>
+    <string name="core_download_destination_subtitle">Privat lagring holder dem inne i AURALIS. Musikk-mappen lagrer vanlige lydfiler som andre apper kan åpne.</string>
     <string name="core_download_embed_artwork">Innebygd omslag</string>
     <string name="core_download_embed_artwork_subtitle">Bygg det offisielle omslaget inn i sporet</string>
     <string name="core_download_embed_metadata">Innebygde metadata</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Lagre etter artist og album uten å duplisere filer</string>
     <string name="core_download_in_progress">Nedlasting pågår</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">Last ned spillelisten</string>
     <string name="core_download_preset_automatic">Automatisk</string>
     <string name="core_download_preset_data_saver">Datasparing</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Hastighetsgrense</string>
     <string name="core_download_speed_limit_subtitle">Begrens nettverksbruk under nedlasting</string>
     <string name="core_download_speed_unlimited">Ubegrenset</string>
-    <string name="core_download_track_hint">Trykk på last ned på en sang for å lytte til den uten nett i Levyra.</string>
+    <string name="core_download_track_hint">Trykk på last ned på en sang for å lytte til den uten nett i AURALIS.</string>
     <string name="core_download_verify_file">Filkontroll</string>
     <string name="core_download_verify_file_subtitle">Kontroller signatur, størrelse og lesbarhet før fullføring</string>
     <string name="core_downloaded">Lastet ned</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Du har den nyeste versjonen installert</string>
     <string name="core_latest_version_ready">klar til nedlasting</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">Bibliotek</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Tillat tilgang</string>
     <string name="core_local_hide_folder">Skjul denne mappen</string>
     <string name="core_local_on_device">På enheten</string>
-    <string name="core_local_on_device_subtitle">Musikken som er lagret på denne telefonen, indeksert av Levyra.</string>
-    <string name="core_local_permission_required">Levyra trenger tilgang til lydfilene dine for å bygge det lokale biblioteket.</string>
-    <string name="core_local_rebuild_levyra">Bygg opp Levyra-nedlastinger på nytt</string>
+    <string name="core_local_on_device_subtitle">Musikken som er lagret på denne telefonen, indeksert av AURALIS.</string>
+    <string name="core_local_permission_required">AURALIS trenger tilgang til lydfilene dine for å bygge det lokale biblioteket.</string>
+    <string name="core_local_rebuild_levyra">Bygg opp AURALIS-nedlastinger på nytt</string>
     <string name="core_local_scan_full">Full gjennomgang</string>
     <string name="core_local_scan_quick">Rask gjennomgang</string>
     <string name="core_local_scan_summary">%1$d nye · %2$d oppdaterte · %3$d utilgjengelige</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Tagger lagret</string>
     <string name="core_local_tag_saving">Lagrer…</string>
     <string name="core_local_tag_title">Tittel</string>
-    <string name="core_local_tag_too_large">Filen er for stor til at Levyra kan redigere taggene sikkert.</string>
+    <string name="core_local_tag_too_large">Filen er for stor til at AURALIS kan redigere taggene sikkert.</string>
     <string name="core_local_tag_track">Spor</string>
     <string name="core_local_tag_unsupported">Sikker taggredigering er ikke tilgjengelig for dette filformatet.</string>
     <string name="core_local_tag_write_failed">Disse taggene kunne ikke skrives.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Uskarpt omslag</string>
     <string name="core_lyrics_studio_bg_cinematic">Filmisk stemning</string>
     <string name="core_lyrics_studio_bg_gradient">Dynamisk fargeovergang</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Ensfarget mørk</string>
     <string name="core_lyrics_studio_color_auto">Omslag</string>
     <string name="core_lyrics_studio_color_custom">Egendefinert</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Fremhever den aktive linjen med dybde</string>
     <string name="core_lyrics_style_minimal">Minimal</string>
     <string name="core_lyrics_style_minimal_desc">Rent, sentrert og uten distraksjoner</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Klassisk utseende med maksimal kompatibilitet</string>
     <string name="core_lyrics_synced_status">Synkronisert</string>
     <string name="core_lyrics_translation_download_required">Oversettelsesspråket er ikke lastet ned · Trykk for å hente det</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Velg den samme mappen som denne nedlastingen ble lagret i.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Omslagsglød, bølgeformsøk og en stor avspillingsknapp.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Omslag, lys og kontroller på én flytende flate.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Formet omslag og kraftige tonede kontroller.</string>
     <string name="core_player_deck_immersive_hint">Lysende omslag, diskrete kontroller.</string>
-    <string name="core_player_deck_landscape_note">Video, radio og liggende modus bruker Levyra.</string>
+    <string name="core_player_deck_landscape_note">Video, radio og liggende modus bruker AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Live lydpuls.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Gjeldende</string>
     <string name="core_queue_space_delete">Slett køen</string>
     <string name="core_queue_space_delete_confirm">Slette denne køen? Sporene blir liggende i biblioteket.</string>
-    <string name="core_queue_space_delete_last">Levyra beholder alltid én kø. Tøm den i stedet.</string>
+    <string name="core_queue_space_delete_last">AURALIS beholder alltid én kø. Tøm den i stedet.</string>
     <string name="core_queue_space_duplicate">Dupliser køen</string>
     <string name="core_queue_space_empty">Fortsatt tom</string>
     <string name="core_queue_space_name_hint">Navn på kø</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">h</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">Min lyttekvittering på Levyra</string>
+    <string name="core_receipt_caption">Min lyttekvittering på AURALIS</string>
     <string name="core_receipt_empty">Lytt til noen sanger i perioden for å skrive ut kvitteringen din.</string>
     <string name="core_receipt_entry_subtitle">Gjør denne perioden om til et kort du kan dele</string>
     <string name="core_receipt_entry_title">Din lyttekvittering</string>
     <string name="core_receipt_minutes_listened">LYTTEDE MINUTTER</string>
     <string name="core_receipt_preview_description">Forhåndsvisning av lyttekvittering</string>
     <string name="core_receipt_save_failed">Kunne ikke lagre bildet. Prøv igjen.</string>
-    <string name="core_receipt_saved">Lagret i Bilder/Levyra</string>
+    <string name="core_receipt_saved">Lagret i Bilder/AURALIS</string>
     <string name="core_receipt_style_aurora">Nordlys</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Papir</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Nylig funnet</string>
     <string name="core_recent_searches">Nylige søk</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">Start på nytt nå</string>
     <string name="core_restart_required_body">Språket er lagret. Start appen på nytt nå for å laste inn alle skjermer rent.</string>
-    <string name="core_restart_required_title">Starte LEVYRA på nytt?</string>
+    <string name="core_restart_required_title">Starte AURALIS på nytt?</string>
     <string name="core_restore_backup">Gjenopprett sikkerhetskopi</string>
     <string name="core_restore_backup_subtitle">Kontrollerer skjema og sjekksum før lokale data erstattes</string>
     <string name="core_resume_download">Fortsett nedlasting</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Innstillinger</string>
     <string name="core_settings_search_empty">Fant ingen innstillinger</string>
     <string name="core_settings_search_placeholder">Søk i innstillinger</string>
-    <string name="core_settings_subtitle">Tilpass LEVYRA</string>
+    <string name="core_settings_subtitle">Tilpass AURALIS</string>
     <string name="core_share">Del</string>
     <string name="core_share_diagnostics">Del diagnostikk</string>
     <string name="core_share_lyrics">Del sangtekst</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimal</string>
     <string name="core_share_lyrics_text_original">Original</string>
     <string name="core_share_lyrics_text_translation">Oversettelse</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">Del sang</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">Del via</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">Velg utseendet til LEVYRA</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">Velg utseendet til AURALIS</string>
     <string name="core_themes">Temaer</string>
     <string name="core_timer">Tidtaker</string>
     <string name="core_top50_charts">Topp 50-lister</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Opprettet</string>
     <string name="core_vault_restore_preview_incompatible">Sikkerhetskopien er ikke kompatibel med denne versjonen</string>
     <string name="core_vault_restore_preview_size">Størrelse</string>
-    <string name="core_vault_restore_preview_title">Gjenopprett Levyra</string>
-    <string name="core_vault_restore_preview_version">Levyra-versjon</string>
+    <string name="core_vault_restore_preview_title">Gjenopprett AURALIS</string>
+    <string name="core_vault_restore_preview_version">AURALIS-versjon</string>
     <string name="core_vault_screen_title">Sikkerhetskopi og gjenoppretting</string>
     <string name="core_vault_subtitle">Beskytter spillelister, favoritter, historikk og innstillinger</string>
     <string name="core_version_label">Versjon</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">Lydeffektivitet</string>
     <string name="core_audio_efficiency_subtitle">Bruker maskinvarebasert lydbehandling når enheten og de gjeldende lydinnstillingene støtter det.</string>
     <string name="core_audio_efficiency_automatic">Automatisk</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

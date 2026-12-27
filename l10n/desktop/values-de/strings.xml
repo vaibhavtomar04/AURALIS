@@ -2,14 +2,14 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Ausgabegerät</string>
-    <string name="desktop_audio_output_body">Lege fest, wohin Levyra den Ton sendet</string>
+    <string name="desktop_audio_output_body">Lege fest, wohin AURALIS den Ton sendet</string>
     <string name="desktop_audio_output_empty">Noch kein Gerät erkannt.</string>
     <string name="desktop_audio_output_refresh">Geräte erkennen</string>
     <string name="desktop_audio_output_system_default">Systemstandard</string>
-    <string name="desktop_audio_output_unavailable">Das gewählte Gerät ist nicht verfügbar. Levyra spielt bis zu seiner Rückkehr über den Systemstandard.</string>
+    <string name="desktop_audio_output_unavailable">Das gewählte Gerät ist nicht verfügbar. AURALIS spielt bis zu seiner Rückkehr über den Systemstandard.</string>
     <string name="desktop_crossfade">Überblendung</string>
     <string name="desktop_crossfade_body">Blendet das Ende eines Titels in den Anfang des nächsten</string>
-    <string name="desktop_custom_title_bar">Levyra-Titelleiste</string>
+    <string name="desktop_custom_title_bar">AURALIS-Titelleiste</string>
     <string name="desktop_custom_title_bar_body">Levyras eigene Fensterleiste statt der des Systems verwenden</string>
     <string name="desktop_equalizer_preset">Voreinstellung</string>
     <string name="desktop_equalizer_preset_acoustic">Akustisch</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Stimme</string>
-    <string name="desktop_icon_studio_note">Ändert auch das Symbol von Fenster, Taskleiste und Infobereich, die App-Verknüpfungen und das Levyra-Logo in der App.</string>
+    <string name="desktop_icon_studio_note">Ändert auch das Symbol von Fenster, Taskleiste und Infobereich, die App-Verknüpfungen und das AURALIS-Logo in der App.</string>
     <string name="desktop_local_music">Lokale Dateien</string>
     <string name="desktop_local_music_add_folder">Ordner hinzufügen</string>
     <string name="desktop_local_music_deep_scan">Vollständig neu einlesen</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Wird eingelesen</string>
     <string name="desktop_local_music_subtitle">Die Musik auf diesem Computer</string>
     <string name="desktop_media_keys">Medientasten</string>
-    <string name="desktop_media_keys_body">Steuere die Wiedergabe mit den Medientasten, auch wenn Levyra im Hintergrund läuft</string>
+    <string name="desktop_media_keys_body">Steuere die Wiedergabe mit den Medientasten, auch wenn AURALIS im Hintergrund läuft</string>
     <string name="desktop_mini_player">Mini-Player</string>
     <string name="desktop_playback_speed">Wiedergabegeschwindigkeit</string>
     <string name="desktop_playlist_export">Playlist exportieren</string>

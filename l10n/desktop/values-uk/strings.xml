@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Пристрій виводу</string>
-    <string name="desktop_audio_output_body">Виберіть, куди Levyra надсилає звук</string>
+    <string name="desktop_audio_output_body">Виберіть, куди AURALIS надсилає звук</string>
     <string name="desktop_audio_output_empty">Пристроїв ще не виявлено.</string>
     <string name="desktop_audio_output_refresh">Виявити пристрої</string>
     <string name="desktop_audio_output_system_default">Системний за замовчуванням</string>
-    <string name="desktop_audio_output_unavailable">Вибраний пристрій недоступний. Levyra відтворює через системний за замовчуванням, доки він не повернеться.</string>
+    <string name="desktop_audio_output_unavailable">Вибраний пристрій недоступний. AURALIS відтворює через системний за замовчуванням, доки він не повернеться.</string>
     <string name="desktop_crossfade">Плавний перехід</string>
     <string name="desktop_crossfade_body">Накладає кінець треку на початок наступного</string>
-    <string name="desktop_custom_title_bar">Рядок заголовка Levyra</string>
-    <string name="desktop_custom_title_bar_body">Використовувати панель вікна Levyra замість системної</string>
+    <string name="desktop_custom_title_bar">Рядок заголовка AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Використовувати панель вікна AURALIS замість системної</string>
     <string name="desktop_equalizer_preset">Пресет</string>
     <string name="desktop_equalizer_preset_acoustic">Акустика</string>
     <string name="desktop_equalizer_preset_bass_boost">Підсилення басів</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Поп</string>
     <string name="desktop_equalizer_preset_rock">Рок</string>
     <string name="desktop_equalizer_preset_vocal">Вокал</string>
-    <string name="desktop_icon_studio_note">Також змінює значок вікна, панелі завдань і області сповіщень, ярлики застосунку та логотип Levyra в застосунку.</string>
+    <string name="desktop_icon_studio_note">Також змінює значок вікна, панелі завдань і області сповіщень, ярлики застосунку та логотип AURALIS в застосунку.</string>
     <string name="desktop_local_music">Локальні файли</string>
     <string name="desktop_local_music_add_folder">Додати папку</string>
     <string name="desktop_local_music_deep_scan">Повне сканування</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Сканування</string>
     <string name="desktop_local_music_subtitle">Музика, збережена на цьому комп’ютері</string>
     <string name="desktop_media_keys">Медіаклавіші</string>
-    <string name="desktop_media_keys_body">Керуйте відтворенням медіаклавішами, навіть коли Levyra у фоні</string>
+    <string name="desktop_media_keys_body">Керуйте відтворенням медіаклавішами, навіть коли AURALIS у фоні</string>
     <string name="desktop_mini_player">Міні-плеєр</string>
     <string name="desktop_playback_speed">Швидкість відтворення</string>
     <string name="desktop_playlist_export">Експортувати плейлист</string>

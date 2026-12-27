@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Pajisja e daljes</string>
-    <string name="desktop_audio_output_body">Zgjidh ku e dërgon audion Levyra</string>
+    <string name="desktop_audio_output_body">Zgjidh ku e dërgon audion AURALIS</string>
     <string name="desktop_audio_output_empty">Ende nuk u gjet asnjë pajisje.</string>
     <string name="desktop_audio_output_refresh">Gjej pajisjet</string>
     <string name="desktop_audio_output_system_default">Parazgjedhja e sistemit</string>
-    <string name="desktop_audio_output_unavailable">Pajisja e zgjedhur nuk është e disponueshme. Levyra përdor pajisjen e parazgjedhur derisa ajo të rikthehet.</string>
+    <string name="desktop_audio_output_unavailable">Pajisja e zgjedhur nuk është e disponueshme. AURALIS përdor pajisjen e parazgjedhur derisa ajo të rikthehet.</string>
     <string name="desktop_crossfade">Kalimi i ndërthurur</string>
     <string name="desktop_crossfade_body">Mbivendos fundin e këngës me fillimin e tjetrës</string>
-    <string name="desktop_custom_title_bar">Shiriti i titullit Levyra</string>
-    <string name="desktop_custom_title_bar_body">Përdor shiritin e dritares së Levyra në vend të atij të sistemit</string>
+    <string name="desktop_custom_title_bar">Shiriti i titullit AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Përdor shiritin e dritares së AURALIS në vend të atij të sistemit</string>
     <string name="desktop_equalizer_preset">Paracaktim</string>
     <string name="desktop_equalizer_preset_acoustic">Akustike</string>
     <string name="desktop_equalizer_preset_bass_boost">Përforcim i basit</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rok</string>
     <string name="desktop_equalizer_preset_vocal">Vokal</string>
-    <string name="desktop_icon_studio_note">Ndryshon edhe ikonën e dritares, të shiritit të detyrave dhe të zonës së njoftimeve, shkurtoret e aplikacionit dhe logon e Levyra-s brenda aplikacionit.</string>
+    <string name="desktop_icon_studio_note">Ndryshon edhe ikonën e dritares, të shiritit të detyrave dhe të zonës së njoftimeve, shkurtoret e aplikacionit dhe logon e AURALIS-s brenda aplikacionit.</string>
     <string name="desktop_local_music">Skedarët lokalë</string>
     <string name="desktop_local_music_add_folder">Shto dosje</string>
     <string name="desktop_local_music_deep_scan">Skanim i thellë</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Duke skanuar</string>
     <string name="desktop_local_music_subtitle">Muzika e ruajtur në këtë kompjuter</string>
     <string name="desktop_media_keys">Tastet e medias</string>
-    <string name="desktop_media_keys_body">Kontrollo riprodhimin me tastet e medias ndërsa Levyra punon në sfond</string>
+    <string name="desktop_media_keys_body">Kontrollo riprodhimin me tastet e medias ndërsa AURALIS punon në sfond</string>
     <string name="desktop_mini_player">Miniluajtësi</string>
     <string name="desktop_playback_speed">Shpejtësia e riprodhimit</string>
     <string name="desktop_playlist_export">Eksporto listën e dëgjimit</string>

@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Kimeneti eszköz</string>
-    <string name="desktop_audio_output_body">Válaszd ki a Levyra hangkimenetét</string>
+    <string name="desktop_audio_output_body">Válaszd ki a AURALIS hangkimenetét</string>
     <string name="desktop_audio_output_empty">Még nincs észlelt eszköz.</string>
     <string name="desktop_audio_output_refresh">Eszközök keresése</string>
     <string name="desktop_audio_output_system_default">Rendszer alapértelmezése</string>
-    <string name="desktop_audio_output_unavailable">A kiválasztott eszköz nem érhető el. A Levyra az alapértelmezett kimenetet használja, amíg visszatér.</string>
+    <string name="desktop_audio_output_unavailable">A kiválasztott eszköz nem érhető el. A AURALIS az alapértelmezett kimenetet használja, amíg visszatér.</string>
     <string name="desktop_crossfade">Átúsztatás</string>
     <string name="desktop_crossfade_body">Az aktuális szám vége és a következő eleje átfedi egymást</string>
-    <string name="desktop_custom_title_bar">Levyra címsor</string>
-    <string name="desktop_custom_title_bar_body">A Levyra saját ablaksávjának használata a rendszeré helyett</string>
+    <string name="desktop_custom_title_bar">AURALIS címsor</string>
+    <string name="desktop_custom_title_bar_body">A AURALIS saját ablaksávjának használata a rendszeré helyett</string>
     <string name="desktop_equalizer_preset">Előbeállítás</string>
     <string name="desktop_equalizer_preset_acoustic">Akusztikus</string>
     <string name="desktop_equalizer_preset_bass_boost">Basszuskiemelés</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Ének</string>
-    <string name="desktop_icon_studio_note">Az ablak, a tálca és az értesítési terület ikonját, az alkalmazás parancsikonjait és az alkalmazáson belüli Levyra-logót is megváltoztatja.</string>
+    <string name="desktop_icon_studio_note">Az ablak, a tálca és az értesítési terület ikonját, az alkalmazás parancsikonjait és az alkalmazáson belüli AURALIS-logót is megváltoztatja.</string>
     <string name="desktop_local_music">Helyi fájlok</string>
     <string name="desktop_local_music_add_folder">Mappa hozzáadása</string>
     <string name="desktop_local_music_deep_scan">Alapos újraolvasás</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Beolvasás</string>
     <string name="desktop_local_music_subtitle">A számítógépen tárolt zenék</string>
     <string name="desktop_media_keys">Médiabillentyűk</string>
-    <string name="desktop_media_keys_body">Lejátszás vezérlése médiabillentyűkkel, amikor a Levyra a háttérben fut</string>
+    <string name="desktop_media_keys_body">Lejátszás vezérlése médiabillentyűkkel, amikor a AURALIS a háttérben fut</string>
     <string name="desktop_mini_player">Minilejátszó</string>
     <string name="desktop_playback_speed">Lejátszási sebesség</string>
     <string name="desktop_playlist_export">Lejátszási lista exportálása</string>

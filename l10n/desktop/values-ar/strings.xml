@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">جهاز الإخراج</string>
-    <string name="desktop_audio_output_body">اختر المكان الذي يرسل إليه Levyra الصوت</string>
+    <string name="desktop_audio_output_body">اختر المكان الذي يرسل إليه AURALIS الصوت</string>
     <string name="desktop_audio_output_empty">لم يتم اكتشاف أي جهاز بعد.</string>
     <string name="desktop_audio_output_refresh">اكتشاف الأجهزة</string>
     <string name="desktop_audio_output_system_default">افتراضي النظام</string>
-    <string name="desktop_audio_output_unavailable">الجهاز المحدد غير متاح. يواصل Levyra التشغيل على افتراضي النظام حتى يعود.</string>
+    <string name="desktop_audio_output_unavailable">الجهاز المحدد غير متاح. يواصل AURALIS التشغيل على افتراضي النظام حتى يعود.</string>
     <string name="desktop_crossfade">تلاشٍ متقاطع</string>
     <string name="desktop_crossfade_body">يتداخل نهاية المقطوعة مع بداية التالية</string>
-    <string name="desktop_custom_title_bar">شريط عنوان Levyra</string>
-    <string name="desktop_custom_title_bar_body">استخدام شريط نافذة Levyra بدلًا من شريط النظام</string>
+    <string name="desktop_custom_title_bar">شريط عنوان AURALIS</string>
+    <string name="desktop_custom_title_bar_body">استخدام شريط نافذة AURALIS بدلًا من شريط النظام</string>
     <string name="desktop_equalizer_preset">إعداد مسبق</string>
     <string name="desktop_equalizer_preset_acoustic">صوتية</string>
     <string name="desktop_equalizer_preset_bass_boost">تعزيز الجهير</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">بوب</string>
     <string name="desktop_equalizer_preset_rock">روك</string>
     <string name="desktop_equalizer_preset_vocal">الغناء</string>
-    <string name="desktop_icon_studio_note">يغيّر أيضًا أيقونة النافذة وشريط المهام وعلبة النظام، واختصارات التطبيق، وشعار Levyra داخل التطبيق.</string>
+    <string name="desktop_icon_studio_note">يغيّر أيضًا أيقونة النافذة وشريط المهام وعلبة النظام، واختصارات التطبيق، وشعار AURALIS داخل التطبيق.</string>
     <string name="desktop_local_music">ملفات محلية</string>
     <string name="desktop_local_music_add_folder">إضافة مجلد</string>
     <string name="desktop_local_music_deep_scan">فحص عميق</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">جارٍ الفحص</string>
     <string name="desktop_local_music_subtitle">الموسيقى المحفوظة على هذا الحاسوب</string>
     <string name="desktop_media_keys">مفاتيح الوسائط</string>
-    <string name="desktop_media_keys_body">تحكّم في التشغيل بمفاتيح الوسائط حتى عندما يعمل Levyra في الخلفية</string>
+    <string name="desktop_media_keys_body">تحكّم في التشغيل بمفاتيح الوسائط حتى عندما يعمل AURALIS في الخلفية</string>
     <string name="desktop_mini_player">مشغّل مصغّر</string>
     <string name="desktop_playback_speed">سرعة التشغيل</string>
     <string name="desktop_playlist_export">تصدير قائمة التشغيل</string>

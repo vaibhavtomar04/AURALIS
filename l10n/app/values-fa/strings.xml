@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">ترجیح FLAC بدون افت کیفیت</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">جلوه‌ها، گذارها و بازخورد هنگام لمس کارت‌ها</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">برنامه</string>
-    <string name="core_app_up_to_date">LEVYRA به‌روز است</string>
-    <string name="core_app_update_available">LEVYRA {version} در دسترس است</string>
+    <string name="core_app_up_to_date">AURALIS به‌روز است</string>
+    <string name="core_app_update_available">AURALIS {version} در دسترس است</string>
     <string name="core_app_update_check_failed">بررسی به‌روزرسانی‌ها ممکن نشد</string>
     <string name="core_artist_label">هنرمند</string>
     <string name="core_artist_profile_unavailable">نمایهٔ هنرمند در دسترس نیست</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">تقویت بیس</string>
     <string name="core_battery_unrestricted">پخش پس‌زمینه بدون محدودیت</string>
     <string name="core_battery_unrestricted_active">فعال — سیستم پخش را متوقف نمی‌کند</string>
-    <string name="core_battery_unrestricted_subtitle">Levyra را از بهینه‌سازی باتری مستثنا کنید تا موسیقی با صفحهٔ خاموش هم پخش شود</string>
+    <string name="core_battery_unrestricted_subtitle">AURALIS را از بهینه‌سازی باتری مستثنا کنید تا موسیقی با صفحهٔ خاموش هم پخش شود</string>
     <string name="core_biography">زندگی‌نامه</string>
     <string name="core_brightness">روشنایی</string>
     <string name="core_cancel">لغو</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">نظرها غیرفعال است</string>
     <string name="core_comments_label">نظرها</string>
     <string name="core_comments_overline">سر زبان‌ها</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">ذخیرهٔ دانلودها در</string>
     <string name="core_download_destination_private">فضای خصوصی</string>
     <string name="core_download_destination_public">پوشهٔ موسیقی</string>
-    <string name="core_download_destination_subtitle">فضای خصوصی آن‌ها را داخل Levyra نگه می‌دارد. پوشهٔ موسیقی فایل‌های صوتی معمولی ذخیره می‌کند که برنامه‌های دیگر هم می‌توانند باز کنند.</string>
+    <string name="core_download_destination_subtitle">فضای خصوصی آن‌ها را داخل AURALIS نگه می‌دارد. پوشهٔ موسیقی فایل‌های صوتی معمولی ذخیره می‌کند که برنامه‌های دیگر هم می‌توانند باز کنند.</string>
     <string name="core_download_embed_artwork">جلد جاسازی‌شده</string>
     <string name="core_download_embed_artwork_subtitle">جاسازی جلد رسمی در آهنگ</string>
     <string name="core_download_embed_metadata">فراداده‌های جاسازی‌شده</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">ذخیره بر اساس هنرمند و آلبوم بدون تکرار فایل</string>
     <string name="core_download_in_progress">دانلود در حال انجام</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">دانلود فهرست پخش</string>
     <string name="core_download_preset_automatic">خودکار</string>
     <string name="core_download_preset_data_saver">صرفه‌جویی در داده</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">محدودیت سرعت</string>
     <string name="core_download_speed_limit_subtitle">محدود کردن مصرف شبکه هنگام دانلود</string>
     <string name="core_download_speed_unlimited">نامحدود</string>
-    <string name="core_download_track_hint">روی دانلود آهنگ بزنید تا آن را در Levyra به‌صورت آفلاین بشنوید.</string>
+    <string name="core_download_track_hint">روی دانلود آهنگ بزنید تا آن را در AURALIS به‌صورت آفلاین بشنوید.</string>
     <string name="core_download_verify_file">بررسی فایل</string>
     <string name="core_download_verify_file_subtitle">بررسی امضا، اندازه و خوانایی پیش از پایان</string>
     <string name="core_downloaded">دانلودشده</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">آخرین نسخه را نصب دارید</string>
     <string name="core_latest_version_ready">آمادهٔ دانلود</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">کتابخانه</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">اجازه دسترسی</string>
     <string name="core_local_hide_folder">پنهان کردن این پوشه</string>
     <string name="core_local_on_device">روی دستگاه</string>
-    <string name="core_local_on_device_subtitle">موسیقی ذخیره‌شده در این گوشی، فهرست‌شده توسط Levyra.</string>
-    <string name="core_local_permission_required">Levyra برای ساختن کتابخانه محلی به دسترسی فایل‌های صوتی نیاز دارد.</string>
-    <string name="core_local_rebuild_levyra">بازسازی دانلودهای Levyra</string>
+    <string name="core_local_on_device_subtitle">موسیقی ذخیره‌شده در این گوشی، فهرست‌شده توسط AURALIS.</string>
+    <string name="core_local_permission_required">AURALIS برای ساختن کتابخانه محلی به دسترسی فایل‌های صوتی نیاز دارد.</string>
+    <string name="core_local_rebuild_levyra">بازسازی دانلودهای AURALIS</string>
     <string name="core_local_scan_full">بررسی کامل</string>
     <string name="core_local_scan_quick">بررسی سریع</string>
     <string name="core_local_scan_summary">%1$d تازه · %2$d به‌روزشده · %3$d ناموجود</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">برچسب‌ها ذخیره شدند</string>
     <string name="core_local_tag_saving">در حال ذخیره…</string>
     <string name="core_local_tag_title">عنوان</string>
-    <string name="core_local_tag_too_large">این فایل برای ویرایش امن برچسب‌ها در Levyra بیش از حد بزرگ است.</string>
+    <string name="core_local_tag_too_large">این فایل برای ویرایش امن برچسب‌ها در AURALIS بیش از حد بزرگ است.</string>
     <string name="core_local_tag_track">ترک</string>
     <string name="core_local_tag_unsupported">ویرایش امن برچسب برای این قالب فایل در دسترس نیست.</string>
     <string name="core_local_tag_write_failed">نوشتن این برچسب‌ها ممکن نشد.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">جلد تار</string>
     <string name="core_lyrics_studio_bg_cinematic">فضای سینمایی</string>
     <string name="core_lyrics_studio_bg_gradient">گرادیان پویا</string>
-    <string name="core_lyrics_studio_bg_original">Levyra اصلی</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS اصلی</string>
     <string name="core_lyrics_studio_bg_solid">تیره یکدست</string>
     <string name="core_lyrics_studio_color_auto">تصویر جلد</string>
     <string name="core_lyrics_studio_color_custom">سفارشی</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">برجسته‌سازی خط فعال با عمق</string>
     <string name="core_lyrics_style_minimal">مینیمال</string>
     <string name="core_lyrics_style_minimal_desc">ساده، وسط‌چین و بدون حواس‌پرتی</string>
-    <string name="core_lyrics_style_original">Levyra اصلی</string>
+    <string name="core_lyrics_style_original">AURALIS اصلی</string>
     <string name="core_lyrics_style_original_desc">ظاهر کلاسیک با بیشترین سازگاری</string>
     <string name="core_lyrics_synced_status">همگام</string>
     <string name="core_lyrics_translation_download_required">زبان ترجمه دانلود نشده است · برای دریافت ضربه بزنید</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">همان پوشه‌ای را انتخاب کنید که این دانلود در آن ذخیره شده است.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">درخشش جلد، نوار پیشرفت موجی و دکمه پخش بزرگ.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">جلد، نور و کنترل‌ها روی یک سطح روان.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">جلد شکل‌دار و کنترل‌های رنگی پررنگ.</string>
     <string name="core_player_deck_immersive_hint">جلد درخشان، کنترل‌های آرام.</string>
-    <string name="core_player_deck_landscape_note">ویدیو، رادیو و حالت افقی از Levyra استفاده می‌کنند.</string>
+    <string name="core_player_deck_landscape_note">ویدیو، رادیو و حالت افقی از AURALIS استفاده می‌کنند.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">پالس زنده صدا.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">کنونی</string>
     <string name="core_queue_space_delete">حذف صف</string>
     <string name="core_queue_space_delete_confirm">این صف حذف شود؟ آهنگ‌ها در کتابخانه می‌مانند.</string>
-    <string name="core_queue_space_delete_last">Levyra همیشه یک صف نگه می‌دارد. به جایش آن را خالی کن.</string>
+    <string name="core_queue_space_delete_last">AURALIS همیشه یک صف نگه می‌دارد. به جایش آن را خالی کن.</string>
     <string name="core_queue_space_duplicate">تکثیر صف</string>
     <string name="core_queue_space_empty">هنوز خالی است</string>
     <string name="core_queue_space_name_hint">نام صف</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">h</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">رسید شنیدن من در Levyra</string>
+    <string name="core_receipt_caption">رسید شنیدن من در AURALIS</string>
     <string name="core_receipt_empty">برای چاپ رسیدت چند آهنگ در این بازه گوش بده.</string>
     <string name="core_receipt_entry_subtitle">این بازه را به کارتی برای اشتراک تبدیل کن</string>
     <string name="core_receipt_entry_title">رسید شنیدن تو</string>
     <string name="core_receipt_minutes_listened">دقیقه شنیدن</string>
     <string name="core_receipt_preview_description">پیش‌نمایش رسید شنیدن</string>
     <string name="core_receipt_save_failed">ذخیره تصویر ممکن نشد. دوباره تلاش کن.</string>
-    <string name="core_receipt_saved">در تصاویر/Levyra ذخیره شد</string>
+    <string name="core_receipt_saved">در تصاویر/AURALIS ذخیره شد</string>
     <string name="core_receipt_style_aurora">شفق</string>
     <string name="core_receipt_style_noir">نوآر</string>
     <string name="core_receipt_style_paper">کاغذ</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">یافته‌های اخیر</string>
     <string name="core_recent_searches">جستجوهای اخیر</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">راه‌اندازی مجدد</string>
     <string name="core_restart_required_body">زبان ذخیره شد. برای بارگذاری تمیز همهٔ صفحه‌ها، برنامه را همین حالا دوباره راه‌اندازی کنید.</string>
-    <string name="core_restart_required_title">LEVYRA دوباره راه‌اندازی شود؟</string>
+    <string name="core_restart_required_title">AURALIS دوباره راه‌اندازی شود؟</string>
     <string name="core_restore_backup">بازیابی نسخهٔ پشتیبان</string>
     <string name="core_restore_backup_subtitle">پیش از جایگزینی داده‌های محلی، طرح و جمع کنترلی را بررسی می‌کند</string>
     <string name="core_resume_download">ادامهٔ دانلود</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">تنظیمات</string>
     <string name="core_settings_search_empty">تنظیمی پیدا نشد</string>
     <string name="core_settings_search_placeholder">جستجوی تنظیمات</string>
-    <string name="core_settings_subtitle">شخصی‌سازی LEVYRA</string>
+    <string name="core_settings_subtitle">شخصی‌سازی AURALIS</string>
     <string name="core_share">اشتراک‌گذاری</string>
     <string name="core_share_diagnostics">اشتراک‌گذاری عیب‌یابی</string>
     <string name="core_share_lyrics">اشتراک‌گذاری متن آهنگ</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">مینیمال</string>
     <string name="core_share_lyrics_text_original">اصلی</string>
     <string name="core_share_lyrics_text_translation">ترجمه</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">اشتراک‌گذاری آهنگ</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">اشتراک‌گذاری با</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">ظاهر LEVYRA را انتخاب کنید</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">ظاهر AURALIS را انتخاب کنید</string>
     <string name="core_themes">موضوع‌ها</string>
     <string name="core_timer">زمان‌سنج</string>
     <string name="core_top50_charts">جدول‌های ۵۰ برتر</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">تناوب</string>
     <string name="core_vault_backup_location">محل پشتیبان‌ها</string>
     <string name="core_vault_backup_location_internal">استفاده از حافظه داخلی</string>
-    <string name="core_vault_backup_location_internal_subtitle">بازگشت به پوشه داخلی Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">بازگشت به پوشه داخلی AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">پوشه انتخاب‌شده با انتخابگر سیستم</string>
     <string name="core_vault_backup_location_subtitle">انتخاب کنید پشتیبان‌های خودکار کجا ذخیره شوند</string>
     <string name="core_vault_backup_monthly">ماهانه</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">تاریخ ساخت</string>
     <string name="core_vault_restore_preview_incompatible">این پشتیبان با این نسخه سازگار نیست</string>
     <string name="core_vault_restore_preview_size">حجم</string>
-    <string name="core_vault_restore_preview_title">بازیابی Levyra</string>
-    <string name="core_vault_restore_preview_version">نسخه Levyra</string>
+    <string name="core_vault_restore_preview_title">بازیابی AURALIS</string>
+    <string name="core_vault_restore_preview_version">نسخه AURALIS</string>
     <string name="core_vault_screen_title">پشتیبان‌گیری و بازیابی</string>
     <string name="core_vault_subtitle">از فهرست‌های پخش، علاقه‌مندی‌ها، تاریخچه و تنظیمات محافظت می‌کند</string>
     <string name="core_version_label">نسخه</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">خودکار</string>
     <string name="core_visual_performance_auto_subtitle">جلوه‌های سبک‌تر در حالت صرفه‌جویی باتری یا حافظه کم</string>
     <string name="core_visual_performance_full">کامل</string>
-    <string name="core_visual_performance_full_subtitle">همه جلوه‌ها، ظاهر استاندارد Levyra</string>
+    <string name="core_visual_performance_full_subtitle">همه جلوه‌ها، ظاهر استاندارد AURALIS</string>
     <string name="core_visual_performance_smooth">روان</string>
     <string name="core_visual_performance_smooth_subtitle">جلوه‌های سبک‌تر، همان امکانات</string>
     <string name="core_voice">صدا</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">بهره‌وری صدا</string>
     <string name="core_audio_efficiency_subtitle">وقتی دستگاه و تنظیمات فعلی صدا پشتیبانی کنند، از پردازش سخت‌افزاری صدا استفاده می‌کند.</string>
     <string name="core_audio_efficiency_automatic">خودکار</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

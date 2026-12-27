@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">FLAC · Χωρίς απώλειες</string>
-    <string name="core_alternative_audio_subtitle">Χρησιμοποιεί εξωτερική ροή ήχου υψηλότερης ποιότητας όταν το Levyra μπορεί να επιβεβαιώσει ότι είναι ακριβώς το ίδιο κομμάτι.</string>
+    <string name="core_alternative_audio_subtitle">Χρησιμοποιεί εξωτερική ροή ήχου υψηλότερης ποιότητας όταν το AURALIS μπορεί να επιβεβαιώσει ότι είναι ακριβώς το ίδιο κομμάτι.</string>
     <string name="core_alternative_audio_title">Εναλλακτικός ήχος υψηλής ποιότητας</string>
     <string name="core_ambient_amoled_black">Απόλυτο μαύρο</string>
     <string name="core_ambient_amoled_black_subtitle">Καθαρό μαύρο φόντο για οθόνες OLED</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Εφέ, μεταβάσεις και ανάδραση καρτών</string>
     <string name="core_api_key_label">Κλειδί API</string>
     <string name="core_app">APP</string>
-    <string name="core_app_up_to_date">Το LEVYRA είναι ενημερωμένο</string>
-    <string name="core_app_update_available">Το LEVYRA {version} είναι διαθέσιμο</string>
+    <string name="core_app_up_to_date">Το AURALIS είναι ενημερωμένο</string>
+    <string name="core_app_update_available">Το AURALIS {version} είναι διαθέσιμο</string>
     <string name="core_app_update_check_failed">Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις</string>
     <string name="core_artist_label">Καλλιτέχνης</string>
     <string name="core_artist_profile_unavailable">Το προφίλ του καλλιτέχνη δεν είναι διαθέσιμο</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Αναπαραγωγή</string>
     <string name="core_audio_section_quality">Ποιότητα streaming</string>
     <string name="core_audio_section_spatial">Χωρικός ήχος</string>
-    <string name="core_auto_eq_adjusted_notice">Οι ενισχύσεις παρεμβλήθηκαν και περιορίστηκαν στο εύρος Levyra</string>
+    <string name="core_auto_eq_adjusted_notice">Οι ενισχύσεις παρεμβλήθηκαν και περιορίστηκαν στο εύρος AURALIS</string>
     <string name="core_auto_eq_apply">Εφαρμογή</string>
     <string name="core_auto_eq_catalog">Κατάλογος ακουστικών</string>
     <string name="core_auto_eq_catalog_attribution">Μετρήσεις από το έργο AutoEq (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Ενίσχυση μπάσων</string>
     <string name="core_battery_unrestricted">Απεριόριστη αναπαραγωγή στο παρασκήνιο</string>
     <string name="core_battery_unrestricted_active">Ενεργό — το σύστημα δεν θα σταματήσει την αναπαραγωγή</string>
-    <string name="core_battery_unrestricted_subtitle">Εξαιρέστε το Levyra από τη βελτιστοποίηση μπαταρίας ώστε η μουσική να συνεχίζει με σβηστή οθόνη</string>
+    <string name="core_battery_unrestricted_subtitle">Εξαιρέστε το AURALIS από τη βελτιστοποίηση μπαταρίας ώστε η μουσική να συνεχίζει με σβηστή οθόνη</string>
     <string name="core_biography">Βιογραφία</string>
     <string name="core_brightness">Φωτεινότητα</string>
     <string name="core_cancel">Ακύρωση</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Ενημερώθηκε σήμερα</string>
     <string name="core_collection_workout">Ενέργεια για προπόνηση</string>
     <string name="core_collections_subtitle">Λίστες φτιαγμένες γύρω από τη μουσική που αγαπάς</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Τα σχόλια είναι απενεργοποιημένα</string>
     <string name="core_comments_label">Σχόλια</string>
     <string name="core_comments_overline">Συζητιέται</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Αποθήκευση λήψεων σε</string>
     <string name="core_download_destination_private">Ιδιωτικός χώρος</string>
     <string name="core_download_destination_public">Φάκελος Μουσική</string>
-    <string name="core_download_destination_subtitle">Ο ιδιωτικός χώρος τις κρατά μέσα στο Levyra. Ο φάκελος Μουσική αποθηκεύει κανονικά αρχεία ήχου που ανοίγουν κι άλλες εφαρμογές.</string>
+    <string name="core_download_destination_subtitle">Ο ιδιωτικός χώρος τις κρατά μέσα στο AURALIS. Ο φάκελος Μουσική αποθηκεύει κανονικά αρχεία ήχου που ανοίγουν κι άλλες εφαρμογές.</string>
     <string name="core_download_embed_artwork">Ενσωματωμένο εξώφυλλο</string>
     <string name="core_download_embed_artwork_subtitle">Ενσωματώνει το επίσημο εξώφυλλο στο κομμάτι</string>
     <string name="core_download_embed_metadata">Ενσωματωμένα μεταδεδομένα</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Αποθηκεύει ανά καλλιτέχνη και άλμπουμ χωρίς διπλότυπα αρχεία</string>
     <string name="core_download_in_progress">Λήψη σε εξέλιξη</string>
     <string name="core_download_location">Τοποθεσία λήψεων</string>
-    <string name="core_download_location_default">Music/Levyra (προεπιλογή)</string>
-    <string name="core_download_location_permission_failed">Το Levyra δεν μπόρεσε να διατηρήσει πρόσβαση εγγραφής σε αυτόν τον φάκελο</string>
+    <string name="core_download_location_default">Music/AURALIS (προεπιλογή)</string>
+    <string name="core_download_location_permission_failed">Το AURALIS δεν μπόρεσε να διατηρήσει πρόσβαση εγγραφής σε αυτόν τον φάκελο</string>
     <string name="core_download_location_reset">Χρήση προεπιλεγμένου φακέλου</string>
-    <string name="core_download_location_reset_subtitle">Αποθήκευση μελλοντικών λήψεων στο Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Αποθήκευση μελλοντικών λήψεων στο Music/AURALIS</string>
     <string name="core_download_location_subtitle">Επιλέξτε εσωτερικό χώρο ή φάκελο στην κάρτα SD</string>
-    <string name="core_download_location_unavailable">Ο επιλεγμένος φάκελος δεν είναι διαθέσιμος — θα χρησιμοποιηθεί το Music/Levyra</string>
+    <string name="core_download_location_unavailable">Ο επιλεγμένος φάκελος δεν είναι διαθέσιμος — θα χρησιμοποιηθεί το Music/AURALIS</string>
     <string name="core_download_playlist">Λήψη playlist</string>
     <string name="core_download_preset_automatic">Αυτόματα</string>
     <string name="core_download_preset_data_saver">Εξοικονόμηση δεδομένων</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Όριο ταχύτητας</string>
     <string name="core_download_speed_limit_subtitle">Περιορίζει τη χρήση δικτύου κατά τη λήψη</string>
     <string name="core_download_speed_unlimited">Απεριόριστο</string>
-    <string name="core_download_track_hint">Πάτησε Λήψη σε ένα τραγούδι για να το ακούς εκτός σύνδεσης στο Levyra.</string>
+    <string name="core_download_track_hint">Πάτησε Λήψη σε ένα τραγούδι για να το ακούς εκτός σύνδεσης στο AURALIS.</string>
     <string name="core_download_verify_file">Έλεγχος αρχείων</string>
     <string name="core_download_verify_file_subtitle">Επαληθεύει υπογραφή, μέγεθος και αναγνωσιμότητα πριν από την ολοκλήρωση</string>
     <string name="core_downloaded">Λήφθηκε</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Έχεις εγκαταστήσει την πιο πρόσφατη έκδοση</string>
     <string name="core_latest_version_ready">έτοιμη για λήψη</string>
     <string name="core_less_like_this">Λιγότερα σαν αυτό</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Επιλογή Levyra</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">Επιλογή AURALIS</string>
     <string name="core_library">Βιβλιοθήκη</string>
     <string name="core_library_sort_ascending">Από Α έως Ω</string>
     <string name="core_library_sort_by">Ταξινόμηση κατά</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Να επιτραπεί η πρόσβαση</string>
     <string name="core_local_hide_folder">Απόκρυψη αυτού του φακέλου</string>
     <string name="core_local_on_device">Στη συσκευή</string>
-    <string name="core_local_on_device_subtitle">Η μουσική που είναι αποθηκευμένη σε αυτό το τηλέφωνο, με ευρετήριο από το Levyra.</string>
-    <string name="core_local_permission_required">Το Levyra χρειάζεται πρόσβαση στα αρχεία ήχου για την τοπική βιβλιοθήκη.</string>
-    <string name="core_local_rebuild_levyra">Ανακατασκευή λήψεων Levyra</string>
+    <string name="core_local_on_device_subtitle">Η μουσική που είναι αποθηκευμένη σε αυτό το τηλέφωνο, με ευρετήριο από το AURALIS.</string>
+    <string name="core_local_permission_required">Το AURALIS χρειάζεται πρόσβαση στα αρχεία ήχου για την τοπική βιβλιοθήκη.</string>
+    <string name="core_local_rebuild_levyra">Ανακατασκευή λήψεων AURALIS</string>
     <string name="core_local_scan_full">Πλήρης σάρωση</string>
     <string name="core_local_scan_quick">Γρήγορη σάρωση</string>
     <string name="core_local_scan_summary">%1$d νέα · %2$d ενημερωμένα · %3$d μη διαθέσιμα</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Οι ετικέτες αποθηκεύτηκαν</string>
     <string name="core_local_tag_saving">Αποθήκευση…</string>
     <string name="core_local_tag_title">Τίτλος</string>
-    <string name="core_local_tag_too_large">Το αρχείο είναι πολύ μεγάλο για ασφαλή επεξεργασία ετικετών από το Levyra.</string>
+    <string name="core_local_tag_too_large">Το αρχείο είναι πολύ μεγάλο για ασφαλή επεξεργασία ετικετών από το AURALIS.</string>
     <string name="core_local_tag_track">Κομμάτι</string>
     <string name="core_local_tag_unsupported">Η ασφαλής επεξεργασία ετικετών δεν είναι διαθέσιμη για αυτή τη μορφή αρχείου.</string>
     <string name="core_local_tag_write_failed">Δεν ήταν δυνατή η εγγραφή αυτών των ετικετών.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Θολό εξώφυλλο</string>
     <string name="core_lyrics_studio_bg_cinematic">Κινηματογραφική ατμόσφαιρα</string>
     <string name="core_lyrics_studio_bg_gradient">Δυναμική διαβάθμιση</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Ενιαίο σκούρο</string>
     <string name="core_lyrics_studio_color_auto">Εξώφυλλο</string>
     <string name="core_lyrics_studio_color_custom">Προσαρμοσμένο</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Τονίζει τον ενεργό στίχο με βάθος</string>
     <string name="core_lyrics_style_minimal">Μινιμαλιστικό</string>
     <string name="core_lyrics_style_minimal_desc">Καθαρό, κεντραρισμένο και χωρίς περισπασμούς</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Κλασική εμφάνιση με μέγιστη συμβατότητα</string>
     <string name="core_lyrics_synced_status">Συγχρονισμένοι</string>
     <string name="core_lyrics_translation_download_required">Η γλώσσα μετάφρασης δεν έχει ληφθεί · Πατήστε για λήψη</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Επίλεξε τον ίδιο φάκελο όπου αποθηκεύτηκε αυτή η λήψη.</string>
     <string name="core_offline_home_downloads">Λήψεις</string>
     <string name="core_offline_home_favorites">Αγαπημένα</string>
-    <string name="core_offline_home_message">Το Levyra δείχνει τη μουσική που είναι αποθηκευμένη σε αυτή τη συσκευή.</string>
+    <string name="core_offline_home_message">Το AURALIS δείχνει τη μουσική που είναι αποθηκευμένη σε αυτή τη συσκευή.</string>
     <string name="core_offline_home_playlists">Λίστες εκτός σύνδεσης</string>
     <string name="core_offline_home_recent">Πρόσφατες ακροάσεις</string>
     <string name="core_offline_home_retry">Δοκίμασε ξανά</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Λάμψη εξωφύλλου, κυματομορφή αναζήτησης και μεγάλο κουμπί αναπαραγωγής.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Εξώφυλλο, φως και χειριστήρια σε μία ρευστή επιφάνεια.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Εξώφυλλο με σχήμα και έντονα τονικά χειριστήρια.</string>
     <string name="core_player_deck_immersive_hint">Φωτεινό εξώφυλλο, διακριτικά χειριστήρια.</string>
-    <string name="core_player_deck_landscape_note">Βίντεο, ράδιο και οριζόντια προβολή χρησιμοποιούν Levyra.</string>
+    <string name="core_player_deck_landscape_note">Βίντεο, ράδιο και οριζόντια προβολή χρησιμοποιούν AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Ζωντανός παλμός ήχου.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Τρέχουσα</string>
     <string name="core_queue_space_delete">Διαγραφή ουράς</string>
     <string name="core_queue_space_delete_confirm">Να διαγραφεί αυτή η ουρά; Τα κομμάτια παραμένουν στη βιβλιοθήκη.</string>
-    <string name="core_queue_space_delete_last">Το Levyra κρατά πάντα μία ουρά. Άδειασέ την.</string>
+    <string name="core_queue_space_delete_last">Το AURALIS κρατά πάντα μία ουρά. Άδειασέ την.</string>
     <string name="core_queue_space_duplicate">Αντιγραφή ουράς</string>
     <string name="core_queue_space_empty">Ακόμη κενή</string>
     <string name="core_queue_space_name_hint">Όνομα ουράς</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">ημ</string>
     <string name="core_recap_unit_hours">ώ.</string>
     <string name="core_recap_unit_minutes">λ</string>
-    <string name="core_receipt_caption">Η απόδειξη ακρόασής μου στο Levyra</string>
+    <string name="core_receipt_caption">Η απόδειξη ακρόασής μου στο AURALIS</string>
     <string name="core_receipt_empty">Άκου μερικά τραγούδια σε αυτή την περίοδο για να τυπώσεις την απόδειξή σου.</string>
     <string name="core_receipt_entry_subtitle">Κάνε αυτή την περίοδο μια κάρτα για κοινοποίηση</string>
     <string name="core_receipt_entry_title">Η απόδειξη ακρόασής σου</string>
     <string name="core_receipt_minutes_listened">ΛΕΠΤΑ ΑΚΡΟΑΣΗΣ</string>
     <string name="core_receipt_preview_description">Προεπισκόπηση απόδειξης ακρόασης</string>
     <string name="core_receipt_save_failed">Δεν ήταν δυνατή η αποθήκευση της εικόνας. Δοκίμασε ξανά.</string>
-    <string name="core_receipt_saved">Αποθηκεύτηκε στις Εικόνες/Levyra</string>
+    <string name="core_receipt_saved">Αποθηκεύτηκε στις Εικόνες/AURALIS</string>
     <string name="core_receipt_style_aurora">Σέλας</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Χαρτί</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Πρόσφατα</string>
     <string name="core_recent_searches">Πρόσφατες αναζητήσεις</string>
     <string name="core_recognition_cancel_action">Ακύρωση</string>
-    <string name="core_recognition_catalog_match">Διαθέσιμο στο Levyra</string>
-    <string name="core_recognition_catalog_missing">Δεν βρέθηκε στον κατάλογο Levyra</string>
+    <string name="core_recognition_catalog_match">Διαθέσιμο στο AURALIS</string>
+    <string name="core_recognition_catalog_missing">Δεν βρέθηκε στον κατάλογο AURALIS</string>
     <string name="core_recognition_clear_history">Καθαρισμός ιστορικού</string>
     <string name="core_recognition_failed">Η αναγνώριση απέτυχε</string>
     <string name="core_recognition_history_empty">Τα κομμάτια που αναγνωρίστηκαν εμφανίζονται εδώ</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Ρυθμός επανάληψης</string>
     <string name="core_restart_now">Επανεκκίνηση τώρα</string>
     <string name="core_restart_required_body">Η γλώσσα αποθηκεύτηκε. Επανεκκίνησε τώρα την εφαρμογή για να φορτωθούν σωστά όλες οι οθόνες.</string>
-    <string name="core_restart_required_title">Επανεκκίνηση του LEVYRA;</string>
+    <string name="core_restart_required_title">Επανεκκίνηση του AURALIS;</string>
     <string name="core_restore_backup">Επαναφορά αντιγράφου ασφαλείας</string>
     <string name="core_restore_backup_subtitle">Ελέγχει το σχήμα και το άθροισμα ελέγχου πριν αντικαταστήσει τα τοπικά δεδομένα</string>
     <string name="core_resume_download">Συνέχιση λήψης</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Ρυθμίσεις</string>
     <string name="core_settings_search_empty">Δεν βρέθηκαν ρυθμίσεις</string>
     <string name="core_settings_search_placeholder">Αναζήτηση ρυθμίσεων</string>
-    <string name="core_settings_subtitle">Προσαρμογή LEVYRA</string>
+    <string name="core_settings_subtitle">Προσαρμογή AURALIS</string>
     <string name="core_share">Κοινοποίηση</string>
     <string name="core_share_diagnostics">Κοινοποίηση διαγνωστικών</string>
     <string name="core_share_lyrics">Κοινοποίηση στίχων</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Μινιμαλιστικό</string>
     <string name="core_share_lyrics_text_original">Πρωτότυπο</string>
     <string name="core_share_lyrics_text_translation">Μετάφραση</string>
-    <string name="core_share_playlist">Κοινοποίηση λίστας Levyra</string>
+    <string name="core_share_playlist">Κοινοποίηση λίστας AURALIS</string>
     <string name="core_share_song">Κοινοποίηση τραγουδιού</string>
     <string name="core_share_verses">Κοινοποίηση</string>
     <string name="core_share_via">Κοινοποίηση μέσω</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Κίτρινο</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Προεπισκόπηση</string>
-    <string name="core_theme_studio_subtitle">Ένα προεπιλεγμένο σετ καθορίζει το χρώμα σε όλο το Levyra</string>
-    <string name="core_theme_subtitle">Διάλεξε την εμφάνιση του LEVYRA</string>
+    <string name="core_theme_studio_subtitle">Ένα προεπιλεγμένο σετ καθορίζει το χρώμα σε όλο το AURALIS</string>
+    <string name="core_theme_subtitle">Διάλεξε την εμφάνιση του AURALIS</string>
     <string name="core_themes">Θέματα</string>
     <string name="core_timer">Χρονοδιακόπτης</string>
     <string name="core_top50_charts">Κατάταξη Top 50</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Συχνότητα</string>
     <string name="core_vault_backup_location">Θέση αντιγράφων</string>
     <string name="core_vault_backup_location_internal">Χρήση εσωτερικού χώρου</string>
-    <string name="core_vault_backup_location_internal_subtitle">Επιστροφή στον εσωτερικό φάκελο του Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Επιστροφή στον εσωτερικό φάκελο του AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Φάκελος από τον επιλογέα του συστήματος</string>
     <string name="core_vault_backup_location_subtitle">Επιλέξτε πού αποθηκεύονται τα αυτόματα αντίγραφα</string>
     <string name="core_vault_backup_monthly">Μηνιαία</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Δημιουργήθηκε</string>
     <string name="core_vault_restore_preview_incompatible">Το αντίγραφο δεν είναι συμβατό με αυτή την έκδοση</string>
     <string name="core_vault_restore_preview_size">Μέγεθος</string>
-    <string name="core_vault_restore_preview_title">Επαναφορά Levyra</string>
-    <string name="core_vault_restore_preview_version">Έκδοση Levyra</string>
+    <string name="core_vault_restore_preview_title">Επαναφορά AURALIS</string>
+    <string name="core_vault_restore_preview_version">Έκδοση AURALIS</string>
     <string name="core_vault_screen_title">Αντίγραφα ασφαλείας και επαναφορά</string>
     <string name="core_vault_subtitle">Προστατεύει λίστες, αγαπημένα, ιστορικό και ρυθμίσεις</string>
     <string name="core_version_label">Έκδοση</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Αυτόματη</string>
     <string name="core_visual_performance_auto_subtitle">Ελαφρύτερα εφέ με εξοικονόμηση μπαταρίας ή λίγη μνήμη</string>
     <string name="core_visual_performance_full">Πλήρης</string>
-    <string name="core_visual_performance_full_subtitle">Όλα τα εφέ, η τυπική εμφάνιση του Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Όλα τα εφέ, η τυπική εμφάνιση του AURALIS</string>
     <string name="core_visual_performance_smooth">Ομαλή</string>
     <string name="core_visual_performance_smooth_subtitle">Ελαφρύτερα εφέ, ίδιες λειτουργίες</string>
     <string name="core_voice">Φωνή</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Πώς ακούτε πραγματικά</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">Γραμματοσειρά εφαρμογής</string>
-    <string name="core_app_font_subtitle">Επίλεξε τη γραμματοσειρά για όλο το Levyra</string>
+    <string name="core_app_font_subtitle">Επίλεξε τη γραμματοσειρά για όλο το AURALIS</string>
     <string name="core_audio_efficiency_title">Αποδοτικότητα ήχου</string>
     <string name="core_audio_efficiency_subtitle">Χρησιμοποιεί εκφόρτωση ήχου στο υλικό όταν η συσκευή και οι τρέχουσες ρυθμίσεις ήχου το υποστηρίζουν.</string>
     <string name="core_audio_efficiency_automatic">Αυτόματα</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

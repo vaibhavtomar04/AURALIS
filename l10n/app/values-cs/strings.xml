@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">FLAC · Bezztrátový</string>
-    <string name="core_alternative_audio_subtitle">Použije externí zvukový stream vyšší kvality, když Levyra ověří, že jde přesně o stejnou skladbu.</string>
+    <string name="core_alternative_audio_subtitle">Použije externí zvukový stream vyšší kvality, když AURALIS ověří, že jde přesně o stejnou skladbu.</string>
     <string name="core_alternative_audio_title">Alternativní zvuk ve vysoké kvalitě</string>
     <string name="core_ambient_amoled_black">Čistá černá</string>
     <string name="core_ambient_amoled_black_subtitle">Čistě černé pozadí pro OLED panely</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Efekty, přechody a odezva karet</string>
     <string name="core_api_key_label">Klíč API</string>
     <string name="core_app">APP</string>
-    <string name="core_app_up_to_date">LEVYRA je aktuální</string>
-    <string name="core_app_update_available">Je dostupná LEVYRA {version}</string>
+    <string name="core_app_up_to_date">AURALIS je aktuální</string>
+    <string name="core_app_update_available">Je dostupná AURALIS {version}</string>
     <string name="core_app_update_check_failed">Kontrola aktualizací se nezdařila</string>
     <string name="core_artist_label">Interpret</string>
     <string name="core_artist_profile_unavailable">Profil interpreta není dostupný</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Přehrávání</string>
     <string name="core_audio_section_quality">Kvalita streamování</string>
     <string name="core_audio_section_spatial">Prostorový zvuk</string>
-    <string name="core_auto_eq_adjusted_notice">Zisky interpolovány a omezeny na rozsah Levyra</string>
+    <string name="core_auto_eq_adjusted_notice">Zisky interpolovány a omezeny na rozsah AURALIS</string>
     <string name="core_auto_eq_apply">Použít</string>
     <string name="core_auto_eq_catalog">Katalog sluchátek</string>
     <string name="core_auto_eq_catalog_attribution">Měření z projektu AutoEq (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Zesílení basů</string>
     <string name="core_battery_unrestricted">Neomezené přehrávání na pozadí</string>
     <string name="core_battery_unrestricted_active">Aktivní — systém přehrávání nezastaví</string>
-    <string name="core_battery_unrestricted_subtitle">Vyjměte Levyra z optimalizace baterie, aby hudba hrála i s vypnutou obrazovkou</string>
+    <string name="core_battery_unrestricted_subtitle">Vyjměte AURALIS z optimalizace baterie, aby hudba hrála i s vypnutou obrazovkou</string>
     <string name="core_biography">Biografie</string>
     <string name="core_brightness">Jas</string>
     <string name="core_cancel">Zrušit</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Aktualizováno dnes</string>
     <string name="core_collection_workout">Energie na trénink</string>
     <string name="core_collections_subtitle">Playlisty sestavené podle hudby, kterou máš rád</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Komentáře jsou vypnuté</string>
     <string name="core_comments_label">Komentáře</string>
     <string name="core_comments_overline">Hodně se řeší</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Ukládat stažené do</string>
     <string name="core_download_destination_private">Soukromé úložiště</string>
     <string name="core_download_destination_public">Složka Hudba</string>
-    <string name="core_download_destination_subtitle">Soukromé úložiště je ponechá v Levyra. Složka Hudba ukládá běžné zvukové soubory, které mohou otevřít jiné aplikace.</string>
+    <string name="core_download_destination_subtitle">Soukromé úložiště je ponechá v AURALIS. Složka Hudba ukládá běžné zvukové soubory, které mohou otevřít jiné aplikace.</string>
     <string name="core_download_embed_artwork">Vložený obal</string>
     <string name="core_download_embed_artwork_subtitle">Vloží oficiální obal do skladby</string>
     <string name="core_download_embed_metadata">Vložená metadata</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Ukládá podle interpreta a alba bez duplikace souborů</string>
     <string name="core_download_in_progress">Probíhá stahování</string>
     <string name="core_download_location">Umístění stažených souborů</string>
-    <string name="core_download_location_default">Music/Levyra (výchozí)</string>
-    <string name="core_download_location_permission_failed">Levyra nemohla zachovat oprávnění k zápisu do této složky</string>
+    <string name="core_download_location_default">Music/AURALIS (výchozí)</string>
+    <string name="core_download_location_permission_failed">AURALIS nemohla zachovat oprávnění k zápisu do této složky</string>
     <string name="core_download_location_reset">Použít výchozí složku</string>
-    <string name="core_download_location_reset_subtitle">Budoucí stahování ukládat do Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Budoucí stahování ukládat do Music/AURALIS</string>
     <string name="core_download_location_subtitle">Vyberte interní úložiště nebo složku na SD kartě</string>
-    <string name="core_download_location_unavailable">Vybraná složka není dostupná — použije se Music/Levyra</string>
+    <string name="core_download_location_unavailable">Vybraná složka není dostupná — použije se Music/AURALIS</string>
     <string name="core_download_playlist">Stáhnout playlist</string>
     <string name="core_download_preset_automatic">Automaticky</string>
     <string name="core_download_preset_data_saver">Úspora dat</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Limit rychlosti</string>
     <string name="core_download_speed_limit_subtitle">Omezuje využití sítě při stahování</string>
     <string name="core_download_speed_unlimited">Neomezené</string>
-    <string name="core_download_track_hint">Klepni u skladby na Stáhnout a poslouchej ji offline v Levyra.</string>
+    <string name="core_download_track_hint">Klepni u skladby na Stáhnout a poslouchej ji offline v AURALIS.</string>
     <string name="core_download_verify_file">Ověření souborů</string>
     <string name="core_download_verify_file_subtitle">Ověří podpis, velikost a čitelnost před dokončením</string>
     <string name="core_downloaded">Staženo</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Máš nainstalovanou nejnovější verzi</string>
     <string name="core_latest_version_ready">připravena ke stažení</string>
     <string name="core_less_like_this">Méně podobného</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Výběr Levyra</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">Výběr AURALIS</string>
     <string name="core_library">Knihovna</string>
     <string name="core_library_sort_ascending">Od A do Z</string>
     <string name="core_library_sort_by">Seřadit podle</string>
@@ -507,7 +507,7 @@
     <string name="core_local_hide_folder">Skrýt tuto složku</string>
     <string name="core_local_on_device">V zařízení</string>
     <string name="core_local_on_device_subtitle">Hudba uložená v tomto telefonu, indexovaná Levyrou.</string>
-    <string name="core_local_permission_required">Levyra potřebuje přístup ke zvukovým souborům, aby vytvořila místní knihovnu.</string>
+    <string name="core_local_permission_required">AURALIS potřebuje přístup ke zvukovým souborům, aby vytvořila místní knihovnu.</string>
     <string name="core_local_rebuild_levyra">Znovu sestavit stažené soubory Levyry</string>
     <string name="core_local_scan_full">Úplná kontrola</string>
     <string name="core_local_scan_quick">Rychlá kontrola</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Tagy uloženy</string>
     <string name="core_local_tag_saving">Ukládání…</string>
     <string name="core_local_tag_title">Název</string>
-    <string name="core_local_tag_too_large">Tento soubor je příliš velký, aby Levyra mohla jeho tagy bezpečně upravit.</string>
+    <string name="core_local_tag_too_large">Tento soubor je příliš velký, aby AURALIS mohla jeho tagy bezpečně upravit.</string>
     <string name="core_local_tag_track">Skladba</string>
     <string name="core_local_tag_unsupported">Bezpečná úprava tagů není pro tento formát souboru dostupná.</string>
     <string name="core_local_tag_write_failed">Tyto tagy se nepodařilo zapsat.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Rozostřený obal</string>
     <string name="core_lyrics_studio_bg_cinematic">Filmová atmosféra</string>
     <string name="core_lyrics_studio_bg_gradient">Dynamický přechod</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Jednobarevné tmavé</string>
     <string name="core_lyrics_studio_color_auto">Obal</string>
     <string name="core_lyrics_studio_color_custom">Vlastní</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Zvýrazňuje aktivní řádek pomocí hloubky</string>
     <string name="core_lyrics_style_minimal">Minimalistický</string>
     <string name="core_lyrics_style_minimal_desc">Čistý, vystředěný a bez rušivých prvků</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Klasický vzhled s maximální kompatibilitou</string>
     <string name="core_lyrics_synced_status">Synchronizovaný</string>
     <string name="core_lyrics_translation_download_required">Jazyk překladu není stažen · Klepnutím jej získáte</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Vyberte stejnou složku, do které bylo toto stažení uloženo.</string>
     <string name="core_offline_home_downloads">Stažené</string>
     <string name="core_offline_home_favorites">Oblíbené</string>
-    <string name="core_offline_home_message">Levyra zobrazuje hudbu uloženou v tomto zařízení.</string>
+    <string name="core_offline_home_message">AURALIS zobrazuje hudbu uloženou v tomto zařízení.</string>
     <string name="core_offline_home_playlists">Offline playlisty</string>
     <string name="core_offline_home_recent">Nedávno přehrané</string>
     <string name="core_offline_home_retry">Zkusit znovu</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Záře obalu, posun po vlně a výrazné tlačítko přehrávání.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Obal, světlo a ovládání na jedné plynulé ploše.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Tvarovaný obal a výrazné tónové ovládání.</string>
     <string name="core_player_deck_immersive_hint">Zářící obal, nenápadné ovládání.</string>
-    <string name="core_player_deck_landscape_note">Video, rádio a zobrazení na šířku používají Levyra.</string>
+    <string name="core_player_deck_landscape_note">Video, rádio a zobrazení na šířku používají AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Živý zvukový puls.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Aktuální</string>
     <string name="core_queue_space_delete">Odstranit frontu</string>
     <string name="core_queue_space_delete_confirm">Odstranit tuto frontu? Skladby zůstanou v knihovně.</string>
-    <string name="core_queue_space_delete_last">Levyra si vždy nechá jednu frontu. Vyprázdni ji.</string>
+    <string name="core_queue_space_delete_last">AURALIS si vždy nechá jednu frontu. Vyprázdni ji.</string>
     <string name="core_queue_space_duplicate">Duplikovat frontu</string>
     <string name="core_queue_space_empty">Stále prázdná</string>
     <string name="core_queue_space_name_hint">Název fronty</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">hod.</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">Moje účtenka poslechu v Levyra</string>
+    <string name="core_receipt_caption">Moje účtenka poslechu v AURALIS</string>
     <string name="core_receipt_empty">Poslechni si v tomto období pár skladeb a vytiskni si účtenku.</string>
     <string name="core_receipt_entry_subtitle">Proměň toto období v kartu ke sdílení</string>
     <string name="core_receipt_entry_title">Tvoje účtenka poslechu</string>
     <string name="core_receipt_minutes_listened">MINUT POSLECHU</string>
     <string name="core_receipt_preview_description">Náhled účtenky poslechu</string>
     <string name="core_receipt_save_failed">Obrázek se nepodařilo uložit. Zkus to znovu.</string>
-    <string name="core_receipt_saved">Uloženo do Obrázky/Levyra</string>
+    <string name="core_receipt_saved">Uloženo do Obrázky/AURALIS</string>
     <string name="core_receipt_style_aurora">Polární záře</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Papír</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Nedávno nalezené</string>
     <string name="core_recent_searches">Nedávná vyhledávání</string>
     <string name="core_recognition_cancel_action">Zrušit</string>
-    <string name="core_recognition_catalog_match">Dostupné v Levyra</string>
-    <string name="core_recognition_catalog_missing">Nenalezeno v katalogu Levyra</string>
+    <string name="core_recognition_catalog_match">Dostupné v AURALIS</string>
+    <string name="core_recognition_catalog_missing">Nenalezeno v katalogu AURALIS</string>
     <string name="core_recognition_clear_history">Vymazat historii</string>
     <string name="core_recognition_failed">Rozpoznání selhalo</string>
     <string name="core_recognition_history_empty">Rozpoznané skladby se objeví zde</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Rytmus opakování</string>
     <string name="core_restart_now">Restartovat teď</string>
     <string name="core_restart_required_body">Jazyk byl uložen. Restartuj aplikaci, aby se všechny obrazovky správně načetly.</string>
-    <string name="core_restart_required_title">Restartovat LEVYRA?</string>
+    <string name="core_restart_required_title">Restartovat AURALIS?</string>
     <string name="core_restore_backup">Obnovit zálohu</string>
     <string name="core_restore_backup_subtitle">Před nahrazením místních dat ověří schéma a kontrolní součet</string>
     <string name="core_resume_download">Pokračovat ve stahování</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Nastavení</string>
     <string name="core_settings_search_empty">Nebyla nalezena žádná nastavení</string>
     <string name="core_settings_search_placeholder">Hledat v nastavení</string>
-    <string name="core_settings_subtitle">Přizpůsobit LEVYRA</string>
+    <string name="core_settings_subtitle">Přizpůsobit AURALIS</string>
     <string name="core_share">Sdílet</string>
     <string name="core_share_diagnostics">Sdílet diagnostiku</string>
     <string name="core_share_lyrics">Sdílet text</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimalistický</string>
     <string name="core_share_lyrics_text_original">Originál</string>
     <string name="core_share_lyrics_text_translation">Překlad</string>
-    <string name="core_share_playlist">Sdílet playlist Levyra</string>
+    <string name="core_share_playlist">Sdílet playlist AURALIS</string>
     <string name="core_share_song">Sdílet skladbu</string>
     <string name="core_share_verses">Sdílet</string>
     <string name="core_share_via">Sdílet pomocí</string>
@@ -1257,7 +1257,7 @@
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Náhled</string>
     <string name="core_theme_studio_subtitle">Jedna předvolba řídí barvu v celé Levyře</string>
-    <string name="core_theme_subtitle">Vyber vzhled aplikace LEVYRA</string>
+    <string name="core_theme_subtitle">Vyber vzhled aplikace AURALIS</string>
     <string name="core_themes">Témata</string>
     <string name="core_timer">Časovač</string>
     <string name="core_top50_charts">Žebříčky Top 50</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Frekvence</string>
     <string name="core_vault_backup_location">Umístění záloh</string>
     <string name="core_vault_backup_location_internal">Použít interní úložiště</string>
-    <string name="core_vault_backup_location_internal_subtitle">Zpět do interní složky Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Zpět do interní složky AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Složka vybraná systémovým výběrem</string>
     <string name="core_vault_backup_location_subtitle">Vyberte, kam se ukládají automatické zálohy</string>
     <string name="core_vault_backup_monthly">Měsíčně</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Vytvořeno</string>
     <string name="core_vault_restore_preview_incompatible">Záloha není kompatibilní s touto verzí</string>
     <string name="core_vault_restore_preview_size">Velikost</string>
-    <string name="core_vault_restore_preview_title">Obnovit Levyra</string>
-    <string name="core_vault_restore_preview_version">Verze Levyra</string>
+    <string name="core_vault_restore_preview_title">Obnovit AURALIS</string>
+    <string name="core_vault_restore_preview_version">Verze AURALIS</string>
     <string name="core_vault_screen_title">Zálohování a obnovení</string>
     <string name="core_vault_subtitle">Chrání playlisty, oblíbené, historii a nastavení</string>
     <string name="core_version_label">Verze</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Auto</string>
     <string name="core_visual_performance_auto_subtitle">Lehčí efekty při spořiči baterie nebo málo paměti</string>
     <string name="core_visual_performance_full">Plný</string>
-    <string name="core_visual_performance_full_subtitle">Všechny efekty, standardní vzhled Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Všechny efekty, standardní vzhled AURALIS</string>
     <string name="core_visual_performance_smooth">Plynulý</string>
     <string name="core_visual_performance_smooth_subtitle">Lehčí efekty, stejné funkce</string>
     <string name="core_voice">Hlas</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Jak doopravdy posloucháte</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">Písmo aplikace</string>
-    <string name="core_app_font_subtitle">Vyberte písmo používané v celé aplikaci Levyra</string>
+    <string name="core_app_font_subtitle">Vyberte písmo používané v celé aplikaci AURALIS</string>
     <string name="core_audio_efficiency_title">Úspornost zvuku</string>
     <string name="core_audio_efficiency_subtitle">Používá hardwarové zpracování zvuku, když to zařízení a aktuální nastavení zvuku podporují.</string>
     <string name="core_audio_efficiency_automatic">Automaticky</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">આઉટપુટ ઉપકરણ</string>
-    <string name="desktop_audio_output_body">Levyra ઑડિયો ક્યાં મોકલે છે તે પસંદ કરો</string>
+    <string name="desktop_audio_output_body">AURALIS ઑડિયો ક્યાં મોકલે છે તે પસંદ કરો</string>
     <string name="desktop_audio_output_empty">હજી સુધી કોઈ ઉપકરણ મળ્યું નથી.</string>
     <string name="desktop_audio_output_refresh">ઉપકરણો શોધો</string>
     <string name="desktop_audio_output_system_default">સિસ્ટમ ડિફોલ્ટ</string>
-    <string name="desktop_audio_output_unavailable">પસંદ કરેલ ઉપકરણ અનુપલબ્ધ છે. Levyra જ્યાં સુધી તે પાછું ન આવે ત્યાં સુધી સિસ્ટમ ડિફોલ્ટ પર રમવાનું ચાલુ રાખે છે.</string>
+    <string name="desktop_audio_output_unavailable">પસંદ કરેલ ઉપકરણ અનુપલબ્ધ છે. AURALIS જ્યાં સુધી તે પાછું ન આવે ત્યાં સુધી સિસ્ટમ ડિફોલ્ટ પર રમવાનું ચાલુ રાખે છે.</string>
     <string name="desktop_crossfade">ક્રોસફેડ</string>
     <string name="desktop_crossfade_body">આગલા એકની શરૂઆત સાથે ટ્રેકના અંતને ઓવરલેપ કરો</string>
-    <string name="desktop_custom_title_bar">Levyra શીર્ષક પટ્ટી</string>
-    <string name="desktop_custom_title_bar_body">સિસ્ટમને બદલે Levyra ની વિન્ડો પટ્ટીનો ઉપયોગ કરો</string>
+    <string name="desktop_custom_title_bar">AURALIS શીર્ષક પટ્ટી</string>
+    <string name="desktop_custom_title_bar_body">સિસ્ટમને બદલે AURALIS ની વિન્ડો પટ્ટીનો ઉપયોગ કરો</string>
     <string name="desktop_equalizer_preset">પ્રીસેટ</string>
     <string name="desktop_equalizer_preset_acoustic">એકોસ્ટિક</string>
     <string name="desktop_equalizer_preset_bass_boost">બાસ બુસ્ટ</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">પૉપ</string>
     <string name="desktop_equalizer_preset_rock">રોક</string>
     <string name="desktop_equalizer_preset_vocal">વોકલ</string>
-    <string name="desktop_icon_studio_note">વિન્ડો, ટાસ્કબાર અને સિસ્ટમ ટ્રેનો આઇકન, ઍપના શૉર્ટકટ અને ઍપમાંનો Levyra લોગો પણ બદલે છે.</string>
+    <string name="desktop_icon_studio_note">વિન્ડો, ટાસ્કબાર અને સિસ્ટમ ટ્રેનો આઇકન, ઍપના શૉર્ટકટ અને ઍપમાંનો AURALIS લોગો પણ બદલે છે.</string>
     <string name="desktop_local_music">સ્થાનિક ફાઇલો</string>
     <string name="desktop_local_music_add_folder">ફોલ્ડર ઉમેરો</string>
     <string name="desktop_local_music_deep_scan">ડીપ રીસ્કેન</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">સ્કેનિંગ</string>
     <string name="desktop_local_music_subtitle">આ કમ્પ્યુટર પર સંગ્રહિત સંગીત</string>
     <string name="desktop_media_keys">મીડિયા કીઓ</string>
-    <string name="desktop_media_keys_body">મીડિયા કી વડે પ્લેબેકને નિયંત્રિત કરો જ્યારે Levyra પૃષ્ઠભૂમિમાં ચાલે છે</string>
+    <string name="desktop_media_keys_body">મીડિયા કી વડે પ્લેબેકને નિયંત્રિત કરો જ્યારે AURALIS પૃષ્ઠભૂમિમાં ચાલે છે</string>
     <string name="desktop_mini_player">મીની પ્લેયર</string>
     <string name="desktop_playback_speed">પ્લેબેકની ઝડપ</string>
     <string name="desktop_playlist_export">પ્લેલિસ્ટ નિકાસ કરો</string>

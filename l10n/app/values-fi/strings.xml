@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">FLAC · Häviötön</string>
-    <string name="core_alternative_audio_subtitle">Käytä korkealaatuisempaa ulkoista äänilähdettä, kun Levyra voi varmistaa sen olevan täsmälleen sama kappale.</string>
+    <string name="core_alternative_audio_subtitle">Käytä korkealaatuisempaa ulkoista äänilähdettä, kun AURALIS voi varmistaa sen olevan täsmälleen sama kappale.</string>
     <string name="core_alternative_audio_title">Korkealaatuinen vaihtoehtoinen ääni</string>
     <string name="core_ambient_amoled_black">Aito musta</string>
     <string name="core_ambient_amoled_black_subtitle">Täysin musta tausta OLED-näytöille</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Efektit, siirtymät ja korttien painalluspalaute</string>
     <string name="core_api_key_label">API-avain</string>
     <string name="core_app">SOVELLUS</string>
-    <string name="core_app_up_to_date">LEVYRA on ajan tasalla</string>
-    <string name="core_app_update_available">LEVYRA {version} on saatavilla</string>
+    <string name="core_app_up_to_date">AURALIS on ajan tasalla</string>
+    <string name="core_app_update_available">AURALIS {version} on saatavilla</string>
     <string name="core_app_update_check_failed">Päivitysten tarkistus epäonnistui</string>
     <string name="core_artist_label">Artisti</string>
     <string name="core_artist_profile_unavailable">Artistiprofiili ei ole saatavilla</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Bassotehostus</string>
     <string name="core_battery_unrestricted">Rajoittamaton taustatoisto</string>
     <string name="core_battery_unrestricted_active">Aktiivinen — järjestelmä ei keskeytä toistoa</string>
-    <string name="core_battery_unrestricted_subtitle">Jätä Levyra akkuoptimoinnin ulkopuolelle, jotta musiikki jatkuu näytön ollessa sammutettuna</string>
+    <string name="core_battery_unrestricted_subtitle">Jätä AURALIS akkuoptimoinnin ulkopuolelle, jotta musiikki jatkuu näytön ollessa sammutettuna</string>
     <string name="core_biography">Elämäkerta</string>
     <string name="core_brightness">Kirkkaus</string>
     <string name="core_cancel">Peruuta</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Päivitetty tänään</string>
     <string name="core_collection_workout">Treeni</string>
     <string name="core_collections_subtitle">Kuratoituja soittolistoja rakastamasi musiikin ympärille</string>
-    <string name="core_collections_title">Levyra-kokoelmat</string>
+    <string name="core_collections_title">AURALIS-kokoelmat</string>
     <string name="core_comments_disabled">Kommentit pois käytöstä</string>
     <string name="core_comments_label">Kommentit</string>
     <string name="core_comments_overline">Puheenaihe</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Järjestää artistin ja albumin mukaan ilman tiedostojen kaksoiskappaleita</string>
     <string name="core_download_in_progress">Lataus käynnissä</string>
     <string name="core_download_location">Lataussijainti</string>
-    <string name="core_download_location_default">Music/Levyra (oletus)</string>
-    <string name="core_download_location_permission_failed">Levyra ei voinut säilyttää kirjoitusoikeutta tähän kansioon</string>
+    <string name="core_download_location_default">Music/AURALIS (oletus)</string>
+    <string name="core_download_location_permission_failed">AURALIS ei voinut säilyttää kirjoitusoikeutta tähän kansioon</string>
     <string name="core_download_location_reset">Käytä oletuskansiota</string>
-    <string name="core_download_location_reset_subtitle">Tallenna tulevat lataukset kansioon Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Tallenna tulevat lataukset kansioon Music/AURALIS</string>
     <string name="core_download_location_subtitle">Valitse sisäinen tallennustila tai SD-kortin kansio</string>
-    <string name="core_download_location_unavailable">Valittu kansio ei ole saatavilla — käytetään kansiota Music/Levyra</string>
+    <string name="core_download_location_unavailable">Valittu kansio ei ole saatavilla — käytetään kansiota Music/AURALIS</string>
     <string name="core_download_playlist">Lataa soittolista</string>
     <string name="core_download_preset_automatic">Automaattinen</string>
     <string name="core_download_preset_data_saver">Datan säästö</string>
@@ -470,7 +470,7 @@
     <string name="core_latest_installed">Sinulla on jo uusin versio asennettuna</string>
     <string name="core_latest_version_ready">Valmis ladattavaksi</string>
     <string name="core_less_like_this">Vähemmän tällaista</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
     <string name="core_levyra_selection">Levyran valinta</string>
     <string name="core_library">Kirjasto</string>
     <string name="core_library_sort_ascending">A–Ö</string>
@@ -507,8 +507,8 @@
     <string name="core_local_hide_folder">Piilota tämä kansio</string>
     <string name="core_local_on_device">Laitteella</string>
     <string name="core_local_on_device_subtitle">Tähän puhelimeen tallennettu musiikki, Levyran indeksoima.</string>
-    <string name="core_local_permission_required">Levyra tarvitsee käyttöoikeuden äänitiedostoihin paikallista kirjastoa varten.</string>
-    <string name="core_local_rebuild_levyra">Rakenna Levyra-lataukset uudelleen</string>
+    <string name="core_local_permission_required">AURALIS tarvitsee käyttöoikeuden äänitiedostoihin paikallista kirjastoa varten.</string>
+    <string name="core_local_rebuild_levyra">Rakenna AURALIS-lataukset uudelleen</string>
     <string name="core_local_scan_full">Täysi haku</string>
     <string name="core_local_scan_quick">Nopea haku</string>
     <string name="core_local_scan_summary">%1$d uutta · %2$d päivitettyä · %3$d ei saatavilla</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Tunnisteet tallennettu</string>
     <string name="core_local_tag_saving">Tallennetaan…</string>
     <string name="core_local_tag_title">Nimike</string>
-    <string name="core_local_tag_too_large">Tiedosto on liian suuri, jotta Levyra voisi muokata sen tunnisteita turvallisesti.</string>
+    <string name="core_local_tag_too_large">Tiedosto on liian suuri, jotta AURALIS voisi muokata sen tunnisteita turvallisesti.</string>
     <string name="core_local_tag_track">Raita</string>
     <string name="core_local_tag_unsupported">Turvallinen tunnisteiden muokkaus ei ole käytettävissä tälle tiedostomuodolle.</string>
     <string name="core_local_tag_write_failed">Näitä tunnisteita ei voitu kirjoittaa.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Sumennettu kansikuva</string>
     <string name="core_lyrics_studio_bg_cinematic">Elokuvallinen tunnelma</string>
     <string name="core_lyrics_studio_bg_gradient">Dynaaminen liukuväri</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Tasainen tumma</string>
     <string name="core_lyrics_studio_color_auto">Kansikuva</string>
     <string name="core_lyrics_studio_color_custom">Mukautettu</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Korostaa aktiivista riviä syvyydellä</string>
     <string name="core_lyrics_style_minimal">Minimalistinen</string>
     <string name="core_lyrics_style_minimal_desc">Selkeä, keskitetty ja häiriötön</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Klassinen ulkoasu ja paras yhteensopivuus</string>
     <string name="core_lyrics_synced_status">Synkronoitu</string>
     <string name="core_lyrics_translation_download_required">Käännöskieltä ei ole ladattu · Lataa napauttamalla</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Valitse sama kansio, johon tämä lataus tallennettiin.</string>
     <string name="core_offline_home_downloads">Lataukset</string>
     <string name="core_offline_home_favorites">Suosikit</string>
-    <string name="core_offline_home_message">Levyra näyttää tähän laitteeseen tallennetun musiikin.</string>
+    <string name="core_offline_home_message">AURALIS näyttää tähän laitteeseen tallennetun musiikin.</string>
     <string name="core_offline_home_playlists">Offline-soittolistat</string>
     <string name="core_offline_home_recent">Äskettäin toistetut</string>
     <string name="core_offline_home_retry">Yritä uudelleen</string>
@@ -877,7 +877,7 @@
     <string name="core_player_deck_ember_hint">Kansikuvan hehku, aaltomuotoinen kelaus ja iso toistopainike.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Kansi, valo ja säätimet yhdellä virtaavalla pinnalla.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Muotoiltu kansikuva ja vahvat sävytetyt säätimet.</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Nykyinen</string>
     <string name="core_queue_space_delete">Poista jono</string>
     <string name="core_queue_space_delete_confirm">Poistetaanko tämä jono? Kappaleet jäävät kirjastoon.</string>
-    <string name="core_queue_space_delete_last">Levyra säilyttää aina yhden jonon. Tyhjennä se sen sijaan.</string>
+    <string name="core_queue_space_delete_last">AURALIS säilyttää aina yhden jonon. Tyhjennä se sen sijaan.</string>
     <string name="core_queue_space_duplicate">Kopioi jono</string>
     <string name="core_queue_space_empty">Vielä tyhjä</string>
     <string name="core_queue_space_name_hint">Jonon nimi</string>
@@ -1025,7 +1025,7 @@
     <string name="core_receipt_minutes_listened">KUUNNELTUA MINUUTTIA</string>
     <string name="core_receipt_preview_description">Kuuntelukuitin esikatselu</string>
     <string name="core_receipt_save_failed">Kuvaa ei voitu tallentaa. Yritä uudelleen.</string>
-    <string name="core_receipt_saved">Tallennettu kansioon Kuvat/Levyra</string>
+    <string name="core_receipt_saved">Tallennettu kansioon Kuvat/AURALIS</string>
     <string name="core_receipt_style_aurora">Revontuli</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Paperi</string>
@@ -1034,7 +1034,7 @@
     <string name="core_recent">Viimeaikaiset löydöt</string>
     <string name="core_recent_searches">Viimeisimmät haut</string>
     <string name="core_recognition_cancel_action">Peruuta</string>
-    <string name="core_recognition_catalog_match">Saatavilla Levyra-sovelluksessa</string>
+    <string name="core_recognition_catalog_match">Saatavilla AURALIS-sovelluksessa</string>
     <string name="core_recognition_catalog_missing">Ei löydy Levyran luettelosta</string>
     <string name="core_recognition_clear_history">Tyhjennä historia</string>
     <string name="core_recognition_failed">Tunnistus epäonnistui</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Uudelleentoiston rytmi</string>
     <string name="core_restart_now">Käynnistä nyt</string>
     <string name="core_restart_required_body">Kieli on tallennettu. Käynnistä sovellus uudelleen, jotta kaikki näkymät latautuvat uudella kielellä.</string>
-    <string name="core_restart_required_title">Käynnistetäänkö LEVYRA uudelleen?</string>
+    <string name="core_restart_required_title">Käynnistetäänkö AURALIS uudelleen?</string>
     <string name="core_restore_backup">Palauta varmuuskopio</string>
     <string name="core_restore_backup_subtitle">Tarkista suostumus ja tarkistussumma ennen paikallisten tietojen korvaamista</string>
     <string name="core_resume_download">Jatka latausta</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimalistinen</string>
     <string name="core_share_lyrics_text_original">Alkuperäinen</string>
     <string name="core_share_lyrics_text_translation">Käännös</string>
-    <string name="core_share_playlist">Jaa Levyra-soittolista</string>
+    <string name="core_share_playlist">Jaa AURALIS-soittolista</string>
     <string name="core_share_song">Jaa kappale</string>
     <string name="core_share_verses">Jaa</string>
     <string name="core_share_via">Jaa sovelluksella</string>
@@ -1256,7 +1256,7 @@
     <string name="core_theme_accent_yellow">Keltainen</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Esikatselu</string>
-    <string name="core_theme_studio_subtitle">Yksi esiasetus ohjaa värejä koko Levyra-sovelluksessa</string>
+    <string name="core_theme_studio_subtitle">Yksi esiasetus ohjaa värejä koko AURALIS-sovelluksessa</string>
     <string name="core_theme_subtitle">Valitse LEVYRAn ulkoasu</string>
     <string name="core_themes">Teemat</string>
     <string name="core_timer">Ajastin</string>
@@ -1321,7 +1321,7 @@
     <string name="core_vault_restore_preview_created">Luotu</string>
     <string name="core_vault_restore_preview_incompatible">Varmuuskopio ei ole yhteensopiva tämän version kanssa</string>
     <string name="core_vault_restore_preview_size">Koko</string>
-    <string name="core_vault_restore_preview_title">Palauta Levyra</string>
+    <string name="core_vault_restore_preview_title">Palauta AURALIS</string>
     <string name="core_vault_restore_preview_version">Levyran versio</string>
     <string name="core_vault_screen_title">Varmuuskopiointi ja palautus</string>
     <string name="core_vault_subtitle">Suojaa soittolistat, suosikit, historian ja asetukset</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Miten todella kuuntelet</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">Äänen energiatehokkuus</string>
     <string name="core_audio_efficiency_subtitle">Käyttää laitteiston äänenkäsittelyä, kun laite ja nykyiset ääniasetukset tukevat sitä.</string>
     <string name="core_audio_efficiency_automatic">Automaattinen</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

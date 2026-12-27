@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Çıkış aygıtı</string>
-    <string name="desktop_audio_output_body">Levyra\'nın sesi nereye göndereceğini seçin</string>
+    <string name="desktop_audio_output_body">AURALIS\'nın sesi nereye göndereceğini seçin</string>
     <string name="desktop_audio_output_empty">Henüz aygıt algılanmadı.</string>
     <string name="desktop_audio_output_refresh">Aygıtları algıla</string>
     <string name="desktop_audio_output_system_default">Sistem varsayılanı</string>
-    <string name="desktop_audio_output_unavailable">Seçilen aygıt kullanılamıyor. Levyra geri gelene kadar sistem varsayılanında çalmayı sürdürür.</string>
+    <string name="desktop_audio_output_unavailable">Seçilen aygıt kullanılamıyor. AURALIS geri gelene kadar sistem varsayılanında çalmayı sürdürür.</string>
     <string name="desktop_crossfade">Çapraz geçiş</string>
     <string name="desktop_crossfade_body">Bir parçanın sonunu sonrakinin başıyla üst üste bindirir</string>
-    <string name="desktop_custom_title_bar">Levyra başlık çubuğu</string>
-    <string name="desktop_custom_title_bar_body">Sistem yerine Levyra\'nın pencere çubuğunu kullan</string>
+    <string name="desktop_custom_title_bar">AURALIS başlık çubuğu</string>
+    <string name="desktop_custom_title_bar_body">Sistem yerine AURALIS\'nın pencere çubuğunu kullan</string>
     <string name="desktop_equalizer_preset">Ön ayar</string>
     <string name="desktop_equalizer_preset_acoustic">Akustik</string>
     <string name="desktop_equalizer_preset_bass_boost">Bas artırma</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Vokal</string>
-    <string name="desktop_icon_studio_note">Pencere, görev çubuğu ve bildirim alanı simgesini, uygulama kısayollarını ve uygulama içindeki Levyra logosunu da değiştirir.</string>
+    <string name="desktop_icon_studio_note">Pencere, görev çubuğu ve bildirim alanı simgesini, uygulama kısayollarını ve uygulama içindeki AURALIS logosunu da değiştirir.</string>
     <string name="desktop_local_music">Yerel dosyalar</string>
     <string name="desktop_local_music_add_folder">Klasör ekle</string>
     <string name="desktop_local_music_deep_scan">Derin tarama</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Taranıyor</string>
     <string name="desktop_local_music_subtitle">Bu bilgisayarda saklanan müzik</string>
     <string name="desktop_media_keys">Medya tuşları</string>
-    <string name="desktop_media_keys_body">Levyra arka plandayken bile oynatmayı medya tuşlarıyla kontrol edin</string>
+    <string name="desktop_media_keys_body">AURALIS arka plandayken bile oynatmayı medya tuşlarıyla kontrol edin</string>
     <string name="desktop_mini_player">Mini oynatıcı</string>
     <string name="desktop_playback_speed">Oynatma hızı</string>
     <string name="desktop_playlist_export">Çalma listesi dışa aktar</string>

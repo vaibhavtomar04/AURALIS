@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">Utamakan FLAC tanpa kehilangan kualiti</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Kesan, peralihan dan maklum balas apabila kad ditekan</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">APLIKASI</string>
-    <string name="core_app_up_to_date">LEVYRA sudah dikemas kini</string>
-    <string name="core_app_update_available">LEVYRA {version} tersedia</string>
+    <string name="core_app_up_to_date">AURALIS sudah dikemas kini</string>
+    <string name="core_app_update_available">AURALIS {version} tersedia</string>
     <string name="core_app_update_check_failed">Tidak dapat menyemak kemas kini</string>
     <string name="core_artist_label">Artis</string>
     <string name="core_artist_profile_unavailable">Profil artis tidak tersedia</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Rangsangan bes</string>
     <string name="core_battery_unrestricted">Main balik latar tanpa had</string>
     <string name="core_battery_unrestricted_active">Aktif — sistem tidak akan menghentikan main balik</string>
-    <string name="core_battery_unrestricted_subtitle">Kecualikan Levyra daripada pengoptimuman bateri supaya muzik terus dimainkan ketika skrin dimatikan</string>
+    <string name="core_battery_unrestricted_subtitle">Kecualikan AURALIS daripada pengoptimuman bateri supaya muzik terus dimainkan ketika skrin dimatikan</string>
     <string name="core_biography">Biografi</string>
     <string name="core_brightness">Kecerahan</string>
     <string name="core_cancel">Batal</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Komen dimatikan</string>
     <string name="core_comments_label">Komen</string>
     <string name="core_comments_overline">Hangat dibincang</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Simpan muat turun ke</string>
     <string name="core_download_destination_private">Storan peribadi</string>
     <string name="core_download_destination_public">Folder Muzik</string>
-    <string name="core_download_destination_subtitle">Storan peribadi menyimpannya di dalam Levyra. Folder Muzik menyimpan fail audio biasa yang boleh dibuka oleh apl lain.</string>
+    <string name="core_download_destination_subtitle">Storan peribadi menyimpannya di dalam AURALIS. Folder Muzik menyimpan fail audio biasa yang boleh dibuka oleh apl lain.</string>
     <string name="core_download_embed_artwork">Kulit terbenam</string>
     <string name="core_download_embed_artwork_subtitle">Benamkan kulit rasmi ke dalam lagu</string>
     <string name="core_download_embed_metadata">Metadata terbenam</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Simpan mengikut artis dan album tanpa menduplikasi fail</string>
     <string name="core_download_in_progress">Muat turun sedang berjalan</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">Muat turun senarai main</string>
     <string name="core_download_preset_automatic">Automatik</string>
     <string name="core_download_preset_data_saver">Penjimat data</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Had kelajuan</string>
     <string name="core_download_speed_limit_subtitle">Hadkan penggunaan rangkaian semasa memuat turun</string>
     <string name="core_download_speed_unlimited">Tanpa had</string>
-    <string name="core_download_track_hint">Ketik muat turun pada lagu untuk mendengarnya di luar talian dalam Levyra.</string>
+    <string name="core_download_track_hint">Ketik muat turun pada lagu untuk mendengarnya di luar talian dalam AURALIS.</string>
     <string name="core_download_verify_file">Pengesahan fail</string>
     <string name="core_download_verify_file_subtitle">Sahkan tandatangan, saiz dan kebolehbacaan sebelum selesai</string>
     <string name="core_downloaded">Dimuat turun</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Anda telah memasang versi terkini</string>
     <string name="core_latest_version_ready">sedia untuk dimuat turun</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">Pustaka</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Benarkan akses</string>
     <string name="core_local_hide_folder">Sembunyikan folder ini</string>
     <string name="core_local_on_device">Pada peranti</string>
-    <string name="core_local_on_device_subtitle">Muzik yang disimpan dalam telefon ini, diindeks oleh Levyra.</string>
-    <string name="core_local_permission_required">Levyra perlukan akses kepada fail audio anda untuk membina pustaka tempatan.</string>
-    <string name="core_local_rebuild_levyra">Bina semula muat turun Levyra</string>
+    <string name="core_local_on_device_subtitle">Muzik yang disimpan dalam telefon ini, diindeks oleh AURALIS.</string>
+    <string name="core_local_permission_required">AURALIS perlukan akses kepada fail audio anda untuk membina pustaka tempatan.</string>
+    <string name="core_local_rebuild_levyra">Bina semula muat turun AURALIS</string>
     <string name="core_local_scan_full">Imbasan penuh</string>
     <string name="core_local_scan_quick">Imbasan pantas</string>
     <string name="core_local_scan_summary">%1$d baharu · %2$d dikemas kini · %3$d tidak tersedia</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Tag disimpan</string>
     <string name="core_local_tag_saving">Menyimpan…</string>
     <string name="core_local_tag_title">Tajuk</string>
-    <string name="core_local_tag_too_large">Fail ini terlalu besar untuk Levyra menyunting tag dengan selamat.</string>
+    <string name="core_local_tag_too_large">Fail ini terlalu besar untuk AURALIS menyunting tag dengan selamat.</string>
     <string name="core_local_tag_track">Trek</string>
     <string name="core_local_tag_unsupported">Penyuntingan tag selamat tidak tersedia untuk format fail ini.</string>
     <string name="core_local_tag_write_failed">Tag ini tidak dapat ditulis.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Kulit album kabur</string>
     <string name="core_lyrics_studio_bg_cinematic">Suasana sinematik</string>
     <string name="core_lyrics_studio_bg_gradient">Gradien dinamik</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Gelap sekata</string>
     <string name="core_lyrics_studio_color_auto">Kulit album</string>
     <string name="core_lyrics_studio_color_custom">Tersuai</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Menonjolkan baris aktif dengan kedalaman</string>
     <string name="core_lyrics_style_minimal">Minimal</string>
     <string name="core_lyrics_style_minimal_desc">Bersih, berpusat dan tanpa gangguan</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Rupa klasik dengan keserasian maksimum</string>
     <string name="core_lyrics_synced_status">Disegerakkan</string>
     <string name="core_lyrics_translation_download_required">Bahasa terjemahan belum dimuat turun · Ketik untuk mendapatkannya</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Pilih folder yang sama tempat muat turun ini disimpan.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Cahaya kulit album, gelangsar gelombang dan butang main yang besar.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Kulit, cahaya dan kawalan pada satu permukaan yang mengalir.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Kulit album berbentuk dan kawalan bertona tegas.</string>
     <string name="core_player_deck_immersive_hint">Kulit album bercahaya, kawalan ringkas.</string>
-    <string name="core_player_deck_landscape_note">Video, radio dan landskap menggunakan Levyra.</string>
+    <string name="core_player_deck_landscape_note">Video, radio dan landskap menggunakan AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Denyut audio langsung.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Semasa</string>
     <string name="core_queue_space_delete">Hapus baris gilir</string>
     <string name="core_queue_space_delete_confirm">Hapus baris gilir ini? Lagu anda kekal dalam pustaka.</string>
-    <string name="core_queue_space_delete_last">Levyra sentiasa menyimpan satu baris gilir. Kosongkan sahaja.</string>
+    <string name="core_queue_space_delete_last">AURALIS sentiasa menyimpan satu baris gilir. Kosongkan sahaja.</string>
     <string name="core_queue_space_duplicate">Duplikasi baris gilir</string>
     <string name="core_queue_space_empty">Masih kosong</string>
     <string name="core_queue_space_name_hint">Nama baris gilir</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">h</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">Resit dengar saya di Levyra</string>
+    <string name="core_receipt_caption">Resit dengar saya di AURALIS</string>
     <string name="core_receipt_empty">Dengar beberapa lagu dalam tempoh ini untuk mencetak resit anda.</string>
     <string name="core_receipt_entry_subtitle">Jadikan tempoh ini kad yang berbaloi dikongsi</string>
     <string name="core_receipt_entry_title">Resit dengar anda</string>
     <string name="core_receipt_minutes_listened">MINIT DIDENGAR</string>
     <string name="core_receipt_preview_description">Pratonton resit dengar</string>
     <string name="core_receipt_save_failed">Imej tidak dapat disimpan. Cuba lagi.</string>
-    <string name="core_receipt_saved">Disimpan ke Gambar/Levyra</string>
+    <string name="core_receipt_saved">Disimpan ke Gambar/AURALIS</string>
     <string name="core_receipt_style_aurora">Aurora</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Kertas</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Ditemui baru-baru ini</string>
     <string name="core_recent_searches">Carian terkini</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">Mulakan semula sekarang</string>
     <string name="core_restart_required_body">Bahasa telah disimpan. Mulakan semula aplikasi sekarang supaya setiap skrin dimuat semula dengan kemas.</string>
-    <string name="core_restart_required_title">Mulakan semula LEVYRA?</string>
+    <string name="core_restart_required_title">Mulakan semula AURALIS?</string>
     <string name="core_restore_backup">Pulihkan sandaran</string>
     <string name="core_restore_backup_subtitle">Sahkan skema dan hasil tambah semak sebelum menggantikan data setempat</string>
     <string name="core_resume_download">Sambung muat turun</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Tetapan</string>
     <string name="core_settings_search_empty">Tiada tetapan ditemui</string>
     <string name="core_settings_search_placeholder">Cari tetapan</string>
-    <string name="core_settings_subtitle">Sesuaikan LEVYRA</string>
+    <string name="core_settings_subtitle">Sesuaikan AURALIS</string>
     <string name="core_share">Kongsi</string>
     <string name="core_share_diagnostics">Kongsi diagnostik</string>
     <string name="core_share_lyrics">Kongsi lirik</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimalis</string>
     <string name="core_share_lyrics_text_original">Asal</string>
     <string name="core_share_lyrics_text_translation">Terjemahan</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">Kongsi lagu</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">Kongsi melalui</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">Pilih rupa LEVYRA anda</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">Pilih rupa AURALIS anda</string>
     <string name="core_themes">Tema</string>
     <string name="core_timer">Pemasa</string>
     <string name="core_top50_charts">Carta Top 50</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Kekerapan</string>
     <string name="core_vault_backup_location">Lokasi sandaran</string>
     <string name="core_vault_backup_location_internal">Guna storan dalaman</string>
-    <string name="core_vault_backup_location_internal_subtitle">Kembali ke folder dalaman Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Kembali ke folder dalaman AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Folder dipilih dengan pemilih sistem</string>
     <string name="core_vault_backup_location_subtitle">Pilih tempat sandaran automatik disimpan</string>
     <string name="core_vault_backup_monthly">Setiap bulan</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Dicipta</string>
     <string name="core_vault_restore_preview_incompatible">Sandaran tidak serasi dengan versi ini</string>
     <string name="core_vault_restore_preview_size">Saiz</string>
-    <string name="core_vault_restore_preview_title">Pulihkan Levyra</string>
-    <string name="core_vault_restore_preview_version">Versi Levyra</string>
+    <string name="core_vault_restore_preview_title">Pulihkan AURALIS</string>
+    <string name="core_vault_restore_preview_version">Versi AURALIS</string>
     <string name="core_vault_screen_title">Sandaran &amp; pemulihan</string>
     <string name="core_vault_subtitle">Melindungi senarai main, kegemaran, sejarah dan tetapan</string>
     <string name="core_version_label">Versi</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Auto</string>
     <string name="core_visual_performance_auto_subtitle">Kesan lebih ringan semasa penjimat bateri atau memori rendah</string>
     <string name="core_visual_performance_full">Penuh</string>
-    <string name="core_visual_performance_full_subtitle">Semua kesan, rupa standard Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Semua kesan, rupa standard AURALIS</string>
     <string name="core_visual_performance_smooth">Lancar</string>
     <string name="core_visual_performance_smooth_subtitle">Kesan lebih ringan, ciri yang sama</string>
     <string name="core_voice">Suara</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">Kecekapan audio</string>
     <string name="core_audio_efficiency_subtitle">Menggunakan offload audio perkakasan apabila peranti dan tetapan audio semasa menyokongnya.</string>
     <string name="core_audio_efficiency_automatic">Automatik</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

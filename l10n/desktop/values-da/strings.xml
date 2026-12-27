@@ -2,11 +2,11 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Afspilningsenhed</string>
-    <string name="desktop_audio_output_body">Vælg hvor Levyra sender lyden hen</string>
+    <string name="desktop_audio_output_body">Vælg hvor AURALIS sender lyden hen</string>
     <string name="desktop_audio_output_empty">Ingen enhed fundet endnu.</string>
     <string name="desktop_audio_output_refresh">Find enheder</string>
     <string name="desktop_audio_output_system_default">Systemstandard</string>
-    <string name="desktop_audio_output_unavailable">Den valgte enhed er utilgængelig. Levyra spiller videre på systemstandarden, indtil den vender tilbage.</string>
+    <string name="desktop_audio_output_unavailable">Den valgte enhed er utilgængelig. AURALIS spiller videre på systemstandarden, indtil den vender tilbage.</string>
     <string name="desktop_crossfade">Overtoning</string>
     <string name="desktop_crossfade_body">Lader slutningen af et nummer overlappe begyndelsen af det næste</string>
     <string name="desktop_custom_title_bar">Levyras titellinje</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Vokal</string>
-    <string name="desktop_icon_studio_note">Ændrer også ikonet for vinduet, proceslinjen og meddelelsesområdet, appens genveje og Levyra-logoet i appen.</string>
+    <string name="desktop_icon_studio_note">Ændrer også ikonet for vinduet, proceslinjen og meddelelsesområdet, appens genveje og AURALIS-logoet i appen.</string>
     <string name="desktop_local_music">Lokale filer</string>
     <string name="desktop_local_music_add_folder">Tilføj mappe</string>
     <string name="desktop_local_music_deep_scan">Fuld scanning</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Scanner</string>
     <string name="desktop_local_music_subtitle">Musikken på denne computer</string>
     <string name="desktop_media_keys">Medietaster</string>
-    <string name="desktop_media_keys_body">Styr afspilningen med medietasterne, også når Levyra kører i baggrunden</string>
+    <string name="desktop_media_keys_body">Styr afspilningen med medietasterne, også når AURALIS kører i baggrunden</string>
     <string name="desktop_mini_player">Miniafspiller</string>
     <string name="desktop_playback_speed">Afspilningshastighed</string>
     <string name="desktop_playlist_export">Eksportér playliste</string>

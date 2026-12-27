@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">FLAC · Lossless</string>
-    <string name="core_alternative_audio_subtitle">Dùng luồng âm thanh bên ngoài chất lượng cao hơn khi Levyra xác minh được đó chính xác là cùng một bài hát.</string>
+    <string name="core_alternative_audio_subtitle">Dùng luồng âm thanh bên ngoài chất lượng cao hơn khi AURALIS xác minh được đó chính xác là cùng một bài hát.</string>
     <string name="core_alternative_audio_title">Âm thanh thay thế chất lượng cao</string>
     <string name="core_ambient_amoled_black">Đen tuyệt đối</string>
     <string name="core_ambient_amoled_black_subtitle">Nền đen thuần cho màn hình OLED</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Hiệu ứng, chuyển cảnh và phản hồi khi nhấn thẻ</string>
     <string name="core_api_key_label">Khóa API</string>
     <string name="core_app">ỨNG DỤNG</string>
-    <string name="core_app_up_to_date">LEVYRA đã được cập nhật</string>
-    <string name="core_app_update_available">Đã có LEVYRA {version}</string>
+    <string name="core_app_up_to_date">AURALIS đã được cập nhật</string>
+    <string name="core_app_update_available">Đã có AURALIS {version}</string>
     <string name="core_app_update_check_failed">Không thể kiểm tra bản cập nhật</string>
     <string name="core_artist_label">Nghệ sĩ</string>
     <string name="core_artist_profile_unavailable">Hồ sơ nghệ sĩ không khả dụng</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Phát nhạc</string>
     <string name="core_audio_section_quality">Chất lượng phát trực tuyến</string>
     <string name="core_audio_section_spatial">Âm thanh không gian</string>
-    <string name="core_auto_eq_adjusted_notice">Độ lợi đã nội suy và giới hạn theo dải Levyra</string>
+    <string name="core_auto_eq_adjusted_notice">Độ lợi đã nội suy và giới hạn theo dải AURALIS</string>
     <string name="core_auto_eq_apply">Áp dụng</string>
     <string name="core_auto_eq_catalog">Danh mục tai nghe</string>
     <string name="core_auto_eq_catalog_attribution">Số đo từ dự án AutoEq (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Tăng bass</string>
     <string name="core_battery_unrestricted">Phát trong nền không giới hạn</string>
     <string name="core_battery_unrestricted_active">Đang bật — hệ thống sẽ không dừng phát</string>
-    <string name="core_battery_unrestricted_subtitle">Loại Levyra khỏi tối ưu hóa pin để nhạc tiếp tục phát khi tắt màn hình</string>
+    <string name="core_battery_unrestricted_subtitle">Loại AURALIS khỏi tối ưu hóa pin để nhạc tiếp tục phát khi tắt màn hình</string>
     <string name="core_biography">Tiểu sử</string>
     <string name="core_brightness">Độ sáng</string>
     <string name="core_cancel">Hủy</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Cập nhật hôm nay</string>
     <string name="core_collection_workout">Năng lượng luyện tập</string>
     <string name="core_collections_subtitle">Playlist được xây dựng quanh âm nhạc bạn yêu thích</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Bình luận đã tắt</string>
     <string name="core_comments_label">Bình luận</string>
     <string name="core_comments_overline">Đang bàn tán</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Lưu nội dung tải xuống vào</string>
     <string name="core_download_destination_private">Bộ nhớ riêng</string>
     <string name="core_download_destination_public">Thư mục Nhạc</string>
-    <string name="core_download_destination_subtitle">Bộ nhớ riêng giữ chúng trong Levyra. Thư mục Nhạc lưu các tệp âm thanh thông thường mà ứng dụng khác có thể mở.</string>
+    <string name="core_download_destination_subtitle">Bộ nhớ riêng giữ chúng trong AURALIS. Thư mục Nhạc lưu các tệp âm thanh thông thường mà ứng dụng khác có thể mở.</string>
     <string name="core_download_embed_artwork">Ảnh bìa nhúng</string>
     <string name="core_download_embed_artwork_subtitle">Nhúng ảnh bìa chính thức vào bài hát</string>
     <string name="core_download_embed_metadata">Siêu dữ liệu nhúng</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Lưu theo nghệ sĩ và album mà không nhân bản tệp</string>
     <string name="core_download_in_progress">Đang tải xuống</string>
     <string name="core_download_location">Vị trí tải xuống</string>
-    <string name="core_download_location_default">Music/Levyra (mặc định)</string>
-    <string name="core_download_location_permission_failed">Levyra không thể duy trì quyền ghi vào thư mục này</string>
+    <string name="core_download_location_default">Music/AURALIS (mặc định)</string>
+    <string name="core_download_location_permission_failed">AURALIS không thể duy trì quyền ghi vào thư mục này</string>
     <string name="core_download_location_reset">Dùng thư mục mặc định</string>
-    <string name="core_download_location_reset_subtitle">Lưu các bản tải xuống sau vào Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Lưu các bản tải xuống sau vào Music/AURALIS</string>
     <string name="core_download_location_subtitle">Chọn bộ nhớ trong hoặc một thư mục trên thẻ SD</string>
-    <string name="core_download_location_unavailable">Thư mục đã chọn không khả dụng — sẽ dùng Music/Levyra</string>
+    <string name="core_download_location_unavailable">Thư mục đã chọn không khả dụng — sẽ dùng Music/AURALIS</string>
     <string name="core_download_playlist">Tải playlist xuống</string>
     <string name="core_download_preset_automatic">Tự động</string>
     <string name="core_download_preset_data_saver">Tiết kiệm dữ liệu</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Giới hạn tốc độ</string>
     <string name="core_download_speed_limit_subtitle">Giới hạn sử dụng mạng khi tải xuống</string>
     <string name="core_download_speed_unlimited">Không giới hạn</string>
-    <string name="core_download_track_hint">Nhấn tải xuống trên một bài hát để nghe ngoại tuyến trong Levyra.</string>
+    <string name="core_download_track_hint">Nhấn tải xuống trên một bài hát để nghe ngoại tuyến trong AURALIS.</string>
     <string name="core_download_verify_file">Xác minh tệp</string>
     <string name="core_download_verify_file_subtitle">Kiểm tra chữ ký, kích thước và khả năng đọc trước khi hoàn tất</string>
     <string name="core_downloaded">Đã tải xuống</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Bạn đã cài phiên bản mới nhất</string>
     <string name="core_latest_version_ready">sẵn sàng tải xuống</string>
     <string name="core_less_like_this">Bớt nội dung như thế này</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Tuyển chọn Levyra</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">Tuyển chọn AURALIS</string>
     <string name="core_library">Thư viện</string>
     <string name="core_library_sort_ascending">A đến Z</string>
     <string name="core_library_sort_by">Sắp xếp theo</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Cho phép truy cập</string>
     <string name="core_local_hide_folder">Ẩn thư mục này</string>
     <string name="core_local_on_device">Trên thiết bị</string>
-    <string name="core_local_on_device_subtitle">Nhạc lưu trong điện thoại này, do Levyra lập chỉ mục.</string>
-    <string name="core_local_permission_required">Levyra cần quyền truy cập tệp âm thanh để tạo thư viện cục bộ.</string>
-    <string name="core_local_rebuild_levyra">Dựng lại các bản tải Levyra</string>
+    <string name="core_local_on_device_subtitle">Nhạc lưu trong điện thoại này, do AURALIS lập chỉ mục.</string>
+    <string name="core_local_permission_required">AURALIS cần quyền truy cập tệp âm thanh để tạo thư viện cục bộ.</string>
+    <string name="core_local_rebuild_levyra">Dựng lại các bản tải AURALIS</string>
     <string name="core_local_scan_full">Quét toàn bộ</string>
     <string name="core_local_scan_quick">Quét nhanh</string>
     <string name="core_local_scan_summary">%1$d mới · %2$d đã cập nhật · %3$d không khả dụng</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Đã lưu thẻ</string>
     <string name="core_local_tag_saving">Đang lưu…</string>
     <string name="core_local_tag_title">Tiêu đề</string>
-    <string name="core_local_tag_too_large">Tệp này quá lớn để Levyra chỉnh sửa thẻ một cách an toàn.</string>
+    <string name="core_local_tag_too_large">Tệp này quá lớn để AURALIS chỉnh sửa thẻ một cách an toàn.</string>
     <string name="core_local_tag_track">Bản nhạc</string>
     <string name="core_local_tag_unsupported">Không hỗ trợ chỉnh sửa thẻ an toàn cho định dạng tệp này.</string>
     <string name="core_local_tag_write_failed">Không thể ghi các thẻ này.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Ảnh bìa làm mờ</string>
     <string name="core_lyrics_studio_bg_cinematic">Không gian điện ảnh</string>
     <string name="core_lyrics_studio_bg_gradient">Chuyển màu động</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Tối đơn sắc</string>
     <string name="core_lyrics_studio_color_auto">Ảnh bìa</string>
     <string name="core_lyrics_studio_color_custom">Tùy chỉnh</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Làm nổi bật dòng đang hát với chiều sâu</string>
     <string name="core_lyrics_style_minimal">Tối giản</string>
     <string name="core_lyrics_style_minimal_desc">Gọn gàng, căn giữa và không gây xao nhãng</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Giao diện cổ điển với khả năng tương thích tối đa</string>
     <string name="core_lyrics_synced_status">Đã đồng bộ</string>
     <string name="core_lyrics_translation_download_required">Chưa tải ngôn ngữ dịch · Nhấn để tải</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Hãy chọn đúng thư mục đã lưu bản tải xuống này.</string>
     <string name="core_offline_home_downloads">Bản tải xuống</string>
     <string name="core_offline_home_favorites">Yêu thích</string>
-    <string name="core_offline_home_message">Levyra đang hiển thị nhạc đã lưu trên thiết bị này.</string>
+    <string name="core_offline_home_message">AURALIS đang hiển thị nhạc đã lưu trên thiết bị này.</string>
     <string name="core_offline_home_playlists">Danh sách phát ngoại tuyến</string>
     <string name="core_offline_home_recent">Nghe gần đây</string>
     <string name="core_offline_home_retry">Thử lại</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Ánh sáng ảnh bìa, thanh tua dạng sóng và nút phát lớn.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Ảnh bìa, ánh sáng và điều khiển trên một bề mặt liền mạch.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Ảnh bìa tạo hình và nút điều khiển tông màu nổi bật.</string>
     <string name="core_player_deck_immersive_hint">Ảnh bìa rực sáng, điều khiển tối giản.</string>
-    <string name="core_player_deck_landscape_note">Video, radio và màn hình ngang dùng Levyra.</string>
+    <string name="core_player_deck_landscape_note">Video, radio và màn hình ngang dùng AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Nhịp âm thanh trực tiếp.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Hiện tại</string>
     <string name="core_queue_space_delete">Xóa hàng đợi</string>
     <string name="core_queue_space_delete_confirm">Xóa hàng đợi này? Các bài hát vẫn ở trong thư viện.</string>
-    <string name="core_queue_space_delete_last">Levyra luôn giữ một hàng đợi. Hãy làm trống nó.</string>
+    <string name="core_queue_space_delete_last">AURALIS luôn giữ một hàng đợi. Hãy làm trống nó.</string>
     <string name="core_queue_space_duplicate">Nhân bản hàng đợi</string>
     <string name="core_queue_space_empty">Vẫn trống</string>
     <string name="core_queue_space_name_hint">Tên hàng đợi</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">ng</string>
     <string name="core_recap_unit_hours">giờ</string>
     <string name="core_recap_unit_minutes">p</string>
-    <string name="core_receipt_caption">Biên lai nghe nhạc của tôi trên Levyra</string>
+    <string name="core_receipt_caption">Biên lai nghe nhạc của tôi trên AURALIS</string>
     <string name="core_receipt_empty">Hãy nghe vài bài trong khoảng thời gian này để in biên lai.</string>
     <string name="core_receipt_entry_subtitle">Biến khoảng thời gian này thành tấm thẻ đáng chia sẻ</string>
     <string name="core_receipt_entry_title">Biên lai nghe nhạc của bạn</string>
     <string name="core_receipt_minutes_listened">PHÚT ĐÃ NGHE</string>
     <string name="core_receipt_preview_description">Xem trước biên lai nghe nhạc</string>
     <string name="core_receipt_save_failed">Không thể lưu ảnh. Hãy thử lại.</string>
-    <string name="core_receipt_saved">Đã lưu vào Hình ảnh/Levyra</string>
+    <string name="core_receipt_saved">Đã lưu vào Hình ảnh/AURALIS</string>
     <string name="core_receipt_style_aurora">Cực quang</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Giấy</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Mới tìm thấy</string>
     <string name="core_recent_searches">Tìm kiếm gần đây</string>
     <string name="core_recognition_cancel_action">Hủy</string>
-    <string name="core_recognition_catalog_match">Có trong Levyra</string>
-    <string name="core_recognition_catalog_missing">Không có trong danh mục Levyra</string>
+    <string name="core_recognition_catalog_match">Có trong AURALIS</string>
+    <string name="core_recognition_catalog_missing">Không có trong danh mục AURALIS</string>
     <string name="core_recognition_clear_history">Xóa lịch sử</string>
     <string name="core_recognition_failed">Nhận diện thất bại</string>
     <string name="core_recognition_history_empty">Các bài đã nhận diện hiện ở đây</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Nhịp nghe lại</string>
     <string name="core_restart_now">Khởi động lại ngay</string>
     <string name="core_restart_required_body">Ngôn ngữ đã được lưu. Hãy khởi động lại ứng dụng ngay để tải lại mọi màn hình chính xác.</string>
-    <string name="core_restart_required_title">Khởi động lại LEVYRA?</string>
+    <string name="core_restart_required_title">Khởi động lại AURALIS?</string>
     <string name="core_restore_backup">Khôi phục bản sao lưu</string>
     <string name="core_restore_backup_subtitle">Xác minh lược đồ và checksum trước khi thay thế dữ liệu cục bộ</string>
     <string name="core_resume_download">Tiếp tục tải xuống</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Cài đặt</string>
     <string name="core_settings_search_empty">Không tìm thấy cài đặt</string>
     <string name="core_settings_search_placeholder">Tìm trong cài đặt</string>
-    <string name="core_settings_subtitle">Tùy chỉnh LEVYRA</string>
+    <string name="core_settings_subtitle">Tùy chỉnh AURALIS</string>
     <string name="core_share">Chia sẻ</string>
     <string name="core_share_diagnostics">Chia sẻ chẩn đoán</string>
     <string name="core_share_lyrics">Chia sẻ lời bài hát</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Tối giản</string>
     <string name="core_share_lyrics_text_original">Bản gốc</string>
     <string name="core_share_lyrics_text_translation">Bản dịch</string>
-    <string name="core_share_playlist">Chia sẻ playlist Levyra</string>
+    <string name="core_share_playlist">Chia sẻ playlist AURALIS</string>
     <string name="core_share_song">Chia sẻ bài hát</string>
     <string name="core_share_verses">Chia sẻ</string>
     <string name="core_share_via">Chia sẻ qua</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Vàng</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Xem trước</string>
-    <string name="core_theme_studio_subtitle">Một preset quyết định màu cho toàn bộ Levyra</string>
-    <string name="core_theme_subtitle">Chọn giao diện LEVYRA</string>
+    <string name="core_theme_studio_subtitle">Một preset quyết định màu cho toàn bộ AURALIS</string>
+    <string name="core_theme_subtitle">Chọn giao diện AURALIS</string>
     <string name="core_themes">Chủ đề</string>
     <string name="core_timer">Hẹn giờ</string>
     <string name="core_top50_charts">Bảng xếp hạng Top 50</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Tần suất</string>
     <string name="core_vault_backup_location">Vị trí sao lưu</string>
     <string name="core_vault_backup_location_internal">Dùng bộ nhớ trong</string>
-    <string name="core_vault_backup_location_internal_subtitle">Quay lại thư mục nội bộ của Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Quay lại thư mục nội bộ của AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Thư mục được chọn bằng trình chọn của hệ thống</string>
     <string name="core_vault_backup_location_subtitle">Chọn nơi lưu các bản sao lưu tự động</string>
     <string name="core_vault_backup_monthly">Hằng tháng</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Ngày tạo</string>
     <string name="core_vault_restore_preview_incompatible">Bản sao lưu không tương thích với phiên bản này</string>
     <string name="core_vault_restore_preview_size">Kích thước</string>
-    <string name="core_vault_restore_preview_title">Khôi phục Levyra</string>
-    <string name="core_vault_restore_preview_version">Phiên bản Levyra</string>
+    <string name="core_vault_restore_preview_title">Khôi phục AURALIS</string>
+    <string name="core_vault_restore_preview_version">Phiên bản AURALIS</string>
     <string name="core_vault_screen_title">Sao lưu và khôi phục</string>
     <string name="core_vault_subtitle">Bảo vệ danh sách phát, mục yêu thích, lịch sử và cài đặt</string>
     <string name="core_version_label">Phiên bản</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Tự động</string>
     <string name="core_visual_performance_auto_subtitle">Hiệu ứng nhẹ hơn khi tiết kiệm pin hoặc ít bộ nhớ</string>
     <string name="core_visual_performance_full">Đầy đủ</string>
-    <string name="core_visual_performance_full_subtitle">Mọi hiệu ứng, giao diện chuẩn của Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Mọi hiệu ứng, giao diện chuẩn của AURALIS</string>
     <string name="core_visual_performance_smooth">Mượt</string>
     <string name="core_visual_performance_smooth_subtitle">Hiệu ứng nhẹ hơn, tính năng giữ nguyên</string>
     <string name="core_voice">Giọng nói</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Cách bạn thực sự nghe nhạc</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">Phông chữ ứng dụng</string>
-    <string name="core_app_font_subtitle">Chọn phông chữ dùng trong toàn bộ Levyra</string>
+    <string name="core_app_font_subtitle">Chọn phông chữ dùng trong toàn bộ AURALIS</string>
     <string name="core_audio_efficiency_title">Tiết kiệm năng lượng âm thanh</string>
     <string name="core_audio_efficiency_subtitle">Dùng giải mã âm thanh bằng phần cứng khi thiết bị và cài đặt âm thanh hiện tại hỗ trợ.</string>
     <string name="core_audio_efficiency_automatic">Tự động</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

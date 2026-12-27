@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">YouTube · Opus 160 kbps</string>
     <string name="core_alternative_audio_prefer320">JioSaavn · 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">Prefereix FLAC sense pèrdua</string>
-    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when Levyra can verify that it is the exact same track.</string>
+    <string name="core_alternative_audio_subtitle">Use a higher-quality external audio stream when AURALIS can verify that it is the exact same track.</string>
     <string name="core_alternative_audio_title">High-quality alternative audio</string>
     <string name="core_ambient_amoled_black">True black</string>
     <string name="core_ambient_amoled_black_subtitle">Pure black background for OLED panels</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Efectes, transicions i resposta en prémer les targetes</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">APLICACIÓ</string>
-    <string name="core_app_up_to_date">LEVYRA està actualitzada</string>
-    <string name="core_app_update_available">LEVYRA {version} està disponible</string>
+    <string name="core_app_up_to_date">AURALIS està actualitzada</string>
+    <string name="core_app_update_available">AURALIS {version} està disponible</string>
     <string name="core_app_update_check_failed">No s\'han pogut cercar actualitzacions</string>
     <string name="core_artist_label">Artista</string>
     <string name="core_artist_profile_unavailable">El perfil de l\'artista no està disponible</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Playback</string>
     <string name="core_audio_section_quality">Streaming quality</string>
     <string name="core_audio_section_spatial">Spatial sound</string>
-    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the Levyra range</string>
+    <string name="core_auto_eq_adjusted_notice">Gains interpolated and limited to the AURALIS range</string>
     <string name="core_auto_eq_apply">Apply</string>
     <string name="core_auto_eq_catalog">Headphone catalog</string>
     <string name="core_auto_eq_catalog_attribution">Measurements from the AutoEq project (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Reforç de greus</string>
     <string name="core_battery_unrestricted">Reproducció en segon pla sense restriccions</string>
     <string name="core_battery_unrestricted_active">Actiu — el sistema no aturarà la reproducció</string>
-    <string name="core_battery_unrestricted_subtitle">Exclou Levyra de l\'optimització de bateria perquè la música continuï amb la pantalla apagada</string>
+    <string name="core_battery_unrestricted_subtitle">Exclou AURALIS de l\'optimització de bateria perquè la música continuï amb la pantalla apagada</string>
     <string name="core_biography">Biografia</string>
     <string name="core_brightness">Brillantor</string>
     <string name="core_cancel">Cancel·la</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Updated today</string>
     <string name="core_collection_workout">Workout</string>
     <string name="core_collections_subtitle">Curated playlists around the music you love</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Comentaris desactivats</string>
     <string name="core_comments_label">Comentaris</string>
     <string name="core_comments_overline">Se\'n parla</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">Desa les baixades a</string>
     <string name="core_download_destination_private">Emmagatzematge privat</string>
     <string name="core_download_destination_public">Carpeta Música</string>
-    <string name="core_download_destination_subtitle">L’emmagatzematge privat les manté dins de Levyra. La carpeta Música desa fitxers d’àudio normals que altres aplicacions poden obrir.</string>
+    <string name="core_download_destination_subtitle">L’emmagatzematge privat les manté dins de AURALIS. La carpeta Música desa fitxers d’àudio normals que altres aplicacions poden obrir.</string>
     <string name="core_download_embed_artwork">Portada incrustada</string>
     <string name="core_download_embed_artwork_subtitle">Incrusta la portada oficial a la cançó</string>
     <string name="core_download_embed_metadata">Metadades incrustades</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Desa per artista i àlbum sense duplicar fitxers</string>
     <string name="core_download_in_progress">Baixada en curs</string>
     <string name="core_download_location">Download location</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Levyra could not keep write access to that folder</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">AURALIS could not keep write access to that folder</string>
     <string name="core_download_location_reset">Use default folder</string>
-    <string name="core_download_location_reset_subtitle">Save future downloads in Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">Save future downloads in Music/AURALIS</string>
     <string name="core_download_location_subtitle">Choose internal storage or an SD card folder</string>
-    <string name="core_download_location_unavailable">Selected folder unavailable — Music/Levyra will be used</string>
+    <string name="core_download_location_unavailable">Selected folder unavailable — Music/AURALIS will be used</string>
     <string name="core_download_playlist">Baixa la llista</string>
     <string name="core_download_preset_automatic">Automàtic</string>
     <string name="core_download_preset_data_saver">Estalvi de dades</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Límit de velocitat</string>
     <string name="core_download_speed_limit_subtitle">Limita l\'ús de la xarxa durant les baixades</string>
     <string name="core_download_speed_unlimited">Il·limitada</string>
-    <string name="core_download_track_hint">Toca Baixa en una cançó per escoltar-la sense connexió a Levyra.</string>
+    <string name="core_download_track_hint">Toca Baixa en una cançó per escoltar-la sense connexió a AURALIS.</string>
     <string name="core_download_verify_file">Verificació del fitxer</string>
     <string name="core_download_verify_file_subtitle">Valida la signatura, la mida i la lectura abans d\'acabar</string>
     <string name="core_downloaded">Baixat</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Tens instal·lada la versió més recent</string>
     <string name="core_latest_version_ready">a punt per baixar</string>
     <string name="core_less_like_this">Less like this</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">Biblioteca</string>
     <string name="core_library_sort_ascending">A to Z</string>
     <string name="core_library_sort_by">Sort by</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Permet l\'accés</string>
     <string name="core_local_hide_folder">Amaga aquesta carpeta</string>
     <string name="core_local_on_device">Al dispositiu</string>
-    <string name="core_local_on_device_subtitle">La música desada en aquest telèfon, indexada per Levyra.</string>
-    <string name="core_local_permission_required">Levyra necessita accés als teus fitxers d\'àudio per crear la biblioteca local.</string>
-    <string name="core_local_rebuild_levyra">Reconstrueix les baixades de Levyra</string>
+    <string name="core_local_on_device_subtitle">La música desada en aquest telèfon, indexada per AURALIS.</string>
+    <string name="core_local_permission_required">AURALIS necessita accés als teus fitxers d\'àudio per crear la biblioteca local.</string>
+    <string name="core_local_rebuild_levyra">Reconstrueix les baixades de AURALIS</string>
     <string name="core_local_scan_full">Anàlisi completa</string>
     <string name="core_local_scan_quick">Anàlisi ràpida</string>
     <string name="core_local_scan_summary">%1$d noves · %2$d actualitzades · %3$d no disponibles</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Etiquetes desades</string>
     <string name="core_local_tag_saving">Desant…</string>
     <string name="core_local_tag_title">Títol</string>
-    <string name="core_local_tag_too_large">Aquest fitxer és massa gran perquè Levyra n\'editi les etiquetes amb seguretat.</string>
+    <string name="core_local_tag_too_large">Aquest fitxer és massa gran perquè AURALIS n\'editi les etiquetes amb seguretat.</string>
     <string name="core_local_tag_track">Pista</string>
     <string name="core_local_tag_unsupported">L\'edició segura d\'etiquetes no està disponible per a aquest format.</string>
     <string name="core_local_tag_write_failed">No s\'han pogut escriure aquestes etiquetes.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Portada desenfocada</string>
     <string name="core_lyrics_studio_bg_cinematic">Ambient cinematogràfic</string>
     <string name="core_lyrics_studio_bg_gradient">Degradat dinàmic</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Fosc uniforme</string>
     <string name="core_lyrics_studio_color_auto">Portada</string>
     <string name="core_lyrics_studio_color_custom">Personalitzat</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Ressalta la línia activa amb profunditat</string>
     <string name="core_lyrics_style_minimal">Minimalista</string>
     <string name="core_lyrics_style_minimal_desc">Net, centrat i sense distraccions</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Aspecte clàssic amb compatibilitat màxima</string>
     <string name="core_lyrics_synced_status">Sincronitzada</string>
     <string name="core_lyrics_translation_download_required">L\'idioma de traducció no s\'ha baixat · Toca per obtenir-lo</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Tria la mateixa carpeta on es va desar aquesta baixada.</string>
     <string name="core_offline_home_downloads">Downloads</string>
     <string name="core_offline_home_favorites">Favorites</string>
-    <string name="core_offline_home_message">Levyra is showing the music saved on this device.</string>
+    <string name="core_offline_home_message">AURALIS is showing the music saved on this device.</string>
     <string name="core_offline_home_playlists">Offline playlists</string>
     <string name="core_offline_home_recent">Recently played</string>
     <string name="core_offline_home_retry">Retry</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Brillantor de la portada, ona per avançar i un gran botó de reproduir.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Portada, llum i controls en una sola superfície fluida.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Portada amb forma i controls tonals marcats.</string>
     <string name="core_player_deck_immersive_hint">Portada lluminosa, controls discrets.</string>
-    <string name="core_player_deck_landscape_note">El vídeo, la ràdio i l\'horitzontal fan servir Levyra.</string>
+    <string name="core_player_deck_landscape_note">El vídeo, la ràdio i l\'horitzontal fan servir AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Pols d\'àudio en directe.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Actual</string>
     <string name="core_queue_space_delete">Elimina la cua</string>
     <string name="core_queue_space_delete_confirm">Vols eliminar aquesta cua? Les cançons es queden a la biblioteca.</string>
-    <string name="core_queue_space_delete_last">Levyra manté sempre una cua. Buida-la millor.</string>
+    <string name="core_queue_space_delete_last">AURALIS manté sempre una cua. Buida-la millor.</string>
     <string name="core_queue_space_duplicate">Duplica la cua</string>
     <string name="core_queue_space_empty">Encara buida</string>
     <string name="core_queue_space_name_hint">Nom de la cua</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">h</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">El meu tiquet d\'escolta a Levyra</string>
+    <string name="core_receipt_caption">El meu tiquet d\'escolta a AURALIS</string>
     <string name="core_receipt_empty">Escolta algunes cançons en aquest període per imprimir el teu tiquet.</string>
     <string name="core_receipt_entry_subtitle">Converteix aquest període en una targeta per compartir</string>
     <string name="core_receipt_entry_title">El teu tiquet d\'escolta</string>
     <string name="core_receipt_minutes_listened">MINUTS ESCOLTATS</string>
     <string name="core_receipt_preview_description">Previsualització del tiquet d\'escolta</string>
     <string name="core_receipt_save_failed">No s\'ha pogut desar la imatge. Torna-ho a provar.</string>
-    <string name="core_receipt_saved">Desada a Imatges/Levyra</string>
+    <string name="core_receipt_saved">Desada a Imatges/AURALIS</string>
     <string name="core_receipt_style_aurora">Aurora</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Paper</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Trobats recentment</string>
     <string name="core_recent_searches">Cerques recents</string>
     <string name="core_recognition_cancel_action">Cancel</string>
-    <string name="core_recognition_catalog_match">Available in Levyra</string>
-    <string name="core_recognition_catalog_missing">Not found in the Levyra catalog</string>
+    <string name="core_recognition_catalog_match">Available in AURALIS</string>
+    <string name="core_recognition_catalog_missing">Not found in the AURALIS catalog</string>
     <string name="core_recognition_clear_history">Clear history</string>
     <string name="core_recognition_failed">Recognition failed</string>
     <string name="core_recognition_history_empty">Recognized tracks appear here</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Replay rhythm</string>
     <string name="core_restart_now">Reinicia ara</string>
     <string name="core_restart_required_body">S\'ha desat l\'idioma. Reinicia l\'aplicació ara per tornar a carregar totes les pantalles.</string>
-    <string name="core_restart_required_title">Vols reiniciar LEVYRA?</string>
+    <string name="core_restart_required_title">Vols reiniciar AURALIS?</string>
     <string name="core_restore_backup">Restaura una còpia de seguretat</string>
     <string name="core_restore_backup_subtitle">Verifica l\'esquema i la suma de comprovació abans de substituir les dades locals</string>
     <string name="core_resume_download">Reprèn la baixada</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Configuració</string>
     <string name="core_settings_search_empty">No s\'ha trobat cap configuració</string>
     <string name="core_settings_search_placeholder">Cerca a la configuració</string>
-    <string name="core_settings_subtitle">Personalitza LEVYRA</string>
+    <string name="core_settings_subtitle">Personalitza AURALIS</string>
     <string name="core_share">Comparteix</string>
     <string name="core_share_diagnostics">Comparteix el diagnòstic</string>
     <string name="core_share_lyrics">Comparteix la lletra</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimalista</string>
     <string name="core_share_lyrics_text_original">Original</string>
     <string name="core_share_lyrics_text_translation">Traducció</string>
-    <string name="core_share_playlist">Share Levyra playlist</string>
+    <string name="core_share_playlist">Share AURALIS playlist</string>
     <string name="core_share_song">Comparteix la cançó</string>
     <string name="core_share_verses">Share</string>
     <string name="core_share_via">Comparteix amb</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Yellow</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">One preset drives colour across Levyra</string>
-    <string name="core_theme_subtitle">Tria l\'aspecte de LEVYRA</string>
+    <string name="core_theme_studio_subtitle">One preset drives colour across AURALIS</string>
+    <string name="core_theme_subtitle">Tria l\'aspecte de AURALIS</string>
     <string name="core_themes">Temes</string>
     <string name="core_timer">Temporitzador</string>
     <string name="core_top50_charts">Llistes Top 50</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Freqüència</string>
     <string name="core_vault_backup_location">Ubicació de les còpies</string>
     <string name="core_vault_backup_location_internal">Fes servir l\'emmagatzematge intern</string>
-    <string name="core_vault_backup_location_internal_subtitle">Torna a la carpeta interna de Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Torna a la carpeta interna de AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Carpeta triada amb el selector del sistema</string>
     <string name="core_vault_backup_location_subtitle">Tria on es desen les còpies automàtiques</string>
     <string name="core_vault_backup_monthly">Cada mes</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Creada</string>
     <string name="core_vault_restore_preview_incompatible">Còpia no compatible amb aquesta versió</string>
     <string name="core_vault_restore_preview_size">Mida</string>
-    <string name="core_vault_restore_preview_title">Restaura Levyra</string>
-    <string name="core_vault_restore_preview_version">Versió de Levyra</string>
+    <string name="core_vault_restore_preview_title">Restaura AURALIS</string>
+    <string name="core_vault_restore_preview_version">Versió de AURALIS</string>
     <string name="core_vault_screen_title">Còpia de seguretat i restauració</string>
     <string name="core_vault_subtitle">Protegeix llistes, preferits, historial i configuració</string>
     <string name="core_version_label">Versió</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Auto</string>
     <string name="core_visual_performance_auto_subtitle">Efectes més lleugers amb estalvi de bateria o poca memòria</string>
     <string name="core_visual_performance_full">Complet</string>
-    <string name="core_visual_performance_full_subtitle">Tots els efectes, l\'aspecte estàndard de Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Tots els efectes, l\'aspecte estàndard de AURALIS</string>
     <string name="core_visual_performance_smooth">Fluid</string>
     <string name="core_visual_performance_smooth_subtitle">Efectes més lleugers, les mateixes funcions</string>
     <string name="core_voice">Veu</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">How you actually listen</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">App font</string>
-    <string name="core_app_font_subtitle">Choose the typeface used across Levyra</string>
+    <string name="core_app_font_subtitle">Choose the typeface used across AURALIS</string>
     <string name="core_audio_efficiency_title">Eficiència d\'àudio</string>
     <string name="core_audio_efficiency_subtitle">Fa servir la descàrrega d\'àudio per maquinari quan el dispositiu i la configuració d\'àudio actual ho admeten.</string>
     <string name="core_audio_efficiency_automatic">Automàtic</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>

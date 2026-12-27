@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">آؤٹ پٹ ڈیوائس</string>
-    <string name="desktop_audio_output_body">منتخب کریں کہ Levyra آڈیو کہاں بھیجتا ہے۔</string>
+    <string name="desktop_audio_output_body">منتخب کریں کہ AURALIS آڈیو کہاں بھیجتا ہے۔</string>
     <string name="desktop_audio_output_empty">ابھی تک کوئی آلہ نہیں ملا۔</string>
     <string name="desktop_audio_output_refresh">آلات کا پتہ لگائیں۔</string>
     <string name="desktop_audio_output_system_default">سسٹم ڈیفالٹ</string>
-    <string name="desktop_audio_output_unavailable">منتخب کردہ آلہ دستیاب نہیں ہے۔ Levyra سسٹم ڈیفالٹ پر چلتا رہتا ہے جب تک کہ یہ واپس نہ آجائے۔</string>
+    <string name="desktop_audio_output_unavailable">منتخب کردہ آلہ دستیاب نہیں ہے۔ AURALIS سسٹم ڈیفالٹ پر چلتا رہتا ہے جب تک کہ یہ واپس نہ آجائے۔</string>
     <string name="desktop_crossfade">کراس فیڈ</string>
     <string name="desktop_crossfade_body">ٹریک کے اختتام کو اگلے ٹریک کے آغاز کے ساتھ اوورلیپ کریں۔</string>
-    <string name="desktop_custom_title_bar">Levyra ٹائٹل بار</string>
-    <string name="desktop_custom_title_bar_body">سسٹم کے بجائے Levyra کی ونڈو بار استعمال کریں</string>
+    <string name="desktop_custom_title_bar">AURALIS ٹائٹل بار</string>
+    <string name="desktop_custom_title_bar_body">سسٹم کے بجائے AURALIS کی ونڈو بار استعمال کریں</string>
     <string name="desktop_equalizer_preset">پیش سیٹ</string>
     <string name="desktop_equalizer_preset_acoustic">صوتی</string>
     <string name="desktop_equalizer_preset_bass_boost">باس کو فروغ دینا</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">پاپ</string>
     <string name="desktop_equalizer_preset_rock">چٹان</string>
     <string name="desktop_equalizer_preset_vocal">آواز</string>
-    <string name="desktop_icon_studio_note">ونڈو، ٹاسک بار اور سسٹم ٹرے کا آئیکن، ایپ کے شارٹ کٹس اور ایپ کے اندر Levyra کا لوگو بھی تبدیل کرتا ہے۔</string>
+    <string name="desktop_icon_studio_note">ونڈو، ٹاسک بار اور سسٹم ٹرے کا آئیکن، ایپ کے شارٹ کٹس اور ایپ کے اندر AURALIS کا لوگو بھی تبدیل کرتا ہے۔</string>
     <string name="desktop_local_music">مقامی فائلیں۔</string>
     <string name="desktop_local_music_add_folder">فولڈر شامل کریں۔</string>
     <string name="desktop_local_music_deep_scan">گہری دوبارہ اسکین</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">سکیننگ</string>
     <string name="desktop_local_music_subtitle">اس کمپیوٹر پر محفوظ کردہ موسیقی</string>
     <string name="desktop_media_keys">میڈیا کیز</string>
-    <string name="desktop_media_keys_body">میڈیا کیز کے ساتھ پلے بیک کو کنٹرول کریں جبکہ Levyra پس منظر میں چلتا ہے۔</string>
+    <string name="desktop_media_keys_body">میڈیا کیز کے ساتھ پلے بیک کو کنٹرول کریں جبکہ AURALIS پس منظر میں چلتا ہے۔</string>
     <string name="desktop_mini_player">منی پلیئر</string>
     <string name="desktop_playback_speed">پلے بیک کی رفتار</string>
     <string name="desktop_playlist_export">پلے لسٹ برآمد کریں۔</string>

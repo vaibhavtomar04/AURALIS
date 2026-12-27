@@ -9,8 +9,8 @@
     <string name="desktop_audio_output_unavailable">선택한 장치를 사용할 수 없습니다. 다시 연결될 때까지 Levyra는 시스템 기본값으로 재생합니다.</string>
     <string name="desktop_crossfade">크로스페이드</string>
     <string name="desktop_crossfade_body">한 곡의 끝과 다음 곡의 시작을 겹칩니다</string>
-    <string name="desktop_custom_title_bar">Levyra 제목 표시줄</string>
-    <string name="desktop_custom_title_bar_body">시스템 대신 Levyra 창 막대 사용</string>
+    <string name="desktop_custom_title_bar">AURALIS 제목 표시줄</string>
+    <string name="desktop_custom_title_bar_body">시스템 대신 AURALIS 창 막대 사용</string>
     <string name="desktop_equalizer_preset">프리셋</string>
     <string name="desktop_equalizer_preset_acoustic">어쿠스틱</string>
     <string name="desktop_equalizer_preset_bass_boost">베이스 부스트</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">팝</string>
     <string name="desktop_equalizer_preset_rock">록</string>
     <string name="desktop_equalizer_preset_vocal">보컬</string>
-    <string name="desktop_icon_studio_note">창, 작업 표시줄, 시스템 트레이 아이콘과 앱 바로가기, 앱 안의 Levyra 로고도 바꿉니다.</string>
+    <string name="desktop_icon_studio_note">창, 작업 표시줄, 시스템 트레이 아이콘과 앱 바로가기, 앱 안의 AURALIS 로고도 바꿉니다.</string>
     <string name="desktop_local_music">로컬 파일</string>
     <string name="desktop_local_music_add_folder">폴더 추가</string>
     <string name="desktop_local_music_deep_scan">전체 다시 검색</string>

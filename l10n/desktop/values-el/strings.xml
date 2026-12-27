@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Συσκευή εξόδου</string>
-    <string name="desktop_audio_output_body">Επιλέξτε πού στέλνει τον ήχο το Levyra</string>
+    <string name="desktop_audio_output_body">Επιλέξτε πού στέλνει τον ήχο το AURALIS</string>
     <string name="desktop_audio_output_empty">Δεν εντοπίστηκε ακόμη συσκευή.</string>
     <string name="desktop_audio_output_refresh">Εντοπισμός συσκευών</string>
     <string name="desktop_audio_output_system_default">Προεπιλογή συστήματος</string>
-    <string name="desktop_audio_output_unavailable">Η επιλεγμένη συσκευή δεν είναι διαθέσιμη. Το Levyra συνεχίζει στην προεπιλογή συστήματος μέχρι να επιστρέψει.</string>
+    <string name="desktop_audio_output_unavailable">Η επιλεγμένη συσκευή δεν είναι διαθέσιμη. Το AURALIS συνεχίζει στην προεπιλογή συστήματος μέχρι να επιστρέψει.</string>
     <string name="desktop_crossfade">Σταδιακή μετάβαση</string>
     <string name="desktop_crossfade_body">Επικαλύπτει το τέλος ενός κομματιού με την αρχή του επόμενου</string>
-    <string name="desktop_custom_title_bar">Γραμμή τίτλου Levyra</string>
-    <string name="desktop_custom_title_bar_body">Χρήση της γραμμής παραθύρου του Levyra αντί της γραμμής συστήματος</string>
+    <string name="desktop_custom_title_bar">Γραμμή τίτλου AURALIS</string>
+    <string name="desktop_custom_title_bar_body">Χρήση της γραμμής παραθύρου του AURALIS αντί της γραμμής συστήματος</string>
     <string name="desktop_equalizer_preset">Προεπιλογή</string>
     <string name="desktop_equalizer_preset_acoustic">Ακουστική</string>
     <string name="desktop_equalizer_preset_bass_boost">Ενίσχυση μπάσων</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Ποπ</string>
     <string name="desktop_equalizer_preset_rock">Ροκ</string>
     <string name="desktop_equalizer_preset_vocal">Φωνή</string>
-    <string name="desktop_icon_studio_note">Αλλάζει επίσης το εικονίδιο του παραθύρου, της γραμμής εργασιών και της περιοχής ειδοποιήσεων, τις συντομεύσεις της εφαρμογής και το λογότυπο του Levyra μέσα στην εφαρμογή.</string>
+    <string name="desktop_icon_studio_note">Αλλάζει επίσης το εικονίδιο του παραθύρου, της γραμμής εργασιών και της περιοχής ειδοποιήσεων, τις συντομεύσεις της εφαρμογής και το λογότυπο του AURALIS μέσα στην εφαρμογή.</string>
     <string name="desktop_local_music">Τοπικά αρχεία</string>
     <string name="desktop_local_music_add_folder">Προσθήκη φακέλου</string>
     <string name="desktop_local_music_deep_scan">Πλήρης σάρωση</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Σάρωση</string>
     <string name="desktop_local_music_subtitle">Η μουσική που είναι αποθηκευμένη σε αυτόν τον υπολογιστή</string>
     <string name="desktop_media_keys">Πλήκτρα πολυμέσων</string>
-    <string name="desktop_media_keys_body">Έλεγχος αναπαραγωγής με τα πλήκτρα πολυμέσων όταν το Levyra είναι στο παρασκήνιο</string>
+    <string name="desktop_media_keys_body">Έλεγχος αναπαραγωγής με τα πλήκτρα πολυμέσων όταν το AURALIS είναι στο παρασκήνιο</string>
     <string name="desktop_mini_player">Μίνι player</string>
     <string name="desktop_playback_speed">Ταχύτητα αναπαραγωγής</string>
     <string name="desktop_playlist_export">Εξαγωγή λίστας</string>

@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">అవుట్‌పుట్ పరికరం</string>
-    <string name="desktop_audio_output_body">Levyra ఆడియోను ఎక్కడ పంపాలో ఎంచుకోండి</string>
+    <string name="desktop_audio_output_body">AURALIS ఆడియోను ఎక్కడ పంపాలో ఎంచుకోండి</string>
     <string name="desktop_audio_output_empty">ఇంకా పరికరం కనుగొనబడలేదు.</string>
     <string name="desktop_audio_output_refresh">పరికరాలను గుర్తించండి</string>
     <string name="desktop_audio_output_system_default">సిస్టమ్ డిఫాల్ట్</string>
-    <string name="desktop_audio_output_unavailable">ఎంచుకున్న పరికరం అందుబాటులో లేదు. Levyra తిరిగి వచ్చే వరకు సిస్టమ్ డిఫాల్ట్‌లో ప్లే అవుతూనే ఉంటుంది.</string>
+    <string name="desktop_audio_output_unavailable">ఎంచుకున్న పరికరం అందుబాటులో లేదు. AURALIS తిరిగి వచ్చే వరకు సిస్టమ్ డిఫాల్ట్‌లో ప్లే అవుతూనే ఉంటుంది.</string>
     <string name="desktop_crossfade">క్రాస్ఫేడ్</string>
     <string name="desktop_crossfade_body">తదుపరి ప్రారంభంతో ట్రాక్ ముగింపును అతివ్యాప్తి చేయండి</string>
-    <string name="desktop_custom_title_bar">Levyra శీర్షిక పట్టీ</string>
-    <string name="desktop_custom_title_bar_body">సిస్టమ్ పట్టీకి బదులుగా Levyra విండో పట్టీని ఉపయోగించు</string>
+    <string name="desktop_custom_title_bar">AURALIS శీర్షిక పట్టీ</string>
+    <string name="desktop_custom_title_bar_body">సిస్టమ్ పట్టీకి బదులుగా AURALIS విండో పట్టీని ఉపయోగించు</string>
     <string name="desktop_equalizer_preset">ప్రీసెట్</string>
     <string name="desktop_equalizer_preset_acoustic">అకౌస్టిక్</string>
     <string name="desktop_equalizer_preset_bass_boost">బాస్ బూస్ట్</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">పాప్</string>
     <string name="desktop_equalizer_preset_rock">రాక్</string>
     <string name="desktop_equalizer_preset_vocal">స్వరము</string>
-    <string name="desktop_icon_studio_note">విండో, టాస్క్‌బార్, సిస్టమ్ ట్రే ఐకాన్, యాప్ షార్ట్‌కట్‌లు మరియు యాప్‌లోని Levyra లోగోను కూడా మారుస్తుంది.</string>
+    <string name="desktop_icon_studio_note">విండో, టాస్క్‌బార్, సిస్టమ్ ట్రే ఐకాన్, యాప్ షార్ట్‌కట్‌లు మరియు యాప్‌లోని AURALIS లోగోను కూడా మారుస్తుంది.</string>
     <string name="desktop_local_music">స్థానిక ఫైళ్లు</string>
     <string name="desktop_local_music_add_folder">ఫోల్డర్‌ని జోడించండి</string>
     <string name="desktop_local_music_deep_scan">లోతైన పునఃస్కాన్</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">స్కానింగ్</string>
     <string name="desktop_local_music_subtitle">ఈ కంప్యూటర్‌లో సంగీతం నిల్వ చేయబడింది</string>
     <string name="desktop_media_keys">మీడియా కీలు</string>
-    <string name="desktop_media_keys_body">Levyra నేపథ్యంలో నడుస్తున్నప్పుడు మీడియా కీలతో ప్లేబ్యాక్‌ని నియంత్రించండి</string>
+    <string name="desktop_media_keys_body">AURALIS నేపథ్యంలో నడుస్తున్నప్పుడు మీడియా కీలతో ప్లేబ్యాక్‌ని నియంత్రించండి</string>
     <string name="desktop_mini_player">మినీ ప్లేయర్</string>
     <string name="desktop_playback_speed">ప్లేబ్యాక్ వేగం</string>
     <string name="desktop_playlist_export">ప్లేజాబితాను ఎగుమతి చేయండి</string>

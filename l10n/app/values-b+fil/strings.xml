@@ -24,7 +24,7 @@
     <string name="core_alternative_audio_off">Naka-off</string>
     <string name="core_alternative_audio_prefer320">Mas gusto ang 320 kbps</string>
     <string name="core_alternative_audio_prefer_lossless">Mas gusto ang FLAC lossless</string>
-    <string name="core_alternative_audio_subtitle">Gumamit ng mas mataas na kalidad na panlabas na audio stream kapag natiyak ng Levyra na eksaktong parehong track ito.</string>
+    <string name="core_alternative_audio_subtitle">Gumamit ng mas mataas na kalidad na panlabas na audio stream kapag natiyak ng AURALIS na eksaktong parehong track ito.</string>
     <string name="core_alternative_audio_title">Mataas na kalidad na alternatibong audio</string>
     <string name="core_ambient_amoled_black">Tunay na itim</string>
     <string name="core_ambient_amoled_black_subtitle">Purong itim na background para sa OLED</string>
@@ -56,8 +56,8 @@
     <string name="core_animations_subtitle">Mga effect, transition, at tugon kapag pinindot ang card</string>
     <string name="core_api_key_label">API key</string>
     <string name="core_app">APP</string>
-    <string name="core_app_up_to_date">Updated na ang LEVYRA</string>
-    <string name="core_app_update_available">Available na ang LEVYRA {version}</string>
+    <string name="core_app_up_to_date">Updated na ang AURALIS</string>
+    <string name="core_app_update_available">Available na ang AURALIS {version}</string>
     <string name="core_app_update_check_failed">Hindi ma-check ang mga update</string>
     <string name="core_artist_label">Artist</string>
     <string name="core_artist_profile_unavailable">Hindi available ang profile ng artist</string>
@@ -83,7 +83,7 @@
     <string name="core_audio_section_playback">Pag-playback</string>
     <string name="core_audio_section_quality">Kalidad ng streaming</string>
     <string name="core_audio_section_spatial">Spatial na tunog</string>
-    <string name="core_auto_eq_adjusted_notice">Na-interpolate ang gains at nilimitahan sa saklaw ng Levyra</string>
+    <string name="core_auto_eq_adjusted_notice">Na-interpolate ang gains at nilimitahan sa saklaw ng AURALIS</string>
     <string name="core_auto_eq_apply">Ilapat</string>
     <string name="core_auto_eq_catalog">Katalogo ng headphone</string>
     <string name="core_auto_eq_catalog_attribution">Mga sukat mula sa proyektong AutoEq (MIT)</string>
@@ -111,7 +111,7 @@
     <string name="core_bass_boost">Bass boost</string>
     <string name="core_battery_unrestricted">Walang limitasyong pag-play sa background</string>
     <string name="core_battery_unrestricted_active">Aktibo — hindi ihihinto ng system ang pag-play</string>
-    <string name="core_battery_unrestricted_subtitle">Ibukod ang Levyra sa battery optimization para tuloy ang musika kahit nakapatay ang screen</string>
+    <string name="core_battery_unrestricted_subtitle">Ibukod ang AURALIS sa battery optimization para tuloy ang musika kahit nakapatay ang screen</string>
     <string name="core_biography">Talambuhay</string>
     <string name="core_brightness">Liwanag</string>
     <string name="core_cancel">Kanselahin</string>
@@ -161,7 +161,7 @@
     <string name="core_collection_updated_today">Na-update ngayong araw</string>
     <string name="core_collection_workout">Enerhiya sa workout</string>
     <string name="core_collections_subtitle">Mga playlist na binuo ayon sa musikang gusto mo</string>
-    <string name="core_collections_title">Levyra Collections</string>
+    <string name="core_collections_title">AURALIS Collections</string>
     <string name="core_comments_disabled">Naka-off ang mga komento</string>
     <string name="core_comments_label">Mga komento</string>
     <string name="core_comments_overline">Pinag-uusapan</string>
@@ -233,7 +233,7 @@
     <string name="core_download_destination">I-save ang mga download sa</string>
     <string name="core_download_destination_private">Pribadong storage</string>
     <string name="core_download_destination_public">Music folder</string>
-    <string name="core_download_destination_subtitle">Pinapanatili ng pribadong storage ang mga ito sa loob ng Levyra. Ang Music folder ay nagse-save ng mga karaniwang audio file na mabubuksan ng ibang app.</string>
+    <string name="core_download_destination_subtitle">Pinapanatili ng pribadong storage ang mga ito sa loob ng AURALIS. Ang Music folder ay nagse-save ng mga karaniwang audio file na mabubuksan ng ibang app.</string>
     <string name="core_download_embed_artwork">Naka-embed na artwork</string>
     <string name="core_download_embed_artwork_subtitle">Ini-embed ang opisyal na artwork sa kanta</string>
     <string name="core_download_embed_metadata">Naka-embed na metadata</string>
@@ -245,12 +245,12 @@
     <string name="core_download_folder_organization_subtitle">Nagse-save ayon sa artist at album nang hindi dinodoble ang mga file</string>
     <string name="core_download_in_progress">Kasalukuyang nagda-download</string>
     <string name="core_download_location">Lokasyon ng download</string>
-    <string name="core_download_location_default">Music/Levyra (default)</string>
-    <string name="core_download_location_permission_failed">Hindi mapanatili ng Levyra ang write access sa folder na iyon</string>
+    <string name="core_download_location_default">Music/AURALIS (default)</string>
+    <string name="core_download_location_permission_failed">Hindi mapanatili ng AURALIS ang write access sa folder na iyon</string>
     <string name="core_download_location_reset">Gamitin ang default na folder</string>
-    <string name="core_download_location_reset_subtitle">I-save ang susunod na downloads sa Music/Levyra</string>
+    <string name="core_download_location_reset_subtitle">I-save ang susunod na downloads sa Music/AURALIS</string>
     <string name="core_download_location_subtitle">Pumili ng internal storage o folder sa SD card</string>
-    <string name="core_download_location_unavailable">Hindi available ang napiling folder — Music/Levyra ang gagamitin</string>
+    <string name="core_download_location_unavailable">Hindi available ang napiling folder — Music/AURALIS ang gagamitin</string>
     <string name="core_download_playlist">I-download ang playlist</string>
     <string name="core_download_preset_automatic">Awtomatiko</string>
     <string name="core_download_preset_data_saver">Pagtitipid ng data</string>
@@ -263,7 +263,7 @@
     <string name="core_download_speed_limit">Limitasyon sa bilis</string>
     <string name="core_download_speed_limit_subtitle">Nililimitahan ang paggamit ng network habang nagda-download</string>
     <string name="core_download_speed_unlimited">Walang limitasyon</string>
-    <string name="core_download_track_hint">I-tap ang download sa isang kanta para pakinggan ito offline sa Levyra.</string>
+    <string name="core_download_track_hint">I-tap ang download sa isang kanta para pakinggan ito offline sa AURALIS.</string>
     <string name="core_download_verify_file">Pagpapatunay ng file</string>
     <string name="core_download_verify_file_subtitle">Sinusuri ang lagda, laki at pagiging mabasa bago tapusin</string>
     <string name="core_downloaded">Na-download</string>
@@ -470,8 +470,8 @@
     <string name="core_latest_installed">Naka-install na ang pinakabagong bersyon</string>
     <string name="core_latest_version_ready">handa nang i-download</string>
     <string name="core_less_like_this">Mas kaunti pang ganito</string>
-    <string name="core_levyra_mix">Levyra Mix</string>
-    <string name="core_levyra_selection">Levyra Selection</string>
+    <string name="core_levyra_mix">AURALIS Mix</string>
+    <string name="core_levyra_selection">AURALIS Selection</string>
     <string name="core_library">Library</string>
     <string name="core_library_sort_ascending">A hanggang Z</string>
     <string name="core_library_sort_by">Pagsunud-sunurin ayon sa</string>
@@ -506,9 +506,9 @@
     <string name="core_local_grant_permission">Payagan ang access</string>
     <string name="core_local_hide_folder">Itago ang folder na ito</string>
     <string name="core_local_on_device">Sa device</string>
-    <string name="core_local_on_device_subtitle">Ang musikang nasa teleponong ito, na iniindex ng Levyra.</string>
-    <string name="core_local_permission_required">Kailangan ng Levyra ng access sa audio files mo para buuin ang lokal na library.</string>
-    <string name="core_local_rebuild_levyra">Muling buuin ang mga download ng Levyra</string>
+    <string name="core_local_on_device_subtitle">Ang musikang nasa teleponong ito, na iniindex ng AURALIS.</string>
+    <string name="core_local_permission_required">Kailangan ng AURALIS ng access sa audio files mo para buuin ang lokal na library.</string>
+    <string name="core_local_rebuild_levyra">Muling buuin ang mga download ng AURALIS</string>
     <string name="core_local_scan_full">Buong scan</string>
     <string name="core_local_scan_quick">Mabilis na scan</string>
     <string name="core_local_scan_summary">%1$d bago · %2$d na-update · %3$d hindi available</string>
@@ -539,7 +539,7 @@
     <string name="core_local_tag_saved">Na-save ang mga tag</string>
     <string name="core_local_tag_saving">Sine-save…</string>
     <string name="core_local_tag_title">Pamagat</string>
-    <string name="core_local_tag_too_large">Masyadong malaki ang file na ito para ligtas na ma-edit ng Levyra ang mga tag nito.</string>
+    <string name="core_local_tag_too_large">Masyadong malaki ang file na ito para ligtas na ma-edit ng AURALIS ang mga tag nito.</string>
     <string name="core_local_tag_track">Track</string>
     <string name="core_local_tag_unsupported">Hindi available ang ligtas na pag-edit ng tag para sa format na ito.</string>
     <string name="core_local_tag_write_failed">Hindi maisulat ang mga tag na ito.</string>
@@ -618,7 +618,7 @@
     <string name="core_lyrics_studio_bg_blurred_artwork">Malabong cover art</string>
     <string name="core_lyrics_studio_bg_cinematic">Sinematikong kapaligiran</string>
     <string name="core_lyrics_studio_bg_gradient">Dinamikong gradient</string>
-    <string name="core_lyrics_studio_bg_original">Levyra Original</string>
+    <string name="core_lyrics_studio_bg_original">AURALIS Original</string>
     <string name="core_lyrics_studio_bg_solid">Payak na madilim</string>
     <string name="core_lyrics_studio_color_auto">Cover art</string>
     <string name="core_lyrics_studio_color_custom">Pasadya</string>
@@ -667,7 +667,7 @@
     <string name="core_lyrics_style_focus_desc">Binibigyang-diin ang aktibong linya gamit ang lalim</string>
     <string name="core_lyrics_style_minimal">Minimal</string>
     <string name="core_lyrics_style_minimal_desc">Malinis, nakagitna at walang sagabal</string>
-    <string name="core_lyrics_style_original">Levyra Original</string>
+    <string name="core_lyrics_style_original">AURALIS Original</string>
     <string name="core_lyrics_style_original_desc">Klasikong hitsura na may pinakamalawak na compatibility</string>
     <string name="core_lyrics_synced_status">Naka-sync</string>
     <string name="core_lyrics_translation_download_required">Hindi pa na-download ang wika ng pagsasalin · I-tap para makuha</string>
@@ -815,7 +815,7 @@
     <string name="core_offline_folder_access_mismatch">Piliin ang parehong folder kung saan na-save ang download na ito.</string>
     <string name="core_offline_home_downloads">Mga download</string>
     <string name="core_offline_home_favorites">Mga paborito</string>
-    <string name="core_offline_home_message">Ipinapakita ng Levyra ang musikang naka-save sa device na ito.</string>
+    <string name="core_offline_home_message">Ipinapakita ng AURALIS ang musikang naka-save sa device na ito.</string>
     <string name="core_offline_home_playlists">Mga offline na playlist</string>
     <string name="core_offline_home_recent">Kamakailang pinatugtog</string>
     <string name="core_offline_home_retry">Subukan ulit</string>
@@ -877,12 +877,12 @@
     <string name="core_player_deck_ember_hint">Liwanag ng cover, waveform na seek bar at malaking play button.</string>
     <string name="core_player_deck_expressive">Bloom</string>
     <string name="core_player_deck_expressive_hint">Material 3 Expressive.</string>
-    <string name="core_player_deck_flow">Levyra Flow</string>
+    <string name="core_player_deck_flow">AURALIS Flow</string>
     <string name="core_player_deck_flow_hint">Cover, ilaw at kontrol sa iisang dumadaloy na surface.</string>
     <string name="core_player_deck_folio">Material</string>
     <string name="core_player_deck_folio_hint">Hugis na cover at matatapang na tonal na kontrol.</string>
     <string name="core_player_deck_immersive_hint">Kumikinang na cover, simpleng controls.</string>
-    <string name="core_player_deck_landscape_note">Video, radio at landscape ay gumagamit ng Levyra.</string>
+    <string name="core_player_deck_landscape_note">Video, radio at landscape ay gumagamit ng AURALIS.</string>
     <string name="core_player_deck_pulse">Late Night</string>
     <string name="core_player_deck_pulse_hint">Live audio pulse.</string>
     <string name="core_player_deck_stack">Stack</string>
@@ -989,7 +989,7 @@
     <string name="core_queue_space_default_name">Kasalukuyan</string>
     <string name="core_queue_space_delete">Tanggalin ang pila</string>
     <string name="core_queue_space_delete_confirm">Tanggalin ang pilang ito? Nananatili sa library ang mga kanta.</string>
-    <string name="core_queue_space_delete_last">Laging may isang pila ang Levyra. Alisan na lang ng laman.</string>
+    <string name="core_queue_space_delete_last">Laging may isang pila ang AURALIS. Alisan na lang ng laman.</string>
     <string name="core_queue_space_duplicate">Kopyahin ang pila</string>
     <string name="core_queue_space_empty">Wala pa ring laman</string>
     <string name="core_queue_space_name_hint">Pangalan ng pila</string>
@@ -1018,14 +1018,14 @@
     <string name="core_recap_unit_days">d</string>
     <string name="core_recap_unit_hours">oras</string>
     <string name="core_recap_unit_minutes">m</string>
-    <string name="core_receipt_caption">Ang resibo ng pakikinig ko sa Levyra</string>
+    <string name="core_receipt_caption">Ang resibo ng pakikinig ko sa AURALIS</string>
     <string name="core_receipt_empty">Makinig ng ilang kanta sa panahong ito para ma-print ang resibo mo.</string>
     <string name="core_receipt_entry_subtitle">Gawing card na sulit ibahagi ang panahong ito</string>
     <string name="core_receipt_entry_title">Ang resibo ng pakikinig mo</string>
     <string name="core_receipt_minutes_listened">MINUTONG NAPAKINGGAN</string>
     <string name="core_receipt_preview_description">Preview ng resibo ng pakikinig</string>
     <string name="core_receipt_save_failed">Hindi na-save ang larawan. Subukan muli.</string>
-    <string name="core_receipt_saved">Na-save sa Pictures/Levyra</string>
+    <string name="core_receipt_saved">Na-save sa Pictures/AURALIS</string>
     <string name="core_receipt_style_aurora">Aurora</string>
     <string name="core_receipt_style_noir">Noir</string>
     <string name="core_receipt_style_paper">Papel</string>
@@ -1034,8 +1034,8 @@
     <string name="core_recent">Kamakailang nahanap</string>
     <string name="core_recent_searches">Mga kamakailang paghahanap</string>
     <string name="core_recognition_cancel_action">Kanselahin</string>
-    <string name="core_recognition_catalog_match">Available sa Levyra</string>
-    <string name="core_recognition_catalog_missing">Wala sa katalogo ng Levyra</string>
+    <string name="core_recognition_catalog_match">Available sa AURALIS</string>
+    <string name="core_recognition_catalog_missing">Wala sa katalogo ng AURALIS</string>
     <string name="core_recognition_clear_history">I-clear ang kasaysayan</string>
     <string name="core_recognition_failed">Nabigo ang pagkilala</string>
     <string name="core_recognition_history_empty">Lalabas dito ang mga nakilalang kanta</string>
@@ -1067,7 +1067,7 @@
     <string name="core_relay_library_search">Search the library</string>
     <string name="core_relay_load_more">Load more</string>
     <string name="core_relay_nearby">Nearby devices</string>
-    <string name="core_relay_no_devices">No devices found. Open Levyra on another phone or computer connected to the same network.</string>
+    <string name="core_relay_no_devices">No devices found. Open AURALIS on another phone or computer connected to the same network.</string>
     <string name="core_relay_no_trusted">No paired devices yet.</string>
     <string name="core_relay_nothing_playing">Nothing playing</string>
     <string name="core_relay_notice_busy">{device} is answering another pairing request. Try again in a moment.</string>
@@ -1115,7 +1115,7 @@
     <string name="core_replay_highlight">Ritmo ng replay</string>
     <string name="core_restart_now">I-restart ngayon</string>
     <string name="core_restart_required_body">Na-save ang wika. I-restart ang app ngayon para malinis na ma-reload ang lahat ng screen.</string>
-    <string name="core_restart_required_title">I-restart ang LEVYRA?</string>
+    <string name="core_restart_required_title">I-restart ang AURALIS?</string>
     <string name="core_restore_backup">I-restore ang backup</string>
     <string name="core_restore_backup_subtitle">Beripikahin ang schema at checksum bago palitan ang lokal na data</string>
     <string name="core_resume_download">Ipagpatuloy ang download</string>
@@ -1139,7 +1139,7 @@
     <string name="core_settings">Mga Setting</string>
     <string name="core_settings_search_empty">Walang nahanap na setting</string>
     <string name="core_settings_search_placeholder">Maghanap sa Mga Setting</string>
-    <string name="core_settings_subtitle">I-customize ang LEVYRA</string>
+    <string name="core_settings_subtitle">I-customize ang AURALIS</string>
     <string name="core_share">Ibahagi</string>
     <string name="core_share_diagnostics">Ibahagi ang diagnostics</string>
     <string name="core_share_lyrics">Ibahagi ang lyrics</string>
@@ -1157,7 +1157,7 @@
     <string name="core_share_lyrics_style_minimal">Minimal</string>
     <string name="core_share_lyrics_text_original">Orihinal</string>
     <string name="core_share_lyrics_text_translation">Salin</string>
-    <string name="core_share_playlist">Ibahagi ang Levyra playlist</string>
+    <string name="core_share_playlist">Ibahagi ang AURALIS playlist</string>
     <string name="core_share_song">Ibahagi ang kanta</string>
     <string name="core_share_verses">Ibahagi</string>
     <string name="core_share_via">Ibahagi gamit ang</string>
@@ -1256,8 +1256,8 @@
     <string name="core_theme_accent_yellow">Dilaw</string>
     <string name="core_theme_studio">Theme Studio</string>
     <string name="core_theme_studio_preview">Preview</string>
-    <string name="core_theme_studio_subtitle">Isang preset ang humuhubog sa kulay ng buong Levyra</string>
-    <string name="core_theme_subtitle">Piliin ang hitsura ng LEVYRA</string>
+    <string name="core_theme_studio_subtitle">Isang preset ang humuhubog sa kulay ng buong AURALIS</string>
+    <string name="core_theme_subtitle">Piliin ang hitsura ng AURALIS</string>
     <string name="core_themes">Mga tema</string>
     <string name="core_timer">Timer</string>
     <string name="core_top50_charts">Top 50 charts</string>
@@ -1297,7 +1297,7 @@
     <string name="core_vault_backup_frequency">Dalas</string>
     <string name="core_vault_backup_location">Lokasyon ng backup</string>
     <string name="core_vault_backup_location_internal">Gamitin ang internal storage</string>
-    <string name="core_vault_backup_location_internal_subtitle">Bumalik sa internal na folder ng Levyra</string>
+    <string name="core_vault_backup_location_internal_subtitle">Bumalik sa internal na folder ng AURALIS</string>
     <string name="core_vault_backup_location_saf_selected">Folder na pinili gamit ang system picker</string>
     <string name="core_vault_backup_location_subtitle">Piliin kung saan ise-save ang mga awtomatikong backup</string>
     <string name="core_vault_backup_monthly">Buwan-buwan</string>
@@ -1321,8 +1321,8 @@
     <string name="core_vault_restore_preview_created">Ginawa</string>
     <string name="core_vault_restore_preview_incompatible">Hindi tugma ang backup sa bersyong ito</string>
     <string name="core_vault_restore_preview_size">Laki</string>
-    <string name="core_vault_restore_preview_title">I-restore ang Levyra</string>
-    <string name="core_vault_restore_preview_version">Bersyon ng Levyra</string>
+    <string name="core_vault_restore_preview_title">I-restore ang AURALIS</string>
+    <string name="core_vault_restore_preview_version">Bersyon ng AURALIS</string>
     <string name="core_vault_screen_title">Backup at pag-restore</string>
     <string name="core_vault_subtitle">Pinoprotektahan ang mga playlist, paborito, history at setting</string>
     <string name="core_version_label">Bersyon</string>
@@ -1341,7 +1341,7 @@
     <string name="core_visual_performance_auto">Auto</string>
     <string name="core_visual_performance_auto_subtitle">Mas magaang effect kapag naka-battery saver o kulang ang memory</string>
     <string name="core_visual_performance_full">Buo</string>
-    <string name="core_visual_performance_full_subtitle">Lahat ng effect, ang karaniwang itsura ng Levyra</string>
+    <string name="core_visual_performance_full_subtitle">Lahat ng effect, ang karaniwang itsura ng AURALIS</string>
     <string name="core_visual_performance_smooth">Magaan</string>
     <string name="core_visual_performance_smooth_subtitle">Mas magaang effect, parehong mga feature</string>
     <string name="core_voice">Boses</string>
@@ -1379,7 +1379,7 @@
     <string name="core_your_sound_subtitle">Kung paano ka talaga nakikinig</string>
     <!-- Runtime messages, states and units -->
     <string name="core_app_font">Font ng app</string>
-    <string name="core_app_font_subtitle">Piliin ang font na gagamitin sa buong Levyra</string>
+    <string name="core_app_font_subtitle">Piliin ang font na gagamitin sa buong AURALIS</string>
     <string name="core_audio_efficiency_title">Kahusayan ng audio</string>
     <string name="core_audio_efficiency_subtitle">Gumagamit ng hardware audio offload kapag sinusuportahan ito ng device at ng kasalukuyang audio settings.</string>
     <string name="core_audio_efficiency_automatic">Awtomatiko</string>
@@ -1421,7 +1421,7 @@
     <string name="player_deck_short_cinema">Cinema</string>
     <string name="player_deck_short_ember">Ember</string>
     <string name="player_deck_short_expressive">Bloom</string>
-    <string name="player_deck_short_flow">Levyra Flow</string>
+    <string name="player_deck_short_flow">AURALIS Flow</string>
     <string name="player_deck_short_folio">Material</string>
     <string name="player_deck_short_immersive">Apple</string>
     <string name="player_deck_short_pulse">Late Night</string>
