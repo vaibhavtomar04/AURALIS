@@ -103,7 +103,7 @@ import androidx.compose.runtime.snapshotFlow
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.flow.collectLatest
 
-private val MiniPlayerCardBase = PlayerDarkSurface
+private val MiniPlayerCardBase = AuralisColors.Surface
 internal val MiniPlayerToggleRing = 54.dp
 internal val MiniPlayerRingStroke = 3.dp
 private val MiniPlayerRingClearance = 4.dp

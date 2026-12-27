@@ -37,45 +37,45 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.luc4n3x.levyra.desktop.core.model.ThemeMode
 
-private val LevyraCyan = Color(0xFF2997FF)
-private val LevyraViolet = Color(0xFF818CF8)
-private val LevyraPink = Color(0xFFEC4899)
-private val LevyraDeepBlue = Color(0xFF030303)
+private val AuralisEmerald = Color(0xFF19C37D)
+private val AuralisEmeraldDeep = Color(0xFF129760)
+private val AuralisCopper = Color(0xFFC58B60)
+private val AuralisBackground = Color(0xFF090B0A)
 
 private val DarkColors = darkColorScheme(
-    primary = LevyraCyan,
-    onPrimary = Color(0xFF030303),
-    primaryContainer = Color(0xFF0B3A66),
-    onPrimaryContainer = Color(0xFFD3E6FF),
-    secondary = Color(0xFF98CFEA),
-    onSecondary = Color(0xFF00344A),
-    secondaryContainer = Color(0xFF1B2733),
-    onSecondaryContainer = Color(0xFFD7ECF8),
-    tertiary = LevyraViolet,
-    onTertiary = Color(0xFF030303),
-    tertiaryContainer = Color(0xFF2A2D52),
-    onTertiaryContainer = Color(0xFFE0E2FF),
-    background = Color(0xFF0B0B0C),
-    onBackground = Color(0xFFF5F5F7),
-    surface = Color(0xFF0B0B0C),
-    onSurface = Color(0xFFF5F5F7),
-    surfaceVariant = Color(0xFF1D1D1F),
-    onSurfaceVariant = Color(0xFF98989F),
+    primary = AuralisEmerald,
+    onPrimary = AuralisBackground,
+    primaryContainer = Color(0xFF1D2E25),
+    onPrimaryContainer = Color(0xFFF4F6F3),
+    secondary = AuralisCopper,
+    onSecondary = AuralisBackground,
+    secondaryContainer = Color(0xFF261E18),
+    onSecondaryContainer = Color(0xFFF4F6F3),
+    tertiary = AuralisCopper,
+    onTertiary = AuralisBackground,
+    tertiaryContainer = Color(0xFF261E18),
+    onTertiaryContainer = Color(0xFFC58B60),
+    background = AuralisBackground,
+    onBackground = Color(0xFFF4F6F3),
+    surface = Color(0xFF111613),
+    onSurface = Color(0xFFF4F6F3),
+    surfaceVariant = Color(0xFF19211C),
+    onSurfaceVariant = Color(0xFFA0AAA2),
     surfaceTint = Color.Transparent,
-    surfaceDim = Color(0xFF030303),
-    surfaceBright = Color(0xFF2D2D2F),
-    surfaceContainerLowest = Color(0xFF0F1418),
-    surfaceContainerLow = Color(0xFF141416),
-    surfaceContainer = Color(0xFF1A1A1C),
-    surfaceContainerHigh = Color(0xFF242426),
-    surfaceContainerHighest = Color(0xFF2E2E31),
-    inverseSurface = Color(0xFFF5F5F7),
-    inverseOnSurface = Color(0xFF0A0A0A),
-    inversePrimary = Color(0xFF0066CC),
-    outline = Color(0x33FFFFFF),
-    outlineVariant = Color(0x1AFFFFFF),
-    error = Color(0xFFFF6B7A),
-    onError = Color(0xFF030303),
+    surfaceDim = AuralisBackground,
+    surfaceBright = Color(0xFF2A3830),
+    surfaceContainerLowest = AuralisBackground,
+    surfaceContainerLow = Color(0xFF111613),
+    surfaceContainer = Color(0xFF19211C),
+    surfaceContainerHigh = Color(0xFF222D26),
+    surfaceContainerHighest = Color(0xFF2A3830),
+    inverseSurface = Color(0xFFF4F6F3),
+    inverseOnSurface = AuralisBackground,
+    inversePrimary = AuralisEmeraldDeep,
+    outline = Color(0x26A0AAA2),
+    outlineVariant = Color(0x4019C37D),
+    error = Color(0xFFE05D5D),
+    onError = AuralisBackground,
     errorContainer = Color(0xFF4A1620),
     onErrorContainer = Color(0xFFFFD9DE)
 )
@@ -109,7 +109,7 @@ private val LightColors = lightColorScheme(
     surfaceContainerHighest = Color(0xFFDDDDE2),
     inverseSurface = Color(0xFF1D1D1F),
     inverseOnSurface = Color(0xFFF5F5F7),
-    inversePrimary = LevyraCyan,
+    inversePrimary = AuralisEmerald,
     outline = Color(0x29000000),
     outlineVariant = Color(0x14000000),
     error = Color(0xFFBA1A2B),
@@ -156,10 +156,10 @@ private val LevyraShapes = Shapes(
 )
 
 object LevyraBrand {
-    val cyan: Color get() = LevyraCyan
-    val violet: Color get() = LevyraViolet
-    val pink: Color get() = LevyraPink
-    val deepBlue: Color get() = LevyraDeepBlue
+    val cyan: Color get() = AuralisEmerald
+    val violet: Color get() = AuralisCopper
+    val pink: Color get() = AuralisCopper
+    val deepBlue: Color get() = AuralisBackground
     val soft: Color = Color(0xFF98CFEA)
     val onSoft: Color = Color(0xFF00344A)
 }
@@ -229,7 +229,7 @@ object LevyraMotion {
     }
 }
 
-val LocalAccentColor = compositionLocalOf { LevyraCyan }
+val LocalAccentColor = compositionLocalOf { AuralisEmerald }
 
 @Composable
 fun LevyraTheme(themeMode: ThemeMode, content: @Composable () -> Unit) {

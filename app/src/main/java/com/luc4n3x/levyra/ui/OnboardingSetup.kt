@@ -975,7 +975,7 @@ private fun SetupAppearanceStage(
     accent: Color,
     onLight: (Boolean) -> Unit
 ) {
-    val darkPalette = remember { LevyraThemes.byId(LevyraThemes.LEVYRA_AURA) }
+    val darkPalette = remember { LevyraThemes.byId(LevyraThemes.AURALIS) }
     val lightPalette = remember { LevyraThemes.byId(LevyraThemes.FROST) }
     Column(
         modifier = Modifier

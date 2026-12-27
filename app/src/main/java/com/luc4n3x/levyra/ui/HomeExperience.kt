@@ -135,10 +135,15 @@ private fun DefaultPageGlow(isLight: Boolean, modifier: Modifier) {
         Box(modifier.fillMaxSize().background(homeCanvasColor(true)))
         return
     }
-    Box(modifier.fillMaxSize().background(DefaultPageCanvasDark))
+    Box(
+        modifier
+            .fillMaxSize()
+            .background(DefaultPageCanvasDark)
+            .background(com.luc4n3x.levyra.ui.theme.AuralisGradients.atmosphere())
+    )
 }
 
-private val DefaultPageCanvasDark = Color(0xFF131619)
+private val DefaultPageCanvasDark = com.luc4n3x.levyra.ui.theme.AuralisColors.BackgroundPrimary
 
 private fun DrawScope.drawHomeBackdrop(
     canvas: Color,

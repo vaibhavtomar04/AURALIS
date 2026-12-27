@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle atmosphere ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2A3A31"
+        android:strokeWidth="2"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z" />
+    <!-- Stylized AURALIS 'A' + soundwave arc in Deep Emerald -->
+    <path
+        android:fillColor="#19C37D"
+        android:pathData="M54,28 L33,74 L42,74 L54,46 L66,74 L75,74 Z" />
+    <!-- Warm Muted Copper acoustic crossbar / pulse -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C58B60"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M42,61 Q54,53 66,61" />
+    <!-- Center resonance dot -->
+    <path
+        android:fillColor="#F4F6F3"
+        android:pathData="M54,67 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+</vector>

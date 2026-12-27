@@ -84,9 +84,13 @@ internal fun QuickSearchChip(label: String, onClick: () -> Unit) {
 
 @Composable
 private fun DefaultQuickSearchPill(label: String, shape: RoundedCornerShape) {
-    val accent = com.luc4n3x.levyra.ui.components.levyraUtilityColors(com.luc4n3x.levyra.ui.components.LevyraUtilitySeed).accent
-    val fill = if (LevyraIsLight) Color.White.copy(alpha = 0.62f) else Color.White.copy(alpha = 0.06f)
-    val edge = if (LevyraIsLight) Color(0x1F11131F) else Color.White.copy(alpha = 0.12f)
+    val accent = if (LevyraIsLight) {
+        com.luc4n3x.levyra.ui.components.levyraUtilityColors(com.luc4n3x.levyra.ui.components.LevyraUtilitySeed).accent
+    } else {
+        AuralisColors.Emerald
+    }
+    val fill = if (LevyraIsLight) Color.White.copy(alpha = 0.62f) else AuralisColors.Surface
+    val edge = if (LevyraIsLight) Color(0x1F11131F) else AuralisColors.OutlineSubtle
     Row(
         modifier = Modifier
             .heightIn(min = 36.dp)

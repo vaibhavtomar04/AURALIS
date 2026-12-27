@@ -10,8 +10,8 @@ import java.nio.file.Path
 import java.util.Locale
 
 internal object DesktopProtocolRegistrar {
-    private const val SCHEME = "levyra"
-    private const val REGISTRY_KEY = "HKCU\\Software\\Classes\\$SCHEME"
+    private const val PRIMARY_SCHEME = "auralis"
+    private const val LEGACY_SCHEME = "levyra"
 
     fun register() {
         if (DesktopPlatform.isLinux) {
@@ -20,13 +20,19 @@ internal object DesktopProtocolRegistrar {
         }
         if (!isWindows()) return
         val executable = resolveExecutable() ?: return
-        val current = queryDefault("$REGISTRY_KEY\\shell\\open\\command")
+        registerWindowsScheme(PRIMARY_SCHEME, "URL:AURALIS Protocol", executable)
+        registerWindowsScheme(LEGACY_SCHEME, "URL:AURALIS Legacy Protocol", executable)
+    }
+
+    private fun registerWindowsScheme(scheme: String, label: String, executable: String) {
+        val registryKey = "HKCU\\Software\\Classes\\$scheme"
+        val current = queryDefault("$registryKey\\shell\\open\\command")
         if (current?.contains(executable, ignoreCase = true) == true) return
 
-        addDefault(REGISTRY_KEY, "URL:Levyra Protocol")
-        addValue(REGISTRY_KEY, "URL Protocol", "")
-        addDefault("$REGISTRY_KEY\\DefaultIcon", "\"$executable\",0")
-        addDefault("$REGISTRY_KEY\\shell\\open\\command", "\"$executable\" \"%1\"")
+        addDefault(registryKey, label)
+        addValue(registryKey, "URL Protocol", "")
+        addDefault("$registryKey\\DefaultIcon", "\"$executable\",0")
+        addDefault("$registryKey\\shell\\open\\command", "\"$executable\" \"%1\"")
     }
 
     fun resolveExecutable(): String? {
@@ -40,8 +46,10 @@ internal object DesktopProtocolRegistrar {
         val runtime = generateSequence(Path.of(javaHome)) { it.parent }
             .firstOrNull { it.fileName?.toString().equals("runtime", ignoreCase = true) }
         val appDirectory = runtime?.parent ?: return null
-        val executable = appDirectory.resolve("Levyra.exe")
-        return executable.takeIf(Files::isRegularFile)?.toString()
+        val auralisExe = appDirectory.resolve("AURALIS.exe")
+        if (Files.isRegularFile(auralisExe)) return auralisExe.toString()
+        val legacyExe = appDirectory.resolve("Levyra.exe")
+        return legacyExe.takeIf(Files::isRegularFile)?.toString()
     }
 
     private fun addDefault(key: String, data: String) {
@@ -82,6 +90,7 @@ internal object DesktopProtocolRegistrar {
 internal object DesktopLinkRouter {
     fun launchPayload(args: Array<String>): String = args.firstOrNull { argument ->
         argument.startsWith("levyra://", ignoreCase = true) ||
+            argument.startsWith("auralis://", ignoreCase = true) ||
             argument.startsWith("https://", ignoreCase = true) ||
             argument.startsWith("http://", ignoreCase = true)
     }.orEmpty()
@@ -106,7 +115,7 @@ internal object DesktopLinkRouter {
         val uri = runCatching { URI(clean) }.getOrNull() ?: return null
         val scheme = uri.scheme.orEmpty().lowercase(Locale.ROOT)
 
-        if (scheme == "levyra") {
+        if (scheme == "levyra" || scheme == "auralis") {
             val host = uri.host.orEmpty().lowercase(Locale.ROOT)
             val query = queryParameters(uri)
             return when (host) {

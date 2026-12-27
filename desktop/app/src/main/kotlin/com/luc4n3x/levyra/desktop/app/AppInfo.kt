@@ -3,6 +3,11 @@ package com.luc4n3x.levyra.desktop.app
 import java.util.Properties
 
 object AppInfo {
+    const val APP_NAME = "AURALIS"
+    const val TAGLINE = "Your Music. Your Atmosphere."
+    const val LICENSE_LABEL = "GNU GPL v3.0"
+    const val ATTRIBUTION = "Based on Levyra by LUC4N3X"
+
     fun version(): String {
         val packaged = System.getProperty("jpackage.app-version").orEmpty().trim()
         if (packaged.isNotBlank()) return packaged

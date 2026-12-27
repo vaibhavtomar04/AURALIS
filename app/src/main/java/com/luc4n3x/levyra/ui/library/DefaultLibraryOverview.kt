@@ -536,7 +536,7 @@ private const val LibraryVinylGrooveAlpha = 0.32f
 private const val LibraryVinylLabelAlpha = 0.85f
 private val LibraryVinylGrooves = floatArrayOf(0.92f, 0.82f, 0.72f, 0.62f)
 private const val LibraryVinylLabel = 0.6f
-private val LibraryVinylBase = Color(0xFF0E1216)
+private val LibraryVinylBase = com.luc4n3x.levyra.ui.theme.AuralisColors.BackgroundPrimary
 
 private val ColorScheme.libraryTonalDetail: Color
     get() = lerp(onSurfaceVariant, onSurface, 0.35f)

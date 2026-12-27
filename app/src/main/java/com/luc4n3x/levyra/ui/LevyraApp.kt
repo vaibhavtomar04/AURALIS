@@ -3268,7 +3268,7 @@ fun LevyraApp(
                         onYoutubeMusicCookie = youtubeMusicViewModel::acceptCookie,
                         onCancelYoutubeMusicLogin = youtubeMusicViewModel::cancelLogin,
                         onAppearance = { light ->
-                            viewModel.setThemePreset(if (light) LevyraThemes.FROST else LevyraThemes.LEVYRA_AURA)
+                            viewModel.setThemePreset(if (light) LevyraThemes.FROST else LevyraThemes.AURALIS)
                         },
                         onDone = viewModel::completeOnboarding
                     )
@@ -20459,102 +20459,7 @@ private fun LastFmIntegrationSection(
 
 @Composable
 private fun SettingsHubFooter(onExitApplication: () -> Unit) {
-    val strings = LocalLevyraStrings.current
-    val context = LocalContext.current
-    val footerVersion = BuildConfig.VERSION_NAME.removeSuffix("-pr-diagnostics")
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(top = 24.dp, bottom = 12.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        TextButton(onClick = onExitApplication) {
-            Text(com.luc4n3x.levyra.ui.i18n.settingsFooterExitApplication(strings.code))
-        }
-        Box(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(Dp.Hairline)
-                .background(LevyraAdaptiveHairline)
-        )
-        Spacer(modifier = Modifier.height(18.dp))
-        Text(
-            "LEVYRA $footerVersion",
-            color = LevyraMuted.copy(alpha = 0.86f),
-            fontSize = 11.sp,
-            fontWeight = FontWeight.Black,
-            letterSpacing = 2.sp
-        )
-        Spacer(modifier = Modifier.height(13.dp))
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.Center
-        ) {
-            Text(
-                "${strings.madeWithBy} ",
-                color = LevyraMuted,
-                fontSize = 13.sp,
-                fontWeight = FontWeight.Medium
-            )
-            AsyncImage(
-                model = "https://github.com/LUC4N3X.png",
-                contentDescription = "LUC4N3X",
-                modifier = Modifier
-                    .size(24.dp)
-                    .clip(CircleShape)
-                    .border(1.dp, LevyraCyan.copy(alpha = 0.32f), CircleShape)
-            )
-            Spacer(modifier = Modifier.width(8.dp))
-            Text(
-                "LUC4N3X",
-                color = LevyraText,
-                fontSize = 14.sp,
-                fontWeight = FontWeight.Black,
-                letterSpacing = 0.3.sp
-            )
-        }
-        Spacer(modifier = Modifier.height(12.dp))
-        SupportLevyraSettingsLink(
-            languageCode = strings.code,
-            modifier = Modifier.fillMaxWidth()
-        )
-        com.luc4n3x.levyra.ui.support.SupportDonationSettingsCard(
-            languageCode = strings.code,
-            modifier = Modifier.fillMaxWidth()
-        )
-        Row(
-            modifier = Modifier
-                .heightIn(min = 48.dp)
-                .clickable {
-                    runCatching {
-                        context.startActivity(
-                            Intent(
-                                Intent.ACTION_VIEW,
-                                Uri.parse("https://github.com/LUC4N3X/Levyra-deepsound/blob/main/docs/legal/LEGAL.md")
-                            )
-                        )
-                    }
-                }
-                .padding(horizontal = 12.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.Center
-        ) {
-            Icon(
-                imageVector = Icons.Rounded.Info,
-                contentDescription = null,
-                tint = LevyraMuted.copy(alpha = 0.68f),
-                modifier = Modifier.size(15.dp)
-            )
-            Spacer(modifier = Modifier.width(6.dp))
-            Text(
-                text = strings.legalInformation,
-                color = LevyraMuted.copy(alpha = 0.72f),
-                fontSize = 11.sp,
-                fontWeight = FontWeight.Medium,
-                textAlign = TextAlign.Center
-            )
-        }
-    }
+    com.luc4n3x.levyra.ui.settings.AboutAuralisFooter(onExitApplication = onExitApplication)
 }
 
 private data class SettingsCategoryMeta(

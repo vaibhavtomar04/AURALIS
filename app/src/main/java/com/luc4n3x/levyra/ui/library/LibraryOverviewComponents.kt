@@ -354,7 +354,7 @@ internal fun SmartCollectionGrid(
             title = strings.pulsePlays,
             detail = strings.formatTrackCount(mostPlayed.size),
             icon = Icons.Rounded.Replay,
-            accent = Color(0xFFFFC857),
+            accent = com.luc4n3x.levyra.ui.theme.AuralisColors.Copper,
             tracks = mostPlayed,
             onClick = { onOpenCollection(SMART_COLLECTION_MOST_PLAYED) }
         )
@@ -414,7 +414,7 @@ private fun smartCollectionStyle(collectionId: String): SmartCollectionStyle {
         SMART_COLLECTION_MOST_PLAYED -> SmartCollectionStyle(
             title = strings.pulsePlays,
             subtitle = strings.pulseSubtitle,
-            accent = Color(0xFFFFC857),
+            accent = com.luc4n3x.levyra.ui.theme.AuralisColors.Copper,
             icon = Icons.Rounded.Replay
         )
         else -> SmartCollectionStyle(

@@ -77,8 +77,18 @@ object LevyraLaunchActions {
             intent.removeExtra(EXTRA_ARTIST)
         }
         val jamLink = intent.takeIf { it.action == Intent.ACTION_VIEW }?.data
-            ?.takeIf { it.scheme.equals("levyra", ignoreCase = true) && it.host.equals("jam", ignoreCase = true) }
+            ?.takeIf {
+                (it.scheme.equals("levyra", ignoreCase = true) || it.scheme.equals("auralis", ignoreCase = true)) &&
+                    it.host.equals("jam", ignoreCase = true)
+            }
             ?.toString()
+            ?.let { raw ->
+                if (raw.startsWith("auralis://", ignoreCase = true)) {
+                    "levyra://" + raw.substring("auralis://".length)
+                } else {
+                    raw
+                }
+            }
         if (jamLink != null && JamSessionCode.parse(jamLink) != null) {
             pendingJamCode.value = jamLink
             intent.setDataAndType(null, null)

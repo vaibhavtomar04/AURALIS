@@ -127,15 +127,15 @@ object LevyraPlayerDesign {
     fun <T> standardTween(durationMillis: Int = 220): TweenSpec<T> =
         LevyraMotion.standard(durationMillis)
 
-    val GlassFill: Color = Color.White.copy(alpha = 0.08f)
-    val GlassFillStrong: Color = Color.White.copy(alpha = 0.14f)
-    val GlassFillSunken: Color = Color.Black.copy(alpha = 0.32f)
-    val GlassBorderTop: Color = Color.White.copy(alpha = 0.14f)
-    val GlassBorderBottom: Color = Color.White.copy(alpha = 0.06f)
+    val GlassFill: Color = AuralisColors.Surface.copy(alpha = 0.72f)
+    val GlassFillStrong: Color = AuralisColors.SurfaceElevated.copy(alpha = 0.84f)
+    val GlassFillSunken: Color = AuralisColors.BackgroundPrimary.copy(alpha = 0.44f)
+    val GlassBorderTop: Color = AuralisColors.TextSecondary.copy(alpha = 0.18f)
+    val GlassBorderBottom: Color = AuralisColors.TextSecondary.copy(alpha = 0.08f)
 
-    val TextPrimary: Color = Color.White
-    val TextSecondary: Color = Color.White.copy(alpha = 0.70f)
-    val TextTertiary: Color = Color.White.copy(alpha = 0.48f)
-    val TrackInactive: Color = Color.White.copy(alpha = 0.18f)
-    val TrackBuffered: Color = Color.White.copy(alpha = 0.32f)
+    val TextPrimary: Color = AuralisColors.TextPrimary
+    val TextSecondary: Color = AuralisColors.TextSecondary
+    val TextTertiary: Color = AuralisColors.TextTertiary
+    val TrackInactive: Color = AuralisColors.TextSecondary.copy(alpha = 0.22f)
+    val TrackBuffered: Color = AuralisColors.TextSecondary.copy(alpha = 0.38f)
 }

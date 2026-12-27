@@ -40,6 +40,7 @@ data class LevyraPalette(
 )
 
 object LevyraThemes {
+    const val AURALIS = AuralisPaletteId
     const val COSMIC = "cosmic"
     const val AMOLED = "amoled"
     const val NEON_CYAN = "neon_cyan"
@@ -59,6 +60,27 @@ object LevyraThemes {
     const val EDITORIAL = "editorial"
 
     private const val LEGACY_APPLE_MUSIC = "apple_music"
+
+    val auralis = LevyraPalette(
+        id = AURALIS,
+        label = "AURALIS",
+        emoji = "◆",
+        isLight = false,
+        followsCover = false,
+        followsMood = false,
+        black = AuralisColors.BackgroundPrimary,
+        ink = AuralisColors.BackgroundSecondary,
+        panel = AuralisColors.Surface,
+        panelSoft = AuralisColors.SurfaceElevated,
+        cyan = AuralisColors.Emerald,
+        blue = AuralisColors.EmeraldDeep,
+        violet = AuralisColors.Copper,
+        pink = AuralisColors.Copper,
+        orange = AuralisColors.Copper,
+        text = AuralisColors.TextPrimary,
+        muted = AuralisColors.TextSecondary,
+        outline = AuralisColors.OutlineAccent
+    )
 
     val cosmic = LevyraPalette(
         id = COSMIC,
@@ -325,6 +347,7 @@ object LevyraThemes {
     )
 
     val presets: List<LevyraPalette> = listOf(
+        auralis,
         levyraAura,
         coverFlow,
         amoled,
@@ -359,9 +382,10 @@ object LevyraThemes {
     fun customTheme(id: String): LevyraCustomTheme? = customThemes.firstOrNull { it.id == id }
 
     fun byId(id: String): LevyraPalette = when {
+        id == AURALIS -> auralis
         id == LEVYRA_AURA || id == LEGACY_APPLE_MUSIC -> levyraAura
-        LevyraCustomTheme.isCustomId(id) -> customPalettes[id] ?: levyraAura
-        else -> presets.firstOrNull { it.id == id } ?: levyraAura
+        LevyraCustomTheme.isCustomId(id) -> customPalettes[id] ?: auralis
+        else -> presets.firstOrNull { it.id == id } ?: auralis
     }
 
     fun normalize(id: String): String = if (LevyraCustomTheme.isCustomId(id)) id else byId(id).id

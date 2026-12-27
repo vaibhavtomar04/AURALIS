@@ -169,6 +169,8 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="levyra" android:host="playlist" />
                 <data android:scheme="levyra" android:host="jam" />
+                <data android:scheme="auralis" android:host="playlist" />
+                <data android:scheme="auralis" android:host="jam" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />

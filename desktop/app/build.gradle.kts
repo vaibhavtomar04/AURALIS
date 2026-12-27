@@ -218,9 +218,9 @@ compose.desktop {
 
         nativeDistributions {
             targetFormats(TargetFormat.Msi, TargetFormat.Exe, TargetFormat.Deb, TargetFormat.Rpm, TargetFormat.Dmg)
-            packageName = "Levyra"
+            packageName = "AURALIS"
             packageVersion = levyraDesktopVersion.substringBefore('-').substringBefore('+')
-            description = "Levyra Desktop"
+            description = "AURALIS Desktop — Your Music. Your Atmosphere."
             copyright = "Copyright (c) LUC4N3X"
             vendor = "LUC4N3X"
             licenseFile.set(rootProject.file("packaging/windows/TERMS.txt"))
@@ -229,7 +229,7 @@ compose.desktop {
 
             linux {
                 iconFile.set(layout.projectDirectory.file("src/main/resources/icons/levyra.png"))
-                packageName = "levyra"
+                packageName = "auralis"
                 shortcut = true
                 menuGroup = "AudioVideo"
                 appCategory = "AudioVideo"
@@ -239,7 +239,7 @@ compose.desktop {
 
             macOS {
                 iconFile.set(rootProject.file("packaging/macos/levyra.icns"))
-                bundleID = "io.github.LUC4N3X.Levyra"
+                bundleID = "com.auralis.desktop"
                 appCategory = "public.app-category.music"
                 minimumSystemVersion = "11.0"
                 infoPlist {
@@ -251,6 +251,7 @@ compose.desktop {
                                 <string>io.github.LUC4N3X.Levyra</string>
                                 <key>CFBundleURLSchemes</key>
                                 <array>
+                                    <string>auralis</string>
                                     <string>levyra</string>
                                 </array>
                             </dict>
@@ -262,7 +263,7 @@ compose.desktop {
             windows {
                 iconFile.set(rootProject.file("packaging/windows/levyra.ico"))
                 menu = true
-                menuGroup = "Levyra"
+                menuGroup = "AURALIS"
                 shortcut = true
                 dirChooser = true
                 perUserInstall = true

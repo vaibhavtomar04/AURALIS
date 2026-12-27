@@ -233,12 +233,16 @@ private fun buildCrashReport(
 
 internal data class CrashIssueDraft(val url: String, val clipboard: String, val needsPaste: Boolean)
 
-internal fun crashIssueDraft(report: CrashReport): CrashIssueDraft {
+internal fun crashIssueDraft(
+    report: CrashReport,
+    issuesBaseUrl: String = "https://github.com/vaibhavtomar04/AURALIS/issues"
+): CrashIssueDraft {
     fun encode(value: String): String = URLEncoder.encode(value, "UTF-8")
     val words = supportCopy(report.presentation.language)
     val warning = "**${words.keepLogs}**\n\n"
     val body = warning + report.body
-    val base = "https://github.com/LUC4N3X/Levyra-deepsound/issues/new?template=&title=${encode(report.title.take(240))}&body="
+    if (issuesBaseUrl.isBlank()) return CrashIssueDraft("", body, true)
+    val base = "${issuesBaseUrl.trimEnd('/')}/new?template=&title=${encode(report.title.take(240))}&body="
     val complete = base + encode(body)
     if (complete.length <= 6_000) return CrashIssueDraft(complete, body, false)
     val diagnostics = report.body.substringAfter("## Logs or error details\n", report.body)

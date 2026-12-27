@@ -2,15 +2,15 @@
 <resources>
     <!-- Desktop-specific strings -->
     <string name="desktop_audio_output">Output device</string>
-    <string name="desktop_audio_output_body">Choose where Levyra sends audio</string>
+    <string name="desktop_audio_output_body">Choose where AURALIS sends audio</string>
     <string name="desktop_audio_output_empty">No device detected yet.</string>
     <string name="desktop_audio_output_refresh">Detect devices</string>
     <string name="desktop_audio_output_system_default">System default</string>
-    <string name="desktop_audio_output_unavailable">The selected device is unavailable. Levyra keeps playing on the system default until it returns.</string>
+    <string name="desktop_audio_output_unavailable">The selected device is unavailable. AURALIS keeps playing on the system default until it returns.</string>
     <string name="desktop_crossfade">Crossfade</string>
     <string name="desktop_crossfade_body">Overlap the end of a track with the start of the next one</string>
-    <string name="desktop_custom_title_bar">Levyra title bar</string>
-    <string name="desktop_custom_title_bar_body">Use Levyra\'s window bar instead of the system one</string>
+    <string name="desktop_custom_title_bar">AURALIS title bar</string>
+    <string name="desktop_custom_title_bar_body">Use AURALIS\'s window bar instead of the system one</string>
     <string name="desktop_equalizer_preset">Preset</string>
     <string name="desktop_equalizer_preset_acoustic">Acoustic</string>
     <string name="desktop_equalizer_preset_bass_boost">Bass boost</string>
@@ -23,7 +23,7 @@
     <string name="desktop_equalizer_preset_pop">Pop</string>
     <string name="desktop_equalizer_preset_rock">Rock</string>
     <string name="desktop_equalizer_preset_vocal">Vocal</string>
-    <string name="desktop_icon_studio_note">Also changes the window, taskbar and tray icon, the app shortcuts and the Levyra logo inside the app.</string>
+    <string name="desktop_icon_studio_note">Also changes the window, taskbar and tray icon, the app shortcuts and the AURALIS logo inside the app.</string>
     <string name="desktop_local_music">Local files</string>
     <string name="desktop_local_music_add_folder">Add folder</string>
     <string name="desktop_local_music_deep_scan">Deep rescan</string>
@@ -35,7 +35,7 @@
     <string name="desktop_local_music_scanning">Scanning</string>
     <string name="desktop_local_music_subtitle">The music stored on this computer</string>
     <string name="desktop_media_keys">Media keys</string>
-    <string name="desktop_media_keys_body">Control playback with the media keys while Levyra runs in the background</string>
+    <string name="desktop_media_keys_body">Control playback with the media keys while AURALIS runs in the background</string>
     <string name="desktop_mini_player">Mini player</string>
     <string name="desktop_playback_speed">Playback speed</string>
     <string name="desktop_playlist_export">Export playlist</string>
