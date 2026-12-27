@@ -157,7 +157,7 @@ val prepareComposeResources = tasks.register<Sync>("prepareComposeResources") {
     from(layout.projectDirectory.file("src/main/resources/icons/levyra_mark.png"))
     from(layout.projectDirectory.dir("src/main/launcher-icons"))
     from(layout.projectDirectory.file("../../app/src/main/res/drawable/levyra_logo.png"))
-    from(layout.projectDirectory.file("../../app/src/main/res/drawable-nodpi/onboarding_levyra_brand.webp"))
+    from(layout.projectDirectory.file("../../app/src/main/res/drawable/levyra_logo.png"))
     into(generatedComposeResources.map { it.dir("drawable") })
 }
 

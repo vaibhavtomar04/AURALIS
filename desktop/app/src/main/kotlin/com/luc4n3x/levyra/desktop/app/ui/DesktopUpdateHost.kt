@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.luc4n3x.levyra.desktop.app.generated.resources.Res
-import com.luc4n3x.levyra.desktop.app.generated.resources.onboarding_levyra_brand
+import com.luc4n3x.levyra.desktop.app.generated.resources.levyra_logo
 import com.luc4n3x.levyra.desktop.app.state.DesktopUpdateController
 import com.luc4n3x.levyra.desktop.app.state.DesktopUpdatePhase
 import com.luc4n3x.levyra.desktop.app.state.DesktopUpdateUiState
@@ -147,7 +147,7 @@ internal fun DesktopUpdateScreen(
         onLater = onLater,
         brandArt = {
             Image(
-                painterResource(Res.drawable.onboarding_levyra_brand),
+                painterResource(Res.drawable.levyra_logo),
                 contentDescription = "Levyra Deepsound",
                 modifier = it,
                 contentScale = ContentScale.Fit

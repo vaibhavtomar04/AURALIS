@@ -55,8 +55,8 @@ fun LevyraUpdateScreen(
         onLater = onLater,
         brandArt = { artModifier ->
             AsyncImage(
-                model = R.drawable.onboarding_levyra_brand,
-                contentDescription = "Levyra Deepsound",
+                model = R.drawable.levyra_logo,
+                contentDescription = "AURALIS",
                 contentScale = ContentScale.Fit,
                 modifier = artModifier.levyraLogoTint(darkSurface = true)
             )
