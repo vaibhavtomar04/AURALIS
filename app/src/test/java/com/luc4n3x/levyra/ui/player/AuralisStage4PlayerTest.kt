@@ -45,8 +45,8 @@ class AuralisStage4PlayerTest {
 
     @Test
     fun harmonizePlayerAccentsPreservesNonConflictingPair() {
-        val pair = harmonizePlayerAccents(AuralisColors.Emerald, AuralisColors.Copper)
+        val pair = harmonizePlayerAccents(AuralisColors.Emerald, Color(0xFF0A84FF))
         assertEquals(AuralisColors.Emerald, pair.primary)
-        assertEquals(AuralisColors.Copper, pair.secondary)
+        assertEquals(Color(0xFF0A84FF), pair.secondary)
     }
 }

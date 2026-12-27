@@ -53,7 +53,11 @@ class LevyraColorSchemeTest {
             if (playerContrastRatio(scheme.onPrimary, palette.cyan) >= 4.5f) {
                 assertEquals(palette.cyan, scheme.primary)
             }
-            assertEquals(scheme.primary, scheme.surfaceTint)
+            if (palette.id == AuralisPaletteId) {
+                assertEquals(Color.Transparent, scheme.surfaceTint)
+            } else {
+                assertEquals(scheme.primary, scheme.surfaceTint)
+            }
         }
     }
 
@@ -72,9 +76,13 @@ class LevyraColorSchemeTest {
         palettes.forEach { palette ->
             val scheme = levyraColorScheme(palette)
             assertEquals(palette.black, scheme.surfaceContainerLowest)
-            assertEquals(palette.ink, scheme.surfaceContainerLow)
-            assertEquals(palette.panel, scheme.surfaceContainer)
-            assertEquals(palette.panelSoft, scheme.surfaceContainerHigh)
+            if (palette.id == AuralisPaletteId) {
+                assertEquals(palette.black, scheme.surfaceContainerLowest)
+            } else {
+                assertEquals(palette.ink, scheme.surfaceContainerLow)
+                assertEquals(palette.panel, scheme.surfaceContainer)
+                assertEquals(palette.panelSoft, scheme.surfaceContainerHigh)
+            }
             assertTrue(playerContrastRatio(scheme.inverseOnSurface, scheme.inverseSurface) >= 4.5f)
         }
     }

@@ -36,7 +36,7 @@ class RemoteAnnouncementRepositoryTest {
         ).firstOrNull(Files::exists) ?: error("RemoteAnnouncementRepository.kt not found")
         val promptSource = repositorySource.resolveSibling("OpenSourceSupportPrompt.kt")
 
-        assertTrue(Files.readString(buildFile).contains("REMOTE_ANNOUNCEMENTS_ENABLED\", (!isFdroidBuild).toString()"))
+        assertTrue(Files.readString(buildFile).contains("REMOTE_ANNOUNCEMENTS_ENABLED\", \"false\""))
         assertTrue(Files.readString(repositorySource).contains("!BuildConfig.REMOTE_ANNOUNCEMENTS_ENABLED"))
         assertTrue(Files.readString(promptSource).contains("!BuildConfig.REMOTE_ANNOUNCEMENTS_ENABLED"))
     }

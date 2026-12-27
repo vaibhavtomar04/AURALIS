@@ -32,19 +32,19 @@ class LevyraCustomThemesTest {
 
     @Test
     fun defaultPresetStaysLevyraAura() {
-        assertEquals(LevyraThemes.LEVYRA_AURA, LevyraThemes.defaultPresetId)
-        assertEquals(LevyraThemes.levyraAura, LevyraThemes.byId(""))
-        assertEquals(LevyraThemes.LEVYRA_AURA, LevyraThemes.normalize("unknown"))
+        assertEquals(LevyraThemes.AURALIS, LevyraThemes.defaultPresetId)
+        assertEquals(LevyraThemes.auralis, LevyraThemes.byId(""))
+        assertEquals(LevyraThemes.AURALIS, LevyraThemes.normalize("unknown"))
     }
 
     @Test
     fun existingPresetsKeepTheirOrderAndNewOnesAreAppended() {
         val ids = LevyraThemes.presets.map { it.id }
         assertEquals(
-            listOf("levyra_aura", "cover_flow", "amoled", "frost", "ocean", "ember", "cosmic", "neon_cyan", "purple_glass", "minimal_white", "mood_flow"),
-            ids.take(11)
+            listOf("auralis", "levyra_aura", "cover_flow", "amoled", "frost", "ocean", "ember", "cosmic", "neon_cyan", "purple_glass", "minimal_white", "mood_flow"),
+            ids.take(12)
         )
-        assertEquals(listOf("midnight", "aurora", "pure_material", "velvet", "editorial"), ids.drop(11))
+        assertEquals(listOf("midnight", "aurora", "pure_material", "velvet", "editorial"), ids.drop(12))
     }
 
     @Test
@@ -87,7 +87,7 @@ class LevyraCustomThemesTest {
     @Test
     fun customIdsSurviveNormalizationAndResolveThroughRegistry() {
         assertEquals(sample.id, LevyraThemes.normalize(sample.id))
-        assertEquals(LevyraThemes.levyraAura, LevyraThemes.byId(sample.id))
+        assertEquals(LevyraThemes.auralis, LevyraThemes.byId(sample.id))
         LevyraThemes.setCustomThemes(listOf(sample.normalized()))
         val palette = LevyraThemes.byId(sample.id)
         assertEquals(sample.id, palette.id)

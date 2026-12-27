@@ -15,12 +15,12 @@ class LevyraThemeStudioTest {
 
         assertEquals(
             listOf(
+                LevyraThemes.AURALIS,
                 LevyraThemes.LEVYRA_AURA,
                 LevyraThemes.COVER_FLOW,
                 LevyraThemes.AMOLED,
                 LevyraThemes.FROST,
-                LevyraThemes.OCEAN,
-                LevyraThemes.EMBER
+                LevyraThemes.OCEAN
             ),
             ids.take(6)
         )
@@ -43,8 +43,8 @@ class LevyraThemeStudioTest {
             assertEquals(preset.id, LevyraThemes.normalize(preset.id))
         }
         assertEquals(LevyraThemes.LEVYRA_AURA, LevyraThemes.byId("apple_music").id)
-        assertEquals(LevyraThemes.LEVYRA_AURA, LevyraThemes.byId("").id)
-        assertEquals(LevyraThemes.LEVYRA_AURA, LevyraThemes.byId("removed_theme").id)
+        assertEquals(LevyraThemes.AURALIS, LevyraThemes.byId("").id)
+        assertEquals(LevyraThemes.AURALIS, LevyraThemes.byId("removed_theme").id)
     }
 
     @Test

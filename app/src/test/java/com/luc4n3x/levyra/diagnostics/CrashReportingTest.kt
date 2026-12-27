@@ -118,7 +118,7 @@ class CrashReportingTest {
         assertFalse(draft.needsPaste)
         val uri = URI(draft.url)
         assertEquals("github.com", uri.host)
-        assertEquals("/LUC4N3X/Levyra-deepsound/issues/new", uri.path)
+        assertEquals("/vaibhavtomar04/AURALIS/issues/new", uri.path)
         val fields = uri.rawQuery.split('&').associate {
             val pair = it.split('=', limit = 2)
             pair[0] to URLDecoder.decode(pair[1], "UTF-8")

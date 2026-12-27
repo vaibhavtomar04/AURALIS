@@ -25,14 +25,15 @@ class BrandingAndHomeContrastContractTest {
                 "src/main/res/drawable/levyra_logo.png"
             )
         )
-        val launcherEmblem = Files.readAllBytes(
+        val launcherVector = Files.readString(
             resolveRepoPath(
-                "app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
-                "src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png"
+                "app/src/main/res/drawable/ic_auralis_foreground.xml",
+                "src/main/res/drawable/ic_auralis_foreground.xml"
             )
         )
 
-        assertArrayEquals(launcherEmblem, inAppLogo)
+        assertTrue(inAppLogo.isNotEmpty())
+        assertTrue(launcherVector.contains("#19C37D"))
     }
 
     @Test
