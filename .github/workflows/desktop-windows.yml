@@ -224,8 +224,8 @@ jobs:
           $arguments = '/i "{0}" INSTALLDIR="{1}" /quiet /norestart /L*v "{2}"' -f $msi, $installDir, $log
           $install = Start-Process msiexec.exe -ArgumentList $arguments -Wait -PassThru
           if ($install.ExitCode -ne 0) { throw "MSI install failed with exit code $($install.ExitCode)" }
-          if (-not (Test-Path -LiteralPath (Join-Path $installDir "Levyra.exe") -PathType Leaf)) {
-            throw "Levyra.exe missing from the MSI installation"
+          if (-not (Test-Path -LiteralPath (Join-Path $installDir "AURALIS.exe") -PathType Leaf)) {
+            throw "AURALIS.exe missing from the MSI installation"
           }
           if (-not (Test-Path -LiteralPath (Join-Path $installDir "app/resources/levyrajs.dll") -PathType Leaf)) {
             throw "levyrajs.dll missing from the MSI installation"
