@@ -28,6 +28,22 @@ A modern, dark-first, open-source music player for **Android**, **Android TV**, 
 
 ---
 
+## Interface Preview
+
+<sub>Concept UI previews showcasing the AURALIS dark-first design system (Obsidian `#090B0A`, Deep Emerald `#19C37D`, Muted Copper `#C58B60`).</sub>
+
+<p align="center">
+  <img src="docs/assets/auralis-ui-home.jpg" alt="AURALIS Home Screen Preview" width="100%" />
+</p>
+<p align="center"><sub><b>Home</b> — Personalized recommendations, recently played, favorite artists, floating mini-player, and bottom dock.</sub></p>
+
+<p align="center">
+  <img src="docs/assets/auralis-ui-player.jpg" alt="AURALIS Now Playing & Synced Lyrics Preview" width="100%" />
+</p>
+<p align="center"><sub><b>Now Playing & Synced Lyrics</b> — Immersive artwork, Copper lossless badge, Emerald wavy seekbar, and highlighted synced lyrics.</sub></p>
+
+---
+
 ## Visual Identity
 
 AURALIS is designed around a calm, dark-first listening atmosphere:
