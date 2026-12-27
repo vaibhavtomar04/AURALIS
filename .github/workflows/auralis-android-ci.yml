@@ -58,10 +58,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Compile Debug APK
-        run: ./gradlew :app:assembleDebug
+        run: ./gradlew :app:assembleDebug -Dorg.gradle.jvmargs=-Xmx3g -Dkotlin.daemon.jvmargs=-Xmx5g -Dorg.gradle.workers.max=2 -Pandroid.injected.abi.filters=arm64-v8a --no-daemon
 
       - name: Run Android Unit Tests
-        run: ./gradlew :app:testDebugUnitTest
+        run: ./gradlew :app:testDebugUnitTest -Dorg.gradle.jvmargs=-Xmx3g -Dkotlin.daemon.jvmargs=-Xmx5g -Dorg.gradle.workers.max=2 --no-daemon
 
       - name: Upload Debug APK
         if: always()
