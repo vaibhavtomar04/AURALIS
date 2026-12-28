@@ -199,7 +199,7 @@ class AppUpdateProgressTest {
 
         assertTrue(
             Files.readString(buildFile)
-                .contains("UPSTREAM_UPDATES_ENABLED\", \"false\"")
+                .contains("UPSTREAM_UPDATES_ENABLED\", (!isFdroidBuild).toString()")
         )
         assertTrue(Files.readString(installer).contains("!BuildConfig.UPSTREAM_UPDATES_ENABLED"))
         assertTrue(Files.readString(viewModel).contains("!BuildConfig.UPSTREAM_UPDATES_ENABLED"))

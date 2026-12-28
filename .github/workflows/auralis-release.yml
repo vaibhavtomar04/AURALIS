@@ -1,0 +1,113 @@
+name: AURALIS Release APK
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auralis-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release-apk:
+    name: Build & Publish Signed Release APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      LEVYRA_KEYSTORE_FILE: app/auralis-release.jks
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify Signing Secrets
+        env:
+          KEYSTORE_B64: ${{ secrets.AURALIS_KEYSTORE_BASE64 }}
+          KEYSTORE_PASS: ${{ secrets.AURALIS_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.AURALIS_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.AURALIS_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "${KEYSTORE_B64}" ] || [ -z "${KEYSTORE_PASS}" ] || [ -z "${KEY_ALIAS}" ] || [ -z "${KEY_PASS}" ]; then
+            echo "ERROR: Missing AURALIS signing secrets. Add AURALIS_KEYSTORE_BASE64, AURALIS_KEYSTORE_PASSWORD, AURALIS_KEY_ALIAS, and AURALIS_KEY_PASSWORD in Settings -> Secrets and variables -> Actions." >&2
+            exit 1
+          fi
+          printf '%s' "${KEYSTORE_B64}" | base64 --decode > "${LEVYRA_KEYSTORE_FILE}"
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Setup Android SDK
+        shell: bash
+        run: |
+          set -euo pipefail
+          SDKMANAGER="${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager"
+          yes | "${SDKMANAGER}" --licenses >/dev/null || true
+          "${SDKMANAGER}" --channel=3 \
+            "platforms;android-37.0" \
+            "platforms;android-37.1" \
+            "build-tools;36.0.0" \
+            "ndk;28.2.13676358" \
+            "cmake;3.22.1"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Read Version
+        id: ver
+        run: |
+          VERSION=$(grep '^levyraVersionName=' gradle.properties | cut -d'=' -f2 | tr -d '\r')
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "tag=v${VERSION}" >> "$GITHUB_OUTPUT"
+
+      - name: Build Signed Release APK
+        env:
+          LEVYRA_KEYSTORE_PASSWORD: ${{ secrets.AURALIS_KEYSTORE_PASSWORD }}
+          LEVYRA_KEY_ALIAS: ${{ secrets.AURALIS_KEY_ALIAS }}
+          LEVYRA_KEY_PASSWORD: ${{ secrets.AURALIS_KEY_PASSWORD }}
+          YOUTUBE_INNERTUBE_API_KEY: ${{ secrets.YOUTUBE_INNERTUBE_API_KEY || 'AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w' }}
+        run: |
+          set -euo pipefail
+          ./gradlew :app:assembleRelease \
+            -Dorg.gradle.jvmargs=-Xmx3g \
+            -Dkotlin.daemon.jvmargs=-Xmx4g \
+            -Dorg.gradle.workers.max=2 \
+            -Pandroid.injected.abi.filters=arm64-v8a \
+            --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk "AURALIS-${{ steps.ver.outputs.version }}.apk"
+          sha256sum "AURALIS-${{ steps.ver.outputs.version }}.apk" > "AURALIS-${{ steps.ver.outputs.version }}.apk.sha256"
+
+      - name: Upload Release Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AURALIS-${{ steps.ver.outputs.version }}
+          path: |
+            AURALIS-${{ steps.ver.outputs.version }}.apk
+            AURALIS-${{ steps.ver.outputs.version }}.apk.sha256
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="${{ steps.ver.outputs.tag }}"
+          APK="AURALIS-${{ steps.ver.outputs.version }}.apk"
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "${APK}" "${APK}.sha256" --clobber
+          else
+            gh release create "${TAG}" "${APK}" "${APK}.sha256" \
+              --title "AURALIS ${{ steps.ver.outputs.version }}" \
+              --generate-notes
+          fi
+
+      - name: Cleanup Keystore
+        if: always()
+        run: rm -f "${LEVYRA_KEYSTORE_FILE}"

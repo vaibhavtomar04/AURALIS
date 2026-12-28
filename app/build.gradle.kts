@@ -186,10 +186,10 @@ android {
         versionCode = levyraVersionCode
         versionName = levyraVersionName
         vectorDrawables.useSupportLibrary = true
-        manifestPlaceholders["upstreamUpdatesEnabled"] = "false"
-        buildConfigField("String", "UPDATE_REPOSITORY", "\"\"")
-        buildConfigField("String", "UPDATE_LATEST_URL", "\"\"")
-        buildConfigField("boolean", "UPSTREAM_UPDATES_ENABLED", "false")
+        manifestPlaceholders["upstreamUpdatesEnabled"] = (!isFdroidBuild).toString()
+        buildConfigField("String", "UPDATE_REPOSITORY", "\"vaibhavtomar04/AURALIS\"")
+        buildConfigField("String", "UPDATE_LATEST_URL", "\"https://api.github.com/repos/vaibhavtomar04/AURALIS/releases/latest\"")
+        buildConfigField("boolean", "UPSTREAM_UPDATES_ENABLED", (!isFdroidBuild).toString())
         buildConfigField("boolean", "REMOTE_ANNOUNCEMENTS_ENABLED", "false")
         buildConfigField("String", "YOUTUBE_INNERTUBE_API_KEY", buildConfigString(youtubeInnertubeApiKey))
         buildConfigField("String", "CANVAS_RESOLVER_URL", buildConfigString(canvasResolverUrl))
