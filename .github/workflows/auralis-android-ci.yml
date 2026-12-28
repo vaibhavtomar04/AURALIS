@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: auralis-android-ci-${{ github.ref }}
+  group: auralis-android-ci-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -58,10 +58,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Compile Debug APK
-        run: ./gradlew :app:assembleDebug -Dorg.gradle.jvmargs=-Xmx3g -Dkotlin.daemon.jvmargs=-Xmx5g -Dorg.gradle.workers.max=2 -Pandroid.injected.abi.filters=arm64-v8a --no-daemon
-
-      - name: Run Android Unit Tests
-        run: ./gradlew :app:testDebugUnitTest -Dorg.gradle.jvmargs=-Xmx3g -Dkotlin.daemon.jvmargs=-Xmx5g -Dorg.gradle.workers.max=2 --no-daemon
+        run: ./gradlew :app:assembleDebug -Dorg.gradle.jvmargs=-Xmx3g -Dkotlin.daemon.jvmargs=-Xmx4g -Dorg.gradle.workers.max=2 -Pandroid.injected.abi.filters=arm64-v8a --no-daemon
 
       - name: Upload Debug APK
         if: always()
@@ -70,6 +67,9 @@ jobs:
           name: auralis-debug-apk
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: ignore
+
+      - name: Run Android Unit Tests
+        run: ./gradlew :app:testDebugUnitTest -Dorg.gradle.jvmargs=-Xmx3g -Dkotlin.daemon.jvmargs=-Xmx4g -Dorg.gradle.workers.max=2 --no-daemon
 
   android-instrumented:
     name: Android Instrumentation Tests (API 34)
