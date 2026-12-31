@@ -35,7 +35,7 @@
     <string name="car_albums_subtitle">로컬 앨범 및 추천</string>
     <string name="car_artists_title">아티스트</string>
     <string name="car_artists_subtitle">가장 많이 재생되고 팔로우된 아티스트</string>
-    <string name="car_flow_subtitle">개인 Levyra 라디오</string>
+    <string name="car_flow_subtitle">개인 AURALIS 라디오</string>
     <string name="car_favorites_subtitle">저장한 곡</string>
     <string name="car_downloads_subtitle">오프라인에서 사용 가능한 음악</string>
     <string name="car_playlists_subtitle">앱에서 만든 컬렉션</string>

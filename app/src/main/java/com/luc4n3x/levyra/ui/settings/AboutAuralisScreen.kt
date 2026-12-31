@@ -44,7 +44,7 @@ internal const val AURALIS_ATTRIBUTION = "Based on Levyra by LUC4N3X"
 internal const val AURALIS_OPEN_SOURCE_CREDITS =
     "Built with Kotlin, Jetpack Compose, Media3, Room, Coil, OkHttp, QuickJS-NG, LRCLIB, BetterLyrics & AutoEq"
 private const val UPSTREAM_LEGAL_URL =
-    "https://github.com/LUC4N3X/Levyra-deepsound/blob/main/docs/legal/LEGAL.md"
+    "https://github.com/vaibhavtomar04/AURALIS/blob/main/docs/legal/LEGAL.md"
 
 /**
  * Extracted AURALIS About & Attribution footer.

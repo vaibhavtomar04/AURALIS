@@ -35,7 +35,7 @@
     <string name="car_albums_subtitle">Paikalliset ja ehdotetut albumit</string>
     <string name="car_artists_title">Artistit</string>
     <string name="car_artists_subtitle">Kuunnelluimmat ja seuratut artistit</string>
-    <string name="car_flow_subtitle">Henkilökohtainen Levyra-radio</string>
+    <string name="car_flow_subtitle">Henkilökohtainen AURALIS-radio</string>
     <string name="car_favorites_subtitle">Tallennetut kappaleet</string>
     <string name="car_downloads_subtitle">Offline-käytössä oleva musiikki</string>
     <string name="car_playlists_subtitle">Sovelluksessa luodut kokoelmat</string>

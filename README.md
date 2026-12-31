@@ -13,9 +13,10 @@
 A modern, dark-first, open-source music player for **Android**, **Android TV**, **Windows**, **Linux**, and **macOS** — combining local music libraries, streaming discovery, synced lyrics, offline downloads, and lossless audio playback without ads or tracking.
 
 <p>
+  <a href="https://github.com/vaibhavtomar04/AURALIS/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20APK-19C37D?style=flat-square&labelColor=111613" alt="Download Latest APK" /></a>
+  <a href="https://github.com/vaibhavtomar04/AURALIS"><img src="https://img.shields.io/github/stars/vaibhavtomar04/AURALIS?style=flat-square&label=Star%20AURALIS&color=C58B60&labelColor=111613" alt="Leave a Star on GitHub" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-19C37D?style=flat-square&labelColor=111613" alt="GPL-3.0 License" /></a>
   <img src="https://img.shields.io/badge/Platform-Android%20%7C%20Windows%20%7C%20Linux%20%7C%20macOS-C58B60?style=flat-square&labelColor=111613" alt="Platforms" />
-  <img src="https://img.shields.io/badge/Stack-Kotlin%20%7C%20Compose%20%7C%20Media3%20%7C%20libVLC-19C37D?style=flat-square&labelColor=111613" alt="Tech Stack" />
   <a href="https://github.com/vaibhavtomar04/AURALIS/issues"><img src="https://img.shields.io/badge/Issues-AURALIS-19C37D?style=flat-square&labelColor=111613" alt="GitHub Issues" /></a>
 </p>
 
@@ -41,6 +42,17 @@ A modern, dark-first, open-source music player for **Android**, **Android TV**, 
   <img src="docs/assets/auralis-ui-player.jpg" alt="AURALIS Now Playing & Synced Lyrics Preview" width="100%" />
 </p>
 <p align="center"><sub><b>Now Playing & Synced Lyrics</b> — Immersive artwork, Copper lossless badge, Emerald wavy seekbar, and highlighted synced lyrics.</sub></p>
+
+<details>
+<summary><b>More Interface Showcase (Android & Desktop)</b></summary>
+<p align="center">
+  <img src="docs/assets/showcase/readme/row-01-studio.webp" width="900" alt="Personalized home, gapless playback and word-by-word live lyrics" />
+  <img src="docs/assets/showcase/readme/row-02-studio.webp" width="900" alt="Discover more, instant search, artist pages and curated playlists" />
+  <img src="docs/assets/showcase/readme/row-03-studio.webp" width="900" alt="Albums with offline downloads, swipe discovery, moods and audio quality" />
+  <img src="docs/assets/showcase/readme/row-04-studio.webp" width="900" alt="Unified library, Top 100 and city charts, skins and customization" />
+  <img src="docs/assets/showcase/readme/desktop-studio.webp" width="900" alt="AURALIS Desktop app for Windows, Linux and macOS" />
+</p>
+</details>
 
 ---
 

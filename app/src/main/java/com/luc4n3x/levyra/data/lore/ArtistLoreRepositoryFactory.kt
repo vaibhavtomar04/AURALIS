@@ -10,6 +10,6 @@ fun ArtistLoreRepository(context: Context?): ArtistLoreRepository {
     return ArtistLoreRepository(
         dao = appContext?.let { LevyraDatabase.get(it).artistLoreDao() },
         baseClient = LevyraHttpClientFactory.media(appContext),
-        userAgent = "Levyra/${BuildConfig.VERSION_NAME} (https://github.com/LUC4N3X/Levyra-deepsound) Android"
+        userAgent = "AURALIS/${BuildConfig.VERSION_NAME} (https://github.com/vaibhavtomar04/AURALIS) Android"
     )
 }
